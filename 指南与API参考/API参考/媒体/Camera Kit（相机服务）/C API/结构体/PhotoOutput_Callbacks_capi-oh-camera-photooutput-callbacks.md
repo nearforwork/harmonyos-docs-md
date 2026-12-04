@@ -1,0 +1,35 @@
+# PhotoOutput_Callbacks
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+
+```c
+typedef struct PhotoOutput_Callbacks {...} PhotoOutput_Callbacks
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+拍照输出的回调。
+
+**起始版本：** 11
+
+**相关模块：** [OH_Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera)
+
+**所在头文件：** [photo_output.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-photo-output-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|
+|[OH_PhotoOutput_OnFrameStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-photo-output-h#oh_photooutput_onframestart) onFrameStart|拍照输出帧启动事件。|
+|[OH_PhotoOutput_OnFrameShutter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-photo-output-h#oh_photooutput_onframeshutter) onFrameShutter|拍照输出帧快门事件。|
+|[OH_PhotoOutput_OnFrameEnd](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-photo-output-h#oh_photooutput_onframeend) onFrameEnd|拍照输出帧结束事件。|
+|[OH_PhotoOutput_OnError](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-photo-output-h#oh_photooutput_onerror) onError|拍照输出错误事件。|
+

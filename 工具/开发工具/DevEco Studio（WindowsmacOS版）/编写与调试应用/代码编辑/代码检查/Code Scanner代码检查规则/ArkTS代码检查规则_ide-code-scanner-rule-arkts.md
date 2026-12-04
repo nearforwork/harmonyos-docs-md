@@ -1,0 +1,25 @@
+# ArkTS代码检查规则
+
+* **[AnimatorResultNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-animatorresultnotrelease)**   
+* **[AVPlayerNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-avplayernotrelease)**   
+* **[BuilderNodeNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-buildernodenotrelease)**   
+* **[CommonEventSubscriberNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commoneventsubscribernotrelease)**   
+* **[CommonEventSubscriberNotSetNull](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commoneventsubscribernotsetnull)**   
+* **[ComponentContentNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-componentcontentnotrelease)**   
+* **[ComponentObserverListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-componentobserverlistenernotoff)**   
+* **[DisplayClassListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-displayclasslistenernotoff)**   
+* **[DisplayNamespaceListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-displaynamespacelistenernotoff)**   
+* **[EmitterListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emitterlistenernotoff)**   
+* **[EventHubListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-eventhublistenernotoff)**   
+* **[ImageSourceNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-imagesourcenotrelease)**   
+* **[InputConsumerListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-inputconsumerlistenernotoff)**   
+* **[ObserverListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-observerlistenernotoff)**   
+* **[PixelMapNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-pixelmapnotrelease)**   
+* **[RpcMessageSequenceNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rpcmessagesequencenotrelease)**   
+* **[SensorListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-sensorlistenernotoff)**   
+* **[SetIntervalNotRelease](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-setintervalnotrelease)**   
+* **[UIExtensionProxyListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-uiextensionproxylistenernotoff)**   
+* **[VibratorListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-vibratorlistenernotoff)**   
+* **[WebSocketListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-websocketlistenernotoff)**   
+* **[WindowListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-windowlistenernotoff)**   
+* **[WindowStageListenerNotOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-windowstagelistenernotoff)**   

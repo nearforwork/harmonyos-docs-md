@@ -1,0 +1,22 @@
+# 快捷键
+
+|快捷键（Windows）|快捷键（macOS）|功能|生效条件|
+|:-----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------|:----------------------|
+|CTRL+鼠标滚轮|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/u9AefuTvSr6eaY5VbAoVvw/zh-cn_image_0000002792863626.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=86E794C1346CDF31CA69A9E0FA6141F0A406547821CCA545BD3B174D29EDBCCE "点击放大")+鼠标滚轮|放大/缩小泳道区时间窗|鼠标悬浮在被调整控件时|
+|SHIFT+鼠标滚轮|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/4SZDymrrS0qaku2dKlM7GQ/zh-cn_image_0000002821823533.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=6884D5F3D5B768250B82B2390B607F135BF1C596F54F00127B99758EE0DE6C61 "点击放大")+鼠标滚轮|左/右横向移动泳道区时间窗|鼠标悬浮在被调整控件时|
+|ALT+鼠标左键框选|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/IBbBWuqgRUqhefSC4MqUzg/zh-cn_image_0000002821743541.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7A40A124571A674CFA0DDA4E418A790D1CE75C23C1FD4AD884F5EB5D0808264 "点击放大")+鼠标左键框选|将被框选区直接放大充满整条泳道|鼠标左键框选泳道时|
+|W|W|放大泳道区时间窗|数据区获取到焦点时|
+|S|S|缩小泳道区时间窗|数据区获取到焦点时|
+|A|A|横向左移泳道区时间窗|数据区获取到焦点时|
+|D|D|横向右移泳道区时间窗|数据区获取到焦点时|
+|M|M|添加单个时间标记|数据区获取到焦点时|
+|SHIFT+M|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zIZ3ZV-SSc60X9nHYggrVg/zh-cn_image_0000002793023602.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B7C4B3073C0FE486A25530356A3F42616471807DCB805AF35E7C280BDBDEB3 "点击放大")+M|添加时间段的标记|数据区获取到焦点时|
+|CTRL+,|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/hs-idF_aR7OPj_JsyKwTeQ/zh-cn_image_0000002821743537.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3D5350358F1AA75DA0D83AFB97EF7BE2C724BAC7687AF61E63F06EDD545A66C "点击放大")+,|向前选中单个时间标记|数据区获取到焦点时|
+|CTRL+.|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ejhzjsX6TSiHtdMAPtFNzQ/zh-cn_image_0000002821823545.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E1B01022EF86EEE0D84018BAB2D0FE1DF2916D679AF5C0AE88844FAD3094C6 "点击放大")+.|向后选中单个时间标记|数据区获取到焦点时|
+|CTRL+[|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rcHvOxVmTs2EFk3vX6MCPA/zh-cn_image_0000002821743525.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FDA791A8053B2F5CFD21287BBC65276797419912705DC6329682CE7F74AE348 "点击放大")+[|向前选中时间段的标记|数据区获取到焦点时|
+|CTRL+]|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/fZRaizPqSV-ubfiNDObG5A/zh-cn_image_0000002821823537.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A55D13AA553A6BA3C52C9CC0906C0D7F3BE28AC139A8C06165DB9D56F3B6F3 "点击放大")+]|向后选中时间段的标记|数据区获取到焦点时|
+|F1|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/AI_Snqi0Q4OXH6GycaY-9Q/zh-cn_image_0000002792863632.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=E167DE8EC05DEB1BCFCC3C40EC198830E41D388BBF5EC272E84995945D2E5DC0 "点击放大")+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/cnY2Nd0ZRIqSv4NFFY7oWw/zh-cn_image_0000002792863630.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2010F8E8F83BA55DD62BB339704F050FA505AF0EBD2067D9452CC3C2981B976 "点击放大")+F1|打开工具文档|鼠标悬浮在DevEco Profiler界面时|
+|ALT+鼠标左键|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/TbUMSYfLTYSoQhEHiWihiw/zh-cn_image_0000002793023584.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F21EABAE78A4D98D4201D9E8C0EA6C0945B384F2CAEB5598713EB9A54B9B70 "点击放大")+鼠标左键|火焰图条块置底|点击火焰图区任一条块时|
+|ENTER|ENTER|全局搜索下一个|数据区获取到焦点时|
+[**表1**]
+

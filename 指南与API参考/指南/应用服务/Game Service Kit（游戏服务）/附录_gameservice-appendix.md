@@ -1,0 +1,4 @@
+# 附录
+
+* **[配置回调地址](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-address)**   
+* **[获取游戏密钥](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-key)**   

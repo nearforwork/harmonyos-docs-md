@@ -1,0 +1,32 @@
+# ffrt_rwlockattr_t
+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+
+```c
+typedef struct {...} ffrt_rwlockattr_t
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+读写锁属性结构体，用于存储读写锁的属性信息。
+
+**起始版本：** 18
+
+**相关模块：** [FFRT](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt)
+
+**所在头文件：** [type_def.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type-def-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------|:---------------------------------|
+|long storage|读写锁属性的内部存储。请勿直接访问，直接访问可能导致读写锁属性失效。|
+

@@ -1,0 +1,4 @@
+# GPU内存泄漏故障模式说明
+
+* **[GPU内存泄漏故障模式概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-gpuleak-fault-mode-overreview)**   
+* **[单应用自渲染GPU内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-gpuleak-self-rendering-fault-mode)**   

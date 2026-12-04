@@ -1,0 +1,147 @@
+# @ohos.uiAppearance (用户界面外观)
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+用户界面外观提供获取系统外观的一些基础能力，包括获取深浅色模式、字体大小缩放比例、字体粗细缩放比例。
+> 说明
+>
+> 从API version 20开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
+
+## 导入模块
+
+> phone | 2in1 | tablet | tv | wearable
+
+```ts
+import { uiAppearance } from '@kit.ArkUI';
+```
+
+## DarkMode
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+深色模式枚举。
+
+**系统能力：** SystemCapability.ArkUI.UiAppearance
+
+|名称|值|说明|
+|:-----------|:-|:-------|
+|ALWAYS_DARK|0|系统始终为深色。|
+|ALWAYS_LIGHT|1|系统始终为浅色。|
+
+## uiAppearance.getDarkMode
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+getDarkMode(): DarkMode
+
+获取系统当前的深色模式配置。
+
+**系统能力**：SystemCapability.ArkUI.UiAppearance
+
+**返回值：**
+
+|类型|说明|
+|:--------------------|:-----------|
+|[DarkMode](#darkmode)|系统当前的深色模式配置。|
+
+**错误码：**
+
+错误码详细介绍请参考[用户界面外观服务错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-uiappearance)。
+
+|错误码ID|错误信息|
+|:-----|:--------------|
+|500001|Internal error.|
+
+**示例：**
+
+```ts
+import { uiAppearance } from '@kit.ArkUI';
+import { BusinessError } from '@kit.BasicServicesKit';
+
+try {
+  let darkMode = uiAppearance.getDarkMode();
+  console.info('Get dark-mode ' + darkMode);
+} catch (error) {
+  let message = (error as BusinessError).message;
+  console.error('Get dark-mode failed, ' + message);
+}
+```
+
+## uiAppearance.getFontScale
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+getFontScale(): number
+
+获取系统当前的字体大小缩放比例。
+
+**系统能力**：SystemCapability.ArkUI.UiAppearance
+
+**返回值：**
+
+|类型|说明|
+|:-----|:-------------|
+|number|系统当前的字体大小缩放比例。|
+
+**错误码：**
+
+错误码详细介绍请参考[用户界面外观服务错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-uiappearance)。
+
+|错误码ID|错误信息|
+|:-----|:--------------|
+|500001|Internal error.|
+
+**示例：**
+
+```ts
+import { uiAppearance } from '@kit.ArkUI';
+import { BusinessError } from '@kit.BasicServicesKit';
+
+try {
+  let fontScale = uiAppearance.getFontScale();
+  console.info('Get fontScale ' + fontScale);
+} catch (error) {
+  let message = (error as BusinessError).message;
+  console.error('Get fontScale failed, ' + message);
+}
+```
+
+## uiAppearance.getFontWeightScale
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+getFontWeightScale(): number
+
+获取系统当前的字体粗细缩放比例。
+
+**系统能力**：SystemCapability.ArkUI.UiAppearance
+
+**返回值：**
+
+|类型|说明|
+|:-----|:-------------|
+|number|系统当前的字体粗细缩放比例。|
+
+**错误码：**
+
+错误码详细介绍请参考[用户界面外观服务错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-uiappearance)。
+
+|错误码ID|错误信息|
+|:-----|:--------------|
+|500001|Internal error.|
+
+**示例：**
+
+```ts
+import { uiAppearance } from '@kit.ArkUI';
+import { BusinessError } from '@kit.BasicServicesKit';
+
+try {
+  let fontWeightScale = uiAppearance.getFontWeightScale();
+  console.info('Get fontWeightScale ' + fontWeightScale);
+} catch (error) {
+  let message = (error as BusinessError).message;
+  console.error('Get fontWeightScale failed, ' + message);
+}
+```
+

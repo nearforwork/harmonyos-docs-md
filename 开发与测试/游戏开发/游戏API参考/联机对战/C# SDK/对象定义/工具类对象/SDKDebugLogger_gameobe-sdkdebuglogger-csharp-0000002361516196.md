@@ -1,0 +1,14 @@
+# SDKDebugLogger
+
+|Class Info|
+|:--------------------------------------------------------------------------------|
+|namespace Com.Huawei.Game.Gobes.Utils public static class SDKDebugLogger SDK日志对象。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:-------------|:-----------------------|:-----------------------------|
+|SDKLogLevel|LogLevel|日志打印级别，支持DEBUG、INFO、ERROR、OFF。|
+|LogCallBack|Action<string, LogLevel>|SDK运行日志回调。|
+|APILogCallBack|Action<string>|SDK接口请求运行日志回调。|
+

@@ -1,0 +1,3 @@
+# Operational download manifest (regenerated every run; can be large).
+manifest.json
+*.tmp

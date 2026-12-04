@@ -1,0 +1,57 @@
+# Rcp_StaticDnsRule
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+静态DNS规则。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------|
+|[Rcp_StaticDnsRuleItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___static_dns_rule_item) [staticDnsRule](#staticdnsrule)|单个静态DNS规则。|
+|struct [Rcp_StaticDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___static_dns_rule) * [next](#next)|链式存储。指向下一个[Rcp_StaticDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___static_dns_rule)的指针。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### next
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+struct Rcp_StaticDnsRule* Rcp_StaticDnsRule::next
+```
+
+**描述**
+
+链式存储。指向下一个[Rcp_StaticDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___static_dns_rule)的指针。
+
+### staticDnsRule
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_StaticDnsRuleItem Rcp_StaticDnsRule::staticDnsRule
+```
+
+**描述**
+
+单个静态DNS规则。
+

@@ -1,0 +1,33 @@
+# OH_AVSession_AVQueueItem
+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+
+```c
+typedef struct OH_AVSession_AVQueueItem {...} OH_AVSession_AVQueueItem
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+音视频队列元素的定义。
+
+**起始版本：** 23
+
+**相关模块：** [OHAVSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohavsession)
+
+**所在头文件：** [native_avqueueitem.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avqueueitem-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|
+|uint32_t itemId|资源ID。|
+|[OH_AVSession_AVMediaDescription](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohavsession-oh-avsession-avmediadescription) *description|媒体项信息。|
+

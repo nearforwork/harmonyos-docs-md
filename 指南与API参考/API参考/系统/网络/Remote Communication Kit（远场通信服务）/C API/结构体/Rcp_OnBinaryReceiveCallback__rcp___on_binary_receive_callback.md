@@ -1,0 +1,57 @@
+# Rcp_OnBinaryReceiveCallback
+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+响应的二进制数据接收回调函数。可以通过[HMS_Rcp_SetRequestOnBinaryDataRecvCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_setrequestonbinarydatarecvcallback)为请求设置相应回调函数。
+
+**起始版本：** 5.0.1(13)
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------|
+|[Rcp_OnBinaryReceiveCallbackFunc](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#rcp_onbinaryreceivecallbackfunc) [callback](#callback)|请求过程中接收二进制数据的回调函数。|
+|void *[usrObject](#usrobject)|用户定义的对象，在回调函数中使用。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### callback
+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_OnBinaryReceiveCallbackFunc Rcp_OnBinaryReceiveCallback::callback
+```
+
+**描述**
+
+二进制数据接收回调函数。
+
+### usrObject
+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+void* Rcp_OnBinaryReceiveCallback::usrObject
+```
+
+**描述**
+
+用户定义的对象，在回调函数中使用。
+

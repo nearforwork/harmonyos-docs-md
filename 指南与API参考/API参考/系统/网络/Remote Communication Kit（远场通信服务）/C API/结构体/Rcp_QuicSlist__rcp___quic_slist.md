@@ -1,0 +1,57 @@
+# Rcp_QuicSlist
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+链表数据结构。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp_quic.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_quic_h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------|:-----------|
+|char *[data](#data)|字符串数据内容指针。|
+|struct [Rcp_QuicSlist *](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___quic_slist) [next](#next)|下一个数据内容节点指针。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### data
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+```cpp
+char* Rcp_QuicSlist::data
+```
+
+**描述**
+
+字符串数据内容指针。
+
+### next
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+```cpp
+struct Rcp_QuicSlist *Rcp_QuicSlist::next
+```
+
+**描述**
+
+下一个数据内容节点指针。
+

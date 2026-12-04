@@ -1,0 +1,33 @@
+# OH_CM_CredentialDetailList
+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+
+```c
+typedef struct {...} OH_CM_CredentialDetailList
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义证书凭据详情列表的结构体类型。
+
+**起始版本：** 22
+
+**相关模块：** [CertManagerType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-certmanagertype)
+
+**所在头文件：** [cm_native_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cm-native-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------|:-----------|
+|uint32_t credentialCount|表示证书凭据详情的个数。|
+|[OH_CM_Credential](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-certmanagertype-oh-cm-credential) *credential|表示证书凭据详情列表。|
+

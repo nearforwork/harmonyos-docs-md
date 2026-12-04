@@ -1,0 +1,8 @@
+# 如何清除输入框焦点
+
+可以使用FocusController的[clearFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-focuscontroller#clearfocus12)方法来清除焦点并关闭软键盘，示例代码如下：
+
+```typescript
+this.getUIContext().getFocusController().clearFocus()
+```
+

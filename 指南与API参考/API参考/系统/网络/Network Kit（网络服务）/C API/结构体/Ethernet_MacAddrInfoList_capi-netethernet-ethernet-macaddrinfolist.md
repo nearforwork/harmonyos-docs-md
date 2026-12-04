@@ -1,0 +1,33 @@
+# Ethernet_MacAddrInfoList
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+
+```c
+typedef struct Ethernet_MacAddrInfoList {...} Ethernet_MacAddrInfoList
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+以太网网卡MAC地址信息列表。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [NetEthernet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netethernet)
+
+**所在头文件：** [net_ethernet_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-ethernet-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------|
+|[Ethernet_MacAddressInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netethernet-ethernet-macaddressinfo) macInfoList[ETHERNET_MAX_NET_SIZE]|以太网网卡MAC地址列表。|
+|int32_t macInfoListSize|macInfoList数组的实际大小。|
+

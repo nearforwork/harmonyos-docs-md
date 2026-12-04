@@ -1,0 +1,3 @@
+# 模块
+
+* **[GraphicsAccelerate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_graphics_accelerate)**   

@@ -1,0 +1,4 @@
+# 应用灰度采集
+
+* **[应用灰度采集介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiretrieval-intro)**   
+* **[使用HiRetrieval进行应用灰度采集（ArkTS）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiretrieval-guidelines-arkts)**   

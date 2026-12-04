@@ -1,0 +1,20 @@
+# NN_QuantParam
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+
+```c
+typedef struct NN_QuantParam NN_QuantParam
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+量化参数的句柄。
+
+**起始版本：** 11
+
+**相关模块：** [NeuralNetworkRuntime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-neuralnetworkruntime)
+
+**所在头文件：** [neural_network_runtime_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-neural-network-runtime-type-h)
+

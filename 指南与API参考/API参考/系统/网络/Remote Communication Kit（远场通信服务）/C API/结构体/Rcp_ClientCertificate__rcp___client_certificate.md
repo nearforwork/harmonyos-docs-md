@@ -1,0 +1,96 @@
+# Rcp_ClientCertificate
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+发送到远程服务器的客户端证书，远程服务器将使用它来验证客户端的标识。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------|
+|char * [content](#content)|客户端证书内容。它应采用PEM、DER或P12格式。|
+|char * [filePath](#filepath)|客户端证书的路径。文件的格式应为PEM、DER或P12格式。|
+|char * [key](#key)|客户端证书私钥的文件名。|
+|char * [keyPassword](#keypassword)|客户端证书私钥的密码。|
+|[Rcp_CertType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#rcp_certtype) [type](#type)|客户端证书类型。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### content
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+char* Rcp_ClientCertificate::content
+```
+
+**描述**
+
+客户端证书内容。它应采用"PEM"、"DER"或"P12"格式。
+
+### filePath
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+char* Rcp_ClientCertificate::filePath
+```
+
+**描述**
+
+客户端证书的路径。文件的格式应为"PEM"、"DER"或"P12"格式。
+
+### key
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+char* Rcp_ClientCertificate::key
+```
+
+**描述**
+
+客户端证书私钥的文件名。
+
+### keyPassword
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+char* Rcp_ClientCertificate::keyPassword
+```
+
+**描述**
+
+客户端证书私钥的密码。
+
+### type
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_CertType Rcp_ClientCertificate::type
+```
+
+**描述**
+
+客户端证书类型。
+

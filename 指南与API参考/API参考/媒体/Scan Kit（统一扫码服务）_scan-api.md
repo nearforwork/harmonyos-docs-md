@@ -1,0 +1,5 @@
+# Scan Kit（统一扫码服务）
+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+* **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scan-arkts)**   

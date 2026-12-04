@@ -1,0 +1,34 @@
+# OH_NativeBundle_ModuleMetadata
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct OH_NativeBundle_ModuleMetadata {...} OH_NativeBundle_ModuleMetadata
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+模块元数据的信息。
+
+**起始版本：** 20
+
+**相关模块：** [Native_Bundle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-bundle)
+
+**所在头文件：** [native_interface_bundle.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-interface-bundle-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------|
+|char* moduleName|模块名称。|
+|[OH_NativeBundle_Metadata*](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-bundle-oh-nativebundle-metadata) metadataArray|模块的元数据数组。|
+|size_t metadataArraySize|模块的元数据数组大小。需与metadataArray配合使用，应等于metadataArray数组的实际元素数量，设置错误可能导致数组越界或数据访问异常。|
+

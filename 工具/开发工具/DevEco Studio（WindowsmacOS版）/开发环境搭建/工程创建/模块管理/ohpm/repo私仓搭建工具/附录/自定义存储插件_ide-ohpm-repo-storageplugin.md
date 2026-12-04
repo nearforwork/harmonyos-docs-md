@@ -1,0 +1,4 @@
+# 自定义存储插件
+
+* **[自定义存储插件配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-plugin-configuration)**   
+* **[模板文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-template-file)**   

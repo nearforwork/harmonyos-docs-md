@@ -1,0 +1,33 @@
+# AVSession_OutputDeviceInfo
+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+
+```c
+typedef struct AVSession_OutputDeviceInfo {...} AVSession_OutputDeviceInfo
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+输出设备信息的定义。
+
+**起始版本：** 23
+
+**相关模块：** [OHAVSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohavsession)
+
+**所在头文件：** [native_deviceinfo.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-deviceinfo-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------|
+|uint32_t size|设备信息数组的大小，表示deviceInfos数组的元素数量。|
+|[AVSession_DeviceInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohavsession-avsession-deviceinfo) **deviceInfos|指向设备信息数组的指针，数组长度由size字段指定。|
+

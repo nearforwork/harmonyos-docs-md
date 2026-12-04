@@ -1,0 +1,6 @@
+# Graphics Accelerate Kit（图形加速服务）
+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+* **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/graphics-accelerate-arkts)**   
+* **[C API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/graphics_accelerate_c_api)**   

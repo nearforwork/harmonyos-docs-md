@@ -1,0 +1,48 @@
+# device_security_mode.h
+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | wearable
+
+文件中定义了与设备安全模式相关的函数。
+
+**引用文件：** <DeviceSecurityKit/device_security_mode.h>
+
+**库：** libdevice_security_mode.z.so
+
+**系统能力：** SystemCapability.Security.SafetyDetect
+
+**起始版本：** 5.0.1(13)
+
+**相关模块：** [DeviceSecurityMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-capi-devicesecuritymode)
+
+## 汇总
+
+> phone | 2in1 | tablet | wearable
+
+### 类型定义
+
+> phone | 2in1 | tablet | wearable
+
+|名称|描述|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
+|typedef enum [DSM_DeviceSecurityMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-capi-devicesecuritymode#dsm_devicesecuritymode-1) [DSM_DeviceSecurityMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-capi-devicesecuritymode#dsm_devicesecuritymode)|设备安全模式枚举类型定义。|
+
+### 枚举
+
+> phone | 2in1 | tablet | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|
+|[DSM_DeviceSecurityMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-capi-devicesecuritymode#dsm_devicesecuritymode-1) { DSM_NORMAL_MODE = 0, DSM_SECURE_SHIELD_MODE = 1 }|设备安全模式枚举值。|
+
+### 函数
+
+> phone | 2in1 | tablet | wearable
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------|
+|[DSM_DeviceSecurityMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-capi-devicesecuritymode#dsm_devicesecuritymode-1) [HMS_DSM_GetDeviceSecurityMode(void)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-capi-devicesecuritymode#hms_dsm_getdevicesecuritymode)|查询当前设备安全模式。|
+

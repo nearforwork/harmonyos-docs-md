@@ -1,0 +1,34 @@
+# Camera_FoldStatusInfo
+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+
+```c
+typedef struct Camera_FoldStatusInfo {...} Camera_FoldStatusInfo
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+折叠状态信息。
+
+**起始版本：** 13
+
+**相关模块：** [OH_Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera)
+
+**所在头文件：** [camera.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:---------------------------------------------------------------------------------------------------------------------------------|:------|
+|[Camera_Device](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera-camera-device)** supportedCameras|相机实例列表。|
+|uint32_t cameraSize|相机列表数量。|
+|[Camera_FoldStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-h#camera_foldstatus) foldStatus|当前折叠状态。|
+

@@ -1,0 +1,33 @@
+# Image_Size
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+struct Image_Size {...}
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+图像大小结构体。
+
+**起始版本：** 12
+
+**相关模块：** [Image_NativeModule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-image-nativemodule)
+
+**所在头文件：** [image_common.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-image-common-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------|:----------|
+|uint32_t width|图片的宽，单位：像素。|
+|uint32_t height|图片的高，单位：像素。|
+

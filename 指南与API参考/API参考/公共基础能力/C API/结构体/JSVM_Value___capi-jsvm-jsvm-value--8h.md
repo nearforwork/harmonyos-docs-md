@@ -1,0 +1,22 @@
+# JSVM_Value__*
+
+> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+
+```c
+typedef struct JSVM_Value__* JSVM_Value
+```
+
+## 概述
+
+> phone | 2in1 | tablet | wearable
+
+表示JavaScript值。
+
+**系统能力：** SystemCapability.ArkCompiler.JSVM
+
+**起始版本：** 11
+
+**相关模块：** [JSVM](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm)
+
+**所在头文件：** [jsvm_types.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-types-h)
+

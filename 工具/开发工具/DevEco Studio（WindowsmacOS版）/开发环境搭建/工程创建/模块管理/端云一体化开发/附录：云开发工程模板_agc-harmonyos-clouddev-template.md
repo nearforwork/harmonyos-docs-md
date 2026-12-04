@@ -1,0 +1,3 @@
+# 附录：云开发工程模板
+
+* **[通用云开发模板](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-emptyability)**   

@@ -1,0 +1,33 @@
+# OH_Huks_Blob
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+```c
+struct OH_Huks_Blob {...}
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+定义存放数据的结构体类型。
+
+**起始版本：** 9
+
+**相关模块：** [HuksTypeApi](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hukstypeapi)
+
+**所在头文件：** [native_huks_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+|名称|描述|
+|:------------|:-------|
+|uint32_t size|数据大小。|
+|uint8_t *data|指向数据的指针。|
+

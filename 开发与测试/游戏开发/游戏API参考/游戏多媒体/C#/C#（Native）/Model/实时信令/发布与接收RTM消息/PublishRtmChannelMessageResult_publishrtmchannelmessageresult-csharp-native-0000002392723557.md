@@ -1,0 +1,16 @@
+# PublishRtmChannelMessageResult
+
+|Class Info|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|public class PublishRtmChannelMessageResult : [ErrorResult](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-errorresult-csharp-native-0000002392723637) 发布RTM频道消息结果。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:----------|:-----|:------------|
+|ChannelId|string|频道ID。|
+|ClientMsgId|string|客户端发送消息的唯一标识。|
+|ServerMsgId|string|全局发送消息唯一标识。|
+|Code|int|返回码。|
+|Msg|string|描述信息。|
+

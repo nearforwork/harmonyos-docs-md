@@ -1,0 +1,20 @@
+# OH_AVHttpHeader
+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+
+```c
+typedef struct OH_AVHttpHeader OH_AVHttpHeader
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+声明HTTP头部类型。
+
+**起始版本：** 23
+
+**相关模块：** [AVMediaSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avmedia-source)
+
+**所在头文件：** [avmedia_source.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avmedia-source-h)
+

@@ -1,0 +1,20 @@
+# AbilityBase_Want
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct AbilityBase_Want AbilityBase_Want
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+声明元能力want结构。
+
+**起始版本：** 20
+
+**相关模块：** [ArkUI_NativeModule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule)
+
+**所在头文件：** [embedded_component.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-embedded-component-h)
+

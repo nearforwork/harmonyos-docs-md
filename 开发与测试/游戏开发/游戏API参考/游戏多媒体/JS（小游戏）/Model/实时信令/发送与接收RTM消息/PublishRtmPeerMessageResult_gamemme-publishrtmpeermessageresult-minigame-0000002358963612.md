@@ -1,0 +1,16 @@
+# PublishRtmPeerMessageResult
+
+|Interface Info|
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|export interface PublishRtmPeerMessageResult extends [ErrorResult](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-errorresult-minigame-0000002358963652) 发送RTM点对点消息回调结果对象。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:----------|:-----|:-----------|
+|peerId|string|消息接收方的玩家ID。|
+|clientMsgId|string|客户端发送消息唯一标识。|
+|serverMsgId|string|全局发送消息唯一标识。|
+|code|number|返回码。|
+|msg|string|返回信息。|
+

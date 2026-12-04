@@ -1,0 +1,35 @@
+# NetConn_HttpProxy
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct NetConn_HttpProxy {...} NetConn_HttpProxy
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+代理配置信息。
+
+**起始版本：** 11
+
+**相关模块：** [NetConnection](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netconnection)
+
+**所在头文件：** [net_connection_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-connection-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------|
+|char host[[NETCONN_MAX_STR_LEN]](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-connection-type-h#宏定义)|主机名。|
+|char exclusionList[[NETCONN_MAX_EXCLUSION_SIZE]](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-connection-type-h#宏定义)[[NETCONN_MAX_STR_LEN]](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-connection-type-h#宏定义)|代理服务器的排除列表。|
+|int32_t exclusionListSize|排除列表的实际大小。|
+|uint16_t port|端口号。|
+

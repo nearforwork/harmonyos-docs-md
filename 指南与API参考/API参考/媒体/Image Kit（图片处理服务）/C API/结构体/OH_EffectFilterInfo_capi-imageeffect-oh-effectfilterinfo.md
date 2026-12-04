@@ -1,0 +1,20 @@
+# OH_EffectFilterInfo
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+
+```c
+typedef struct OH_EffectFilterInfo OH_EffectFilterInfo
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+定义滤镜信息结构体。
+
+**起始版本：** 12
+
+**相关模块：** [ImageEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imageeffect)
+
+**所在头文件：** [image_effect_filter.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-image-effect-filter-h)
+

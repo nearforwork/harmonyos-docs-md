@@ -1,0 +1,33 @@
+# QueryPattern
+
+|Class/Struct Info|
+|:---------------------------------------------------|
+|public static partial class QueryPattern 获取查询签名的静态类。|
+
+## Method Summary
+
+|Qualifier and Type|Method Name and Description|
+|:--------------------|:-----------------------------------------------|
+|QueryPattern<T1, ...>|[Get<T1, ...>](#section1031617010220)() 获取组件的签名。|
+
+## Methods
+
+### Get<T1, ...>
+
+|Method|
+|:----------------------------------------------------------------------|
+|QueryPattern<T1, ...> Get<T1, ...>() 获取组件的签名。 T为IComponent，最多支持10个组件类型。|
+
+**Return**
+
+|Type|Description|
+|:--------------------|:----------|
+|QueryPattern<T1, ...>|组件签名。|
+
+**Sample Code**
+
+```screen
+// 创建QueryPattern
+var pattern = QueryPattern.Get<PgdPosition>();
+```
+

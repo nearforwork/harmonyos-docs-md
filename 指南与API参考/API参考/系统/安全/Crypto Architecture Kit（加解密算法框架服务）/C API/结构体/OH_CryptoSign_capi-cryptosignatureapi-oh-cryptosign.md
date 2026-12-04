@@ -1,0 +1,20 @@
+# OH_CryptoSign
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct OH_CryptoSign OH_CryptoSign
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+签名结构体，表示签名上下文。
+
+**起始版本：** 20
+
+**相关模块：** [CryptoSignatureApi](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptosignatureapi)
+
+**所在头文件：** [crypto_signature.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h)
+

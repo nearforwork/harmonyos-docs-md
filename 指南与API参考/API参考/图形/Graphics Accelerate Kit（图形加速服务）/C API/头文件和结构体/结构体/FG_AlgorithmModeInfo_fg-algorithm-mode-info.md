@@ -1,0 +1,57 @@
+# FG_AlgorithmModeInfo
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+## 概述
+
+> phone | tablet | tv
+
+此结构体描述超帧算法模式信息。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [GraphicsAccelerate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_graphics_accelerate)
+
+**所在头文件：** [frame_generation_base.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/frame-generation-base-8h)
+
+## 汇总
+
+> phone | tablet | tv
+
+### 成员变量
+
+> phone | tablet | tv
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|
+|[FG_PredictionMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_graphics_accelerate#fg_predictionmode-1) [predictionMode](#predictionmode)|超帧预测算法模式，支持内插模式和外插模式。|
+|[FG_MeMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_graphics_accelerate#fg_memode-1) [meMode](#memode)|超帧运动估计算法模式，支持基础模式和增强模式。|
+
+## 结构体成员变量说明
+
+> phone | tablet | tv
+
+### meMode
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```c
+FG_MeMode FG_AlgorithmModeInfo::meMode
+```
+
+**描述**
+
+超帧运动估计算法模式，支持基础模式和增强模式。
+
+### predictionMode
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```c
+FG_PredictionMode FG_AlgorithmModeInfo::predictionMode
+```
+
+**描述**
+
+超帧预测算法模式，支持内插模式和外插模式。
+

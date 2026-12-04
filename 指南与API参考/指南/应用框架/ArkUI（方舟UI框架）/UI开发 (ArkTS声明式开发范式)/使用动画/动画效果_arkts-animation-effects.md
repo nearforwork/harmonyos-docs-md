@@ -1,0 +1,5 @@
+# 动画效果
+
+* **[阴影](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-shadow-effect)**   
+* **[色彩](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-color-effect)**   
+* **[模糊](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-blur)**   

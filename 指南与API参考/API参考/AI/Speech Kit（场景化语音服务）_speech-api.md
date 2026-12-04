@@ -1,0 +1,7 @@
+# Speech Kit（场景化语音服务）
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+
+* **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/speech-arkts)**   
+* **[ArkTS组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/speech-arkts-component)**   
+* **[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)**   

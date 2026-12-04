@@ -1,0 +1,63 @@
+# Rcp_DnsConfiguration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+DNS解析配置。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------------------------------|:-------|
+|[Rcp_DnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___dns_rule) * [dnsRules](#dnsrules)|DNS规则配置。|
+|[Rcp_DnsOverHttps](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___dns_over_https) [dnsOverHttps](#dnsoverhttps)|DOH配置。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### dnsOverHttps
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_DnsOverHttps Rcp_DnsConfiguration::dnsOverHttps
+```
+
+**描述**
+
+DOH配置。
+
+### dnsRules
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_DnsRule* Rcp_DnsConfiguration::dnsRules
+```
+
+**描述**
+
+DNS规则配置。
+
+[Rcp_DnsServers](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___dns_servers): 表示优先使用指定的DNS服务器解析主机名。
+
+[Rcp_StaticDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___static_dns_rule): 表示如果主机名匹配，则优先使用指定的地址。
+
+[Rcp_DynamicDnsRuleFunction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#rcp_dynamicdnsrulefunction): 表示优先使用函数中返回的地址。
+

@@ -1,0 +1,70 @@
+# ABR_Vector3
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+## 概述
+
+> phone | tablet | tv
+
+此结构体描述ABR三维向量。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [GraphicsAccelerate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_graphics_accelerate)
+
+**所在头文件：** [abr_base.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/abr-base-8h)
+
+## 汇总
+
+> phone | tablet | tv
+
+### 成员变量
+
+> phone | tablet | tv
+
+|名称|描述|
+|:------------|:---------|
+|float [x](#x)|三维向量的X轴数据。|
+|float [y](#y)|三维向量的Y轴数据。|
+|float [z](#z)|三维向量的Z轴数据。|
+
+## 结构体成员变量说明
+
+> phone | tablet | tv
+
+### x
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```c
+float ABR_Vector3::x
+```
+
+**描述**
+
+三维向量的X轴数据。
+
+### y
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```c
+float ABR_Vector3::y
+```
+
+**描述**
+
+三维向量的Y轴数据。
+
+### z
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```c
+float ABR_Vector3::z
+```
+
+**描述**
+
+三维向量的Z轴数据。
+

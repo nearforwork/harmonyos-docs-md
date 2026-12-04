@@ -1,0 +1,6 @@
+# Archetype
+
+* **[Overview](https://developer.huawei.com/consumer/cn/doc/games-references/archetype-overview-0000002476605281)**   
+* **[Archetype](https://developer.huawei.com/consumer/cn/doc/games-references/archetype-archetype-0000002443125316)**   
+* **[CopyContext](https://developer.huawei.com/consumer/cn/doc/games-references/archetype-copycontext-0000002443285192)**   
+* **[CopyMethod](https://developer.huawei.com/consumer/cn/doc/games-references/archetype-copymethod-0000002476685085)**   

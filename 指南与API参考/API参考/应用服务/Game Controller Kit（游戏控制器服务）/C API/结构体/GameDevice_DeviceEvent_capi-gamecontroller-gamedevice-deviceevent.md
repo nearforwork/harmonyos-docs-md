@@ -1,0 +1,20 @@
+# GameDevice_DeviceEvent
+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+
+
+```c
+typedef struct GameDevice_DeviceEvent GameDevice_DeviceEvent
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+定义设备状态变化事件。
+
+**起始版本：** 21
+
+**相关模块：** [GameController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-gamecontroller)
+
+**所在头文件：** [game_device_event.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-device-event-h)
+

@@ -1,0 +1,20 @@
+# OH_AudioRendererStruct
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_AudioRendererStruct OH_AudioRenderer;
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+声明输出音频渲染器。输出音频渲染器的实例被用来播放音频数据。
+
+**起始版本：** 10
+
+**相关模块：** [OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)
+
+**所在头文件：** [native_audiostream_base.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h)
+

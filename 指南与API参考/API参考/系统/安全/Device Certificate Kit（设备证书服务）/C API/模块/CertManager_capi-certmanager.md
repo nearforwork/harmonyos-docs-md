@@ -1,0 +1,20 @@
+# CertManager
+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+CertManager向应用提供证书管理能力，支持证书凭据的管理和操作，应用可以获取特定类型证书详情。
+
+**起始版本：** 22
+
+## 文件汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------|:-----------------|
+|[cm_native_api.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cm-native-api-h)|声明用于获取特定类型证书详情的接口。|
+

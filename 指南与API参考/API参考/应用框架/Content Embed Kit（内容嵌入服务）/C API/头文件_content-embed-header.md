@@ -1,0 +1,6 @@
+# 头文件
+
+* **[content_embed_common.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-common-h)**   
+* **[content_embed_document.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h)**   
+* **[content_embed_extension.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-extension-h)**   
+* **[content_embed_proxy.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-proxy-h)**   

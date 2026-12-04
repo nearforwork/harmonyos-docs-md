@@ -1,0 +1,33 @@
+# NetStack_Certificates
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct NetStack_Certificates {...} NetStack_Certificates
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义证书信息。
+
+**起始版本：** 12
+
+**相关模块：** [netstack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netstack)
+
+**所在头文件：** [net_ssl_c_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-ssl-c-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-------------|:--------|
+|char **content|证书的PEM内容。|
+|size_t length|证书数量。|
+

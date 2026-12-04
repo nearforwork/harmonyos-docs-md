@@ -1,0 +1,14 @@
+# RtmChannelMemberInfo
+
+|Class Info|
+|:--------------------------------------------|
+|public class RtmChannelMemberInfo RTM频道内成员信息。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:---------------|:-------------------------|:-----------------------|
+|OpenId|string|玩家ID。|
+|Status|int|RTM连接状态。 * 0：未连接 * 1：已连接|
+|PlayerProperties|Dictionary<string, string>|玩家自定义属性。|
+

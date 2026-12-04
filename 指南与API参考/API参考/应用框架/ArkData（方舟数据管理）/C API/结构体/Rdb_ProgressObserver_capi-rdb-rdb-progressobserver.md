@@ -1,0 +1,33 @@
+# Rdb_ProgressObserver
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct Rdb_ProgressObserver {...} Rdb_ProgressObserver
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+端云同步进度观察者。
+
+**起始版本：** 11
+
+**相关模块：** [RDB](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb)
+
+**所在头文件：** [relational_store.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-relational-store-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------|
+|void* context|端云同步进度观察者的上下文。|
+|[Rdb_ProgressCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-relational-store-h#rdb_progresscallback) callback|端云同步进度观察者的回调函数。|
+

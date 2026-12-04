@@ -1,0 +1,4 @@
+# 程序访问控制常见问题
+
+* **[移除已申请的权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/faqs-remove-permissions)**   
+* **[抓包/调试权限常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/faqs-permissions-debug)**   

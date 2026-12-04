@@ -1,0 +1,37 @@
+# 邀请用户参与测试
+
+测试版本发布、且到达测试时间后，您便可以邀请用户参与测试。HarmonyOS 开发者中心提供了多种邀请方式：
+
+* [通过邮件邀请用户](#section15888113814417)：测试任务开始，被邀请的用户会收到邮件通知，用户获取邮件中的邀请码前往AppTest兑换测试任务。
+* [通过公开链接邀请用户](#section11447163533618)：如果没有获取测试用户的华为账号，可以创建群组级公开链接分享给用户，无需拼接邀请码，用户点击链接即可查看测试任务。
+
+## 通过邮件邀请用户
+
+测试任务开始后，HarmonyOS 开发者中心会自动给测试版本选定的测试用户发送邮件，用户获取邮件中的邀请码前往AppTest客户端兑换测试任务后，即可参与测试。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/blQeeSWbTnuG1cWDaBlePQ/zh-cn_image_0000002793375327.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A6A0D22E29CB74E2B5F6406D1630E7D196A4992FE6837D1E80E8D7912F3851C "点击放大")
+
+**【邮件参与】**
+
+* 点击邮件中的"前往AppTest查看"。
+* 进入"参与测试步骤"页面获取邀请码。
+* 若未安装AppTest，需要点击页面步骤1中的"AppTest"跳转至应用市场安装AppTest客户端。
+* 打开AppTest客户端。若无其他测试任务，点击首页"兑换"按钮；若已有其他正在测试的应用，则点击右上角头像 >"兑换邀请"，输入邀请码兑换测试任务后即可安装测试应用。
+
+如果测试群组在邀请测试任务开始后又添加了新的测试用户，新加入的测试用户不会自动收到邀请测试邮件。您可以在用户列表中勾选对应用户点击"重新邀请"。
+
+## 通过公开链接邀请用户
+
+若创建测试群组时创建了公开链接，且配置测试版本选择测试用户时勾选了该群组，则可以将该群组的公开链接提供给用户。此方式无需提前收集用户的华为账号，亦无需每次单独拼接邀请码，使用更方便。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/61B5ke0_SvekautjLCszoA/zh-cn_image_0000002806112715.jpg?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB36631B90B20BC02AA75A2927E0159ACF6796E32CA4E370051DFAB700170B2 "点击放大")
+
+用户通过公开链接参与测试的方式如下：
+
+1. 开发者在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)添加测试用户页面获取公开链接，提供给用户。请注意，任何人都可以分享此链接。因此，未经您直接邀请的用户也可能会加入您的测试群组。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Rp37QWtNT0-Di2eoNc-4dw/zh-cn_image_0000002763976794.jpg?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B61A3D8CBCC4BF1990D2B416555CDAE054C40A3C9210FE6826AB98FD826A140F)
+2. 用户使用系统浏览器打开公开链接，基于AppTest安装情况，进行测试。
+   * 已安装AppTest：用户可以直接点击"前往AppTest查看"，进入测试应用详情页接受并安装。
+   * 未安装AppTest：点击第1步的蓝色文字"AppTest"，进入华为应用市场的AppTest应用详情页，先下载AppTest，安装AppTest后，返回公开链接页面，点击第2步"前往AppTest查看"即可下载测试应用。
+

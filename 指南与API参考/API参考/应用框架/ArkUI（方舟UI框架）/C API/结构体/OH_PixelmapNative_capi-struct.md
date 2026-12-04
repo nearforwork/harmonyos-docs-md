@@ -1,0 +1,20 @@
+# OH_PixelmapNative
+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_PixelmapNative
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义像素图信息。
+
+**起始版本：** 15
+
+**相关模块：** [WindowManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-windowmanager)
+
+**所在头文件：** [oh_window_comm.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-window-comm-h)
+

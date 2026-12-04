@@ -1,0 +1,20 @@
+# OH_AVDemuxer
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_AVDemuxer OH_AVDemuxer
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+为OH_AVDemuxer接口定义native层对象。
+
+**起始版本：** 10
+
+**相关模块：** [AVDemuxer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avdemuxer)
+
+**所在头文件：** [native_avdemuxer.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avdemuxer-h)
+

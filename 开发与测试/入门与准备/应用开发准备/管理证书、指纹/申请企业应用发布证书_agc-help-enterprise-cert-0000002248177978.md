@@ -1,0 +1,63 @@
+# 申请企业应用发布证书
+
+企业应用是指企业内部自研应用或者采购的三方应用，由于信息安全、网络保护等原因，无法上架华为应用市场，只能在企业内部通过企业私有应用商店或者本地离线安装等方式进行分发安装。
+
+企业应用支持格式为.hap或者.app。如果包含多个HAP、HSP文件，需[打包为.app格式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/packing-tool#app打包指令)，且在[工程级build-profile.json5文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app)中将[packOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app#section03812484215)的appWithSignedPkg属性配置为true，确保.app里的HAP/HSP包均被签名。
+
+企业应用无法上架华为应用市场进行公开或非公开发布，您可通过如下任意一种方式安装：
+
+* 通过上架企业私有应用商店（企业MDM应用）在企业内部进行统一分发安装。
+* 在搭载鸿蒙电脑专业版、企业版的PC设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)后本地直接安装。
+* 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)。
+
+> 注意
+>
+> 企业应用仅支持在搭载了[鸿蒙电脑专业版](https://qingyun.huawei.com/harmonyos-computer/harmonyos-enterprise/)、企业版的[擎云系列](https://qingyun.huawei.com/products-and-solutions/)设备上分发安装。
+
+在发布企业应用时，您需要使用企业应用发布证书和企业应用发布Profile手动签名后，才能编译构建正式发布包。请参考本文档申请并下载企业应用发布证书。
+
+## 申请开通权限
+
+您需满足如下条件，才可申请企业应用发布证书和发布Profile：
+
+1. [注册华为开发者账号](https://developer.huawei.com/consumer/cn/doc/start/registration-and-verification-0000001053628148)并[完成企业开发者实名认证](https://developer.huawei.com/consumer/cn/doc/start/ht-edrna-0000001154848578)
+2. 为企业应用发布单独[创建一个新的应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-create-app-0000002247955506)。
+3. 申请开通权限，方法如下：
+   * 申请须知：权限申请请使用企业邮箱提交，个人邮箱不予受理。
+   * 申请邮箱地址：agconnect@huawei.com。
+   * 邮件标题：[申请企业应用发布证书和发布Profile]-[应用名称]-[应用包名]-[APP ID]-[Developer ID]，Developer ID等查询方法可参见[查看应用信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-view-app-info-0000002282674569)。 注意
+     >
+     > 应用包名是HarmonyOS应用的唯一标识，同一款应用若使用不同类型的证书签名打包，需创建不同的应用包名。此处提供的"应用包名"为[步骤2](#ZH-CN_TOPIC_0000002818834341__li297391993410)创建的应用包名。
+   * 邮件正文：请说明申请原因，并复制以下内容至邮件正文： "我已明确知悉：企业应用无需上架华为应用市场，只可通过企业MDM应用以及离线安装器分发安装，仅支持鸿蒙电脑擎云系列设备。"
+
+   * 邮件请抄送华为应用生态对接人员或鸿蒙电脑擎云系列销售对接人员。**如无生态对接人请在邮件注明：暂无生态对接人。**
+
+## 准备工作
+
+* 请准备好[证书请求文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-manual#section1245916381106)。
+* 请确保您的账号角色已[获取"访问发布类证书"权限](https://developer.huawei.com/consumer/cn/doc/app/hdc-team-account-guide-0000002752529227#ZH-CN_TOPIC_0000002789634982__li554810202712)。
+
+## 操作步骤
+
+申请企业应用发布证书步骤如下：
+> 说明
+>
+> 每个账号仅可申请1个企业应用发布证书。
+
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
+2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/O8ZpQj4xTAWSEl7e158rFQ/zh-cn_image_0000002789636624.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E368A4F2B4AE13DE92F3B313B090CEC19A483E493638B6D625668E5E64C3EDD)
+
+3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/f1C_m6k4RW2Hx9mcmUaqJw/zh-cn_image_0000002789636628.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=02274B09B514CCE98A083C9D99076003564997AA4B402A84FE5941CDDC032C98)
+
+   |参数|说明|
+   |:------------|:-----------------|
+   |证书名称|自定义证书名称，不超过100个字符。|
+   |证书类型|选择"企业应用发布证书"。|
+   |选取证书请求文件（CSR）|上传准备好的证书请求文件。|
+
+4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续发布签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/yDxeZpKfSmyoU88vm6ppLw/zh-cn_image_0000002818836023.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A196A46325D5DF84FE066E2E8EAF06BBFE4AE3C93C3C4177CABDDA4F5A3FE09)
+
+   > 注意
+   > * 证书申请成功即为"生效"状态。若证书状态变为"失效"或"已吊销"，表示当前证书已不可用，且通过此证书申请的Profile也会全部失效或吊销。您需要重新申请证书与Profile。
+   > * 证书一旦废除将不可恢复，且通过此证书申请的Profile也会全部失效，请谨慎操作。
+

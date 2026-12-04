@@ -1,0 +1,70 @@
+# FIDO2_AuthenticatorMetadata
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+认证器元数据。
+
+**起始版本：** 6.0.0(20)
+
+**相关模块：** [FIDO2（通行密钥服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey)
+
+**所在头文件：** [fido2_api.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineauthentication_capi_header_fido2)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:-------------------------------------------------------------------------------------------------------------|:------------------------------------------|
+|[Uint8Buff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_uint8_buff) [aaguid](#aaguid)|认证器的唯一标识符。|
+|[FIDO2_Uvm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey#fido2_uvm-1) [uvm](#uvm)|支持的认证器类型。|
+|bool [isAvailable](#isavailable)|认证器是否可用。如果返回true，则表示认证器可用；返回false，表示认证器不可用。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+### aaguid
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+Uint8Buff FIDO2_AuthenticatorMetadata::aaguid
+```
+
+**描述**
+
+认证器的唯一标识符。
+
+### isAvailable
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+bool FIDO2_AuthenticatorMetadata::isAvailable
+```
+
+**描述**
+
+认证器是否可用。如果返回true，则表示认证器可用；返回false，表示认证器不可用。
+
+### uvm
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+FIDO2_Uvm FIDO2_AuthenticatorMetadata::uvm
+```
+
+**描述**
+
+支持的认证器类型。
+

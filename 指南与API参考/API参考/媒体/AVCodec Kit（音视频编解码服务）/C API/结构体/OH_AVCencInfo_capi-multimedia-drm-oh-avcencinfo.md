@@ -1,0 +1,20 @@
+# OH_AVCencInfo
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_AVCencInfo OH_AVCencInfo
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+AVCencInfo结构。
+
+**起始版本：** 12
+
+**相关模块：** [Multimedia_Drm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-multimedia-drm)
+
+**所在头文件：** [native_cencinfo.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-cencinfo-h)
+

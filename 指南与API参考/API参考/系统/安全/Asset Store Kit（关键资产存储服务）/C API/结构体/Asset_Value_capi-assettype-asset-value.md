@@ -1,0 +1,34 @@
+# Asset_Value
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef union {...} Asset_Value
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+关键资产属性的值（内容）。
+
+**起始版本：** 11
+
+**相关模块：** [AssetType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype)
+
+**所在头文件：** [asset_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-------------------------------------------------------------------------------------------------------------|:-------------------|
+|bool boolean|该字段用于传入bool类型的属性值。|
+|uint32_t u32|该字段用于传入uint32类型的属性值。|
+|[Asset_Blob](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-blob) blob|该字段用于传入bytes类型的属性值。|
+

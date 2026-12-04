@@ -1,0 +1,20 @@
+# OH_AudioSessionManager
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_AudioSessionManager OH_AudioSessionManager;
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+音频会话管理器结构体。用于管理音频会话。
+
+**起始版本：** 12
+
+**相关模块：** [OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)
+
+**所在头文件：** [native_audio_session_manager.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-session-manager-h)
+

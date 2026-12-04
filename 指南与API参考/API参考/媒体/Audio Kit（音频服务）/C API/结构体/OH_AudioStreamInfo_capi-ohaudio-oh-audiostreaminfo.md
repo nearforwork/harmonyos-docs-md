@@ -1,0 +1,35 @@
+# OH_AudioStreamInfo
+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+
+```c
+typedef struct OH_AudioStreamInfo {...} OH_AudioStreamInfo
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义音频流信息结构体，用于描述基本音频格式。
+
+**起始版本：** 19
+
+**相关模块：** [OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)
+
+**所在头文件：** [native_audiostream_base.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------|
+|int32_t samplingRate|音频流采样率。单位为赫兹（Hz）。|
+|[OH_AudioChannelLayout](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-channel-layout-h#oh_audiochannellayout) channelLayout|音频流声道布局。|
+|[OH_AudioStream_EncodingType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h#oh_audiostream_encodingtype) encodingType|音频流编码类型。|
+|[OH_AudioStream_SampleFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h#oh_audiostream_sampleformat) sampleFormat|音频流采样格式。|
+

@@ -1,0 +1,21 @@
+# Location
+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+提供用于查询位置开关状态、启动和停止定位的功能。
+
+**起始版本：** 13
+
+## 文件汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------|:-----------------------|
+|[oh_location.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-location-h)|定义查询位置开关状态、启动定位、停止定位的接口。|
+|[oh_location_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-location-type-h)|定义位置服务常用的属性。|
+

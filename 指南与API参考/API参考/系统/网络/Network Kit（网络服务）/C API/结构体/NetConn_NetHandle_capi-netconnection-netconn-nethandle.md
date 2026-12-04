@@ -1,0 +1,32 @@
+# NetConn_NetHandle
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct NetConn_NetHandle {...} NetConn_NetHandle
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+存放网络ID。
+
+**起始版本：** 11
+
+**相关模块：** [NetConnection](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netconnection)
+
+**所在头文件：** [net_connection_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-connection-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:------------|:-----|
+|int32_t netId|网络标识符。|
+

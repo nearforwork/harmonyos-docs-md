@@ -1,0 +1,21 @@
+# 设备
+
+* **[网络](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-network-type)**   
+* **[电话](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-telephony)**   
+* **[设备方向](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-device-orientation)**   
+* **[扫码](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-scan)**   
+* **[振动](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-vibrator)**   
+* **[电量](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-battery-info)**   
+* **[日历](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-calendar)**   
+* **[蓝牙-通用](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-bluetooth)**   
+* **[蓝牙-低功耗中心设备](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-ble)**   
+* **[联系人](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-contact)**   
+* **[Wi-Fi](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-wifi)**   
+* **[屏幕](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-screen)**   
+* **[加速计](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-accelerometer)**   
+* **[罗盘](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-compass)**   
+* **[陀螺仪](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-gyroscope)**   
+* **[键盘](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-keyboard)**   
+* **[剪贴板](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-clipboard)**   
+* **[加密](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-crypto)**   
+* **[内存](https://developer.huawei.com/consumer/cn/doc/atomic-references/apis-memory)**   

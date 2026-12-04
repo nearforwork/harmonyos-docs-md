@@ -1,0 +1,33 @@
+# Camera_CaptureEndInfo
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+
+```c
+typedef struct Camera_CaptureEndInfo {...} Camera_CaptureEndInfo
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+捕获结束信息。
+
+**起始版本：** 11
+
+**相关模块：** [OH_Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera)
+
+**所在头文件：** [camera.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------------|:----|
+|int32_t captureId|捕获id。|
+|int64_t frameCount|帧数。|
+

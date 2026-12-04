@@ -1,0 +1,20 @@
+# CryptoDigestApi
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+描述HarmonyOS为应用提供的摘要算法接口。
+
+**起始版本：** 12
+
+## 文件汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------|:--------|
+|[crypto_digest.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h)|定义摘要算法接口。|
+

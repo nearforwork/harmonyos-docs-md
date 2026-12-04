@@ -1,0 +1,67 @@
+# 如何实现基于StyledString的气泡动态适配
+
+## 问题现象
+
+如何根据StyledString文本高度动态调整气泡的高度？
+
+## 效果预览
+
+可以看到气泡大小会跟随StyledString而变化。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/-8say-m3QjKpcU9Nm-HjKg/zh-cn_image_0000002628394678.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=50ED3433F1A90AA1DFF12D9E492578BC291E7236E752367E2089DF6DA06D321D "点击放大")
+
+## 背景知识
+
+* [StyledString](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-styled-string#styledstring)对象支持灵活设置文本样式，可通过TextController的[setStyledString](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#setstyledstring12)方法与Text组件绑定，也可通过RichEditor组件的控制器方法与RichEditor组件关联。
+* [objectFit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#objectfit)方法用于设置图片的填充效果。
+
+## 解决方案
+
+气泡高度的动态调整可通过Column自适应Text内容实现，StyledString提供样式化文本内容，其高度由Text组件渲染后自动传递给Column。
+
+```ts
+@Builder
+function bubbleBackgroundOne() {
+  Image($r('app.media.backgroundcolorgray')) // 此处'backgroundcolorgray'仅作示例，请开发者自行替换。
+    .objectFit(ImageFit.Fill)
+    .width('100%')
+    .height('100%');
+}
+
+@Entry
+@Component
+struct StyledStringDemo {
+  styledString1: StyledString = new StyledString('运动45分钟');
+  mutableStyledString1: MutableStyledString = new MutableStyledString('运动35分钟');
+  controller1: TextController = new TextController();
+  controller2: TextController = new TextController();
+
+  async onPageShow() {
+    this.controller1.setStyledString(this.styledString1);
+    this.controller2.setStyledString(this.mutableStyledString1);
+  }
+
+  build() {
+    Row() {
+      Column() {
+    // 显示属性字符串
+        Text(undefined, { controller: this.controller1 });
+        Text(undefined, { controller: this.controller2 });
+        Text('测试')
+          .onClick(async () => {
+            this.styledString1 = new StyledString('运动45分钟XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX');
+            this.controller1.setStyledString(this.styledString1);
+          })
+      }
+      .background(bubbleBackgroundOne)
+      .padding(10)
+      .borderRadius(5)
+      .width('100%');
+    }
+    .height('100%')
+    .width('100%')
+    .padding(10);
+  }
+}
+```
+

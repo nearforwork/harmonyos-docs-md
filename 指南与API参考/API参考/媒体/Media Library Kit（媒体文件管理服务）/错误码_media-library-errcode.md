@@ -1,0 +1,3 @@
+# 错误码
+
+* **[媒体库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-medialibrary)**   

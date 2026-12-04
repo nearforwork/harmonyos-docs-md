@@ -1,0 +1,4 @@
+# 同层渲染
+
+* **[同层渲染](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-same-layer)**   
+* **[同层渲染原生组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/same-layer-rendering-native-component)**   

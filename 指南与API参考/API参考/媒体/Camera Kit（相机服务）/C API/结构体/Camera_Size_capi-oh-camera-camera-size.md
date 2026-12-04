@@ -1,0 +1,33 @@
+# Camera_Size
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+
+```c
+typedef struct Camera_Size {...} Camera_Size
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+大小参数。
+
+**起始版本：** 11
+
+**相关模块：** [OH_Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera)
+
+**所在头文件：** [camera.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------|:--------|
+|uint32_t width|宽度，单位为像素。|
+|uint32_t height|高度，单位为像素。|
+

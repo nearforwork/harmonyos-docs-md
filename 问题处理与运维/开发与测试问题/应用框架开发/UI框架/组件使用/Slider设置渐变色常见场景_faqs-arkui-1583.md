@@ -1,0 +1,146 @@
+# Slider设置渐变色常见场景
+
+## 问题现象
+
+Slider组件设置渐变色效果可能遇到以下场景：
+
+场景一：Slider组件如何将滑块设置为渐变色效果？
+
+场景二：Slider组件如何将滑动条设置为渐变色效果？
+
+场景三：Slider组件如何将滑轨设置为渐变色效果？
+
+预期效果：
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/e2fxyghWR0yWqpdn0AlL2A/zh-cn_image_0000002658969517.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB9E0D10311FE62BDB40109062BD124E3515E2F3D8CD7B92B8B5ECECA69889DF)
+
+实际效果：
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ZQ_l_eljSXWF43_hacJcMA/zh-cn_image_0000002628610298.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3ED6D8FAB67150E3BD3C0DB06913F0A22FED4031CA030370F0FE3B8518912F4)
+
+场景四：如何实现Slider组件滑动条颜色为渐变色时，滑动条颜色不压缩？
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xYqgV71IQ3CSot6ZssG8Fw/zh-cn_image_0000002658849561.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE0A0F8E272EAB6E03FE14F33B6001D2DA76869BC467B53FC14FF491D15D136 "点击放大")
+
+## 背景知识
+
+* [Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)：滑动条组件，通常用于快速调节设置值，如音量调节、亮度调节等应用场景。
+* [trackColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider#trackcolor)：设置滑轨的背景颜色。
+* [selectedColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider#selectedcolor18)：设置滑轨的已滑动部分颜色。
+
+## 解决方案
+
+场景一：滑块设置为渐变色效果，可参考官网示例：[滑块设置渐变色](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider#示例8滑块设置渐变色)。
+
+场景二：滑动条设置为渐变色效果，可参考官网示例：[设置滑动条渐变色](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider#示例4设置滑动条渐变色)。
+
+场景三：实现滑轨设置渐变色效果，有以下三种方案：
+
+* 方案一：从API version 23开始，新增[trackColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider#trackcolormetrics23)接口。详见官网示例：[设置滑轨的背景颜色](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider#示例9设置滑轨的背景颜色)。
+* 方案二：设置滑轨背景色为渐变色，将已滑动区域颜色设为透明，透出下层滑轨背景的渐变色，从而实现整个滑轨颜色统一。示例代码如下：
+
+  ```ts
+  @Entry
+  @Component
+  struct PageLinearGradientOne {
+    @State trackColor: LinearGradient = new LinearGradient([
+      { color: '#0A59F7', offset: 0 },
+      { color: '#F1F3F5', offset: 0.5 },
+      { color: '#FE0000', offset: 1 }
+    ]);
+
+    build() {
+      Column() {
+        Slider({ style: SliderStyle.OutSet, value: 50 })
+          .trackColor(this.trackColor) // 设置滑轨背景为渐变色
+          .selectedColor(Color.Transparent) // 设置滑轨已滑动部分为透明色
+          .onChange((value: number) => {
+            console.info(value.toString());
+          });
+      }.margin({ top: 12, bottom: 12 });
+    }
+  }
+  ```
+
+  效果如图：
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/o2f_0_NCTzegU6Q6rwHkMQ/zh-cn_image_0000002628770196.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF89A0FA23C9C6B86EF147BC99601CA09EB922DAEF8521CCA8BD5FA05AA0FE2 "点击放大")
+* 方案三：将滑轨的背景颜色及已滑动部分颜色均设置成渐变色。示例代码如下：
+
+  ```ts
+  @Entry
+  @Component
+  struct PageLinearGradientTwo {
+    @State trackColor: LinearGradient = new LinearGradient([
+      { color: '#0A59F7', offset: 0 },
+      { color: '#F1F3F5', offset: 0.5 },
+      { color: '#FE0000', offset: 1 }
+    ]);
+    @State selectedColor: LinearGradient = new LinearGradient([
+      { color: '#ff88f70a', offset: 0 },
+      { color: '#ff0a0a0a', offset: 0.5 },
+      { color: '#ff03fdfd', offset: 1 }
+    ]);
+
+    build() {
+      Column() {
+        Slider({ style: SliderStyle.OutSet, value: 50 })
+          .trackColor(this.trackColor) // 设置滑轨背景为渐变色
+          .selectedColor(this.selectedColor) // 设置滑轨已滑动部分为渐变色
+          .onChange((value: number) => {
+            console.info(value.toString());
+          });
+      }.margin({ top: 12, bottom: 12 });
+    }
+  }
+  ```
+
+  效果如图：
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/SNbBgk_yTpqgvik0VXk_Rw/zh-cn_image_0000002658969519.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEED874B7D65583D4219BA684BAAFEDD6A4B849C440885E1B2C373FA296B10B9 "点击放大")
+* 场景四：当滑轨的背景颜色为渐变色时，滑块滑动过程中未选择部分的颜色渐变不会产生压缩效果。因此，为了实现滑轨已选择部分为渐变色且不压缩，可以将滑轨的背景颜色设置为渐变色，并通过设置reverse属性为true来将滑动条取值范围设置为反向，从而将已选择部分和未选择部分替换，实现渐变色不压缩的效果。
+
+  ```ts
+  @Entry
+  @Component
+  struct SliderExample {
+    @State selectValue: number = 40;
+    @State colorGradient: LinearGradient =
+      new LinearGradient([{ color: '#ff0a0a0a', offset: 0 }, { color: '#fff80303', offset: 1 }]);
+    @State value: number = 60;
+
+    build() {
+      Column({ space: 8 }) {
+        Row() {
+          Slider({
+            value: this.selectValue,
+            min: 0,
+            max: 100,
+            style: SliderStyle.OutSet,
+          // 设置滑动条取值范围为反向
+            reverse: true
+          })
+         // 设置滑轨的背景颜色为渐变色
+            .trackColor(this.colorGradient)
+          // 设置滑轨的已滑动部分颜色为白色，排除干扰
+            .selectedColor(Color.White)
+            .onChange((value: number) => {
+              this.selectValue = value;
+          // 滑动取值范围取反后，使用总体减去已选择数值为现在选择数值
+              this.value = 100 - this.selectValue;
+            })
+            .trackThickness(10)
+            .blockSize({ width: 10, height: 10 })
+       // toFixed(0)将滑动条返回值处理为整数精度
+          Text(this.value.toFixed(0)).fontSize(12)
+        }
+        .width('80%')
+      }.width('100%')
+    }
+  }
+  ```
+
+  效果如下：
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/kax6yLVcQLCotPax0d7gBQ/zh-cn_image_0000002628610300.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=817713FD5638B6341E94D9C8784CD3BEDCF85CC084E1FA6C799F3A3652A187D9 "点击放大")
+

@@ -1,0 +1,33 @@
+# Camera_StatusInfo
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+
+```c
+typedef struct Camera_StatusInfo {...} Camera_StatusInfo
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+相机状态信息。
+
+**起始版本：** 11
+
+**相关模块：** [OH_Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera)
+
+**所在头文件：** [camera.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------------|:------|
+|[Camera_Device](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera-camera-device)* camera|相机实例。|
+|[Camera_Status](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-h#camera_status) status|当前相机状态。|
+

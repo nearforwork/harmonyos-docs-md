@@ -1,0 +1,57 @@
+# Uint8Buff
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+定义uint8_t字节流。
+
+**起始版本：** 6.0.0(20)
+
+**相关模块：** [FIDO2（通行密钥服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey)
+
+**所在头文件：** [fido2_api.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineauthentication_capi_header_fido2)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:-------------------------|:------|
+|uint32_t [length](#length)|字节流的长度。|
+|uint8_t* [val](#val)|字节流的值。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+### length
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+uint32_t Uint8Buff::length
+```
+
+**描述**
+
+字节流的长度。
+
+### val
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+uint8_t* Uint8Buff::val
+```
+
+**描述**
+
+字节流的值。
+

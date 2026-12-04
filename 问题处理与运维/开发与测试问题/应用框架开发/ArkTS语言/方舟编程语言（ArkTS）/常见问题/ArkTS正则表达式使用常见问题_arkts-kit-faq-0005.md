@@ -1,0 +1,17 @@
+# ArkTS正则表达式使用常见问题
+
+**Q：如何使用正则表达式？**
+
+**A**：首先使用new RegExp()定义一个正则表达式：
+
+```ts
+const reg = new RegExp('ba');
+```
+
+然后，通过test() 方法检测字符串是否匹配，如果字符串中有匹配的值返回true，否则返回false：
+
+```ts
+const res = reg.test('bar');
+console.info('result', res);
+```
+

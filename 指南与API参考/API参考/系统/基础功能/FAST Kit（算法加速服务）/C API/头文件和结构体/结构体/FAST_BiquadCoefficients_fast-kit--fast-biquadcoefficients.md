@@ -1,0 +1,103 @@
+# FAST_BiquadCoefficients
+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+定义单精度二阶（biquad）IIR滤波器节的系数（直接I型或II型）。
+
+传递函数：H(z) = (b0 + b1z⁻¹ + b2z⁻²) / (1 + a1z⁻¹ + a2z⁻²)
+> 注意
+>
+> 分母中的1实际上为系数a0归一化后的结果。
+
+**系统能力：** SystemCapability.FAST.Core
+
+**起始版本：** 6.1.1(24)
+
+**相关模块：** [FAST](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-fast)
+
+**所在头文件：** [fast_dsp_common.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-fast-dsp-common-8h)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:--------------|:--------|
+|float [a1](#a1)|z⁻¹ 分母系数。|
+|float [a2](#a2)|z⁻² 分母系数。|
+|float [b0](#b0)|z⁰ 分子系数。|
+|float [b1](#b1)|z⁻¹ 分子系数。|
+|float [b2](#b2)|z⁻² 分子系数。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+### a1
+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+
+```c
+float FAST_BiquadCoefficients::a1
+```
+
+**描述**
+
+z⁻¹ 分母系数。
+
+### a2
+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+
+```c
+float FAST_BiquadCoefficients::a2
+```
+
+**描述**
+
+z⁻² 分母系数。
+
+### b0
+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+
+```c
+float FAST_BiquadCoefficients::b0
+```
+
+**描述**
+
+z⁰ 分子系数。
+
+### b1
+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+
+```c
+float FAST_BiquadCoefficients::b1
+```
+
+**描述**
+
+z⁻¹ 分子系数。
+
+### b2
+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+
+```c
+float FAST_BiquadCoefficients::b2
+```
+
+**描述**
+
+z⁻² 分子系数。
+

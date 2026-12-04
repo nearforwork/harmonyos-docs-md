@@ -1,0 +1,503 @@
+# Class (UserAgentMetadata)
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+UserAgentMetadata是ArkWeb框架中用于配置User-Agent Client Hints（UA客户端提示）完整元数据的类。User-Agent Client Hints是一种现代化的HTTP请求标头机制，通过一组Sec-CH-UA系列标头向服务器报告客户端信息，替代传统User-Agent字符串实现更安全、更细粒度的浏览器身份标识。通过UserAgentMetadata，应用可以自定义Web组件向服务器报告的所有客户端信息字段。
+> 说明
+>
+> * 本模块首批接口从API version 24开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
+>
+> * 本Class首批接口从API version 24开始支持。
+>
+> * 示例效果请以真机运行为准。
+
+## setBrandVersionList
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setBrandVersionList(brandVersionList: Array<UserAgentBrandVersion>): void
+
+设置品牌和版本信息。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:---------------|:-----------------------------------------------------------------------------------------------------------------------------------------|:-|:-------------------------------------------------|
+|brandVersionList|Array<[UserAgentBrandVersion](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-useragentbrandversion)>|是|对应请求标头的Sec-CH-UA-Full-Version-List。空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getBrandVersionList
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getBrandVersionList(): Array<UserAgentBrandVersion>
+
+获取品牌和版本信息列表。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：[{"brand":"Chromium","version":[ChromeCompatibleVersion](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-default-useragent#默认user-agent结构)}, {"brand":"ArkWeb","version":[OSVersion](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-default-useragent#默认user-agent结构)}]。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----------------------------------------------------------------------------------------------------------------------------------------|:---------|
+|Array<[UserAgentBrandVersion](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-useragentbrandversion)>|品牌和版本信息列表。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setArchitecture
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setArchitecture(arch: string): void
+
+设置平台的架构类型。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:---|:-----|:-|:------------------------------------|
+|arch|string|是|对应请求标头的Sec-CH-UA-Arch。空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getArchitecture
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getArchitecture(): string
+
+获取平台的架构类型。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：""。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----|:------|
+|string|平台架构类型。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setBitness
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setBitness(bitness: string): void
+
+设置平台的位数类型。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:------|:-----|:-|:---------------------------------------|
+|bitness|string|是|对应请求标头的Sec-CH-UA-Bitness。空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getBitness
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getBitness(): string
+
+获取平台的位数类型。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：Desktop："64"，其他设备：""。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----|:----|
+|string|平台位数。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setFormFactors
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setFormFactors(formFactors: Array<UserAgentFormFactor>): void
+
+设置设备形态信息，如手机、平板等。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:----------|:-----------------------------------------------------------------------------------------------------------------------------------------|:-|:-------------------------------------------|
+|formFactors|Array<[UserAgentFormFactor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#useragentformfactor24)>|是|对应请求标头的Sec-CH-UA-Form-Factor。空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getFormFactors
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getFormFactors(): Array<UserAgentFormFactor>
+
+获取设备形态信息，如手机、平板等。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机："Mobile"、手表："Watch"、车机："Automotive"、PC："Desktop"、平板："Tablet"。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----------------------------------------------------------------------------------------------------------------------------------------|:------|
+|Array<[UserAgentFormFactor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#useragentformfactor24)>|设备形态信息。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setFullVersion
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setFullVersion(fullVersion: string): void
+
+设置完整版本号。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:----------|:-----|:-|:--------------------------------------------|
+|fullVersion|string|是|对应请求标头的Sec-CH-UA-Full-Version。空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getFullVersion
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getFullVersion(): string
+
+获取完整版本号。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：""。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----|:-----|
+|string|完整版本号。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setMobile
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setMobile(isMobile: boolean): void
+
+设置是否为移动设备。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:-------|:------|:-|:-----------------------------------------------------------|
+|isMobile|boolean|是|对应请求标头的Sec-CH-UA-Mobile。表示设备是否为移动设备。true为是移动设备，false为不是移动设备。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getMobile
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getMobile(): boolean
+
+获取是否为移动设备。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机: true，手表、车机、平板、大屏: false。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:------|:------------------------------|
+|boolean|是否为移动设备，true为移动设备，false为不是移动设备。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setModel
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setModel(model: string): void
+
+设置设备型号。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:----|:-----|:-|:--------------------------------------|
+|model|string|是|对应请求标头的Sec-CH-UA-Model。 空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getModel
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getModel(): string
+
+获取设备型号。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机根据const.product.model取设备型号；手表、大屏、车机、PC、平板：""。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----|:----|
+|string|设备型号。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setPlatform
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setPlatform(platform: string): void
+
+设置操作系统名称。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:-------|:-----|:-|:----------------------------------------|
+|platform|string|是|对应请求标头的Sec-CH-UA-Platform。空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getPlatform
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getPlatform(): string
+
+获取操作系统名称。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为："HarmonyOS"。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----|:------|
+|string|操作系统名称。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setPlatformVersion
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setPlatformVersion(platformVersion: string): void
+
+设置操作系统版本号。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:--------------|:-----|:-|:------------------------------------------------|
+|platformVersion|string|是|对应请求标头的Sec-CH-UA-Platform-Version。空代表使用ArkWeb默认值。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getPlatformVersion
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getPlatformVersion(): string
+
+获取操作系统版本号。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：按HarmonyOS平台版本号规则，同const.product.os.dist.version。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:-----|:-------|
+|string|操作系统版本号。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## setWow64
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+setWow64(isWow64: boolean): void
+
+设置二进制文件是否在64位Windows上以32位模式运行。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:------|:------|:-|:--------------------------------------------------------------------|
+|isWow64|boolean|是|对应请求标头的Sec-CH-UA-WoW64。表示二进制文件是否在64位Windows上以32位模式运行。true为是，false为不是。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+
+## getWow64
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+getWow64(): boolean
+
+获取二进制文件是否是在64位Windows上以32位模式运行。
+> 说明
+>
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：false。
+>
+> * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+
+**系统能力：** SystemCapability.Web.Webview.Core
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**返回值：**
+
+|类型|说明|
+|:------|:---------------------------------------------|
+|boolean|表示二进制文件是否在64位Windows上以32位模式运行。true为是，false为不是。|
+
+**示例：**
+
+完整示例代码参考[setUserAgentClientHintsEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentclienthintsenabled24)。
+

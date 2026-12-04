@@ -1,0 +1,7 @@
+# 应用权限管控
+
+* **[应用权限管控概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-permission-mgmt-overview)**   
+* **[申请应用权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request-app-permissions)**   
+* **[应用权限列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-permissions)**   
+* **[应用权限组列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-permission-group-list)**   
+* **[程序访问控制常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/faqs-access-token)**   

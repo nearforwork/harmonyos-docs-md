@@ -1,0 +1,33 @@
+# Ethernet_NetAddrList
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+
+```c
+typedef struct Ethernet_NetAddrList {...} Ethernet_NetAddrList
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+以太网网卡网络地址列表。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [NetEthernet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netethernet)
+
+**所在头文件：** [net_ethernet_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-ethernet-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------|
+|[Ethernet_NetAddrInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netethernet-ethernet-netaddrinfo) netAddrList[ETHERNET_MAX_NET_SIZE]|以太网网络地址列表。|
+|int32_t netAddrListSize|netAddrList的实际大小。|
+

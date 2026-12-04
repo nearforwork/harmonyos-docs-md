@@ -1,0 +1,34 @@
+# Rdb_KeyData
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+union Rdb_KeyData { ... } *data
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+存放变化的具体数据。
+
+**起始版本：** 11
+
+**相关模块：** [RDB](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb)
+
+**所在头文件：** [relational_store.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-relational-store-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:---------------|:---------------|
+|uint64_t integer|存放uint64_t类型的数据。|
+|double real|存放double类型的数据。|
+|const char* text|存放字符串类型的数据。|
+

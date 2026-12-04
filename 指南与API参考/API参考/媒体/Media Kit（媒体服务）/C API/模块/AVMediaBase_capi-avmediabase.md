@@ -1,0 +1,21 @@
+# AVMediaBase
+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义AVMedia的结构体和枚举类型。
+
+**起始版本：** 23
+
+## 文件汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:------------------------------------------------------------------------------------------------------|:------------------|
+|[avmedia_base.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avmedia-base-h)|定义AVMedia的结构体和枚举类型。|
+|[avmetakeys.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avmetakeys-h)|定义音视频元数据键。|
+

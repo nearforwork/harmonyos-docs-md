@@ -1,0 +1,33 @@
+# OhosImageSourceDelayTimeList
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+struct OhosImageSourceDelayTimeList {...}
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义图像源延迟时间列表。由[OH_ImageSource_GetDelayTime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-image-source-mdk-h#oh_imagesource_getdelaytime)获取。
+
+**起始版本：** 10
+
+**相关模块：** [Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-image)
+
+**所在头文件：** [image_source_mdk.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-image-source-mdk-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:---------------------|:------------|
+|int32_t* delayTimeList|图像源延迟时间列表头地址。|
+|size_t size = 0|图像源延迟时间列表大小。|
+

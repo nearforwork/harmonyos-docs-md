@@ -1,0 +1,59 @@
+# AREngine_ClipPlaneDistance
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+## 概述
+
+> phone | tablet | tv
+
+裁剪平面距离数据。
+
+作为[HMS_AREngine_ARCamera_GetProjectionMatrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine#hms_arengine_arcamera_getprojectionmatrix)接口输入。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [AR Engine](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine)
+
+**所在头文件：** [ar_engine_core.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-header-file)
+
+## 汇总
+
+> phone | tablet | tv
+
+### 成员变量
+
+> phone | tablet | tv
+
+|名称|描述|
+|:------------------|:---------------------|
+|float [near](#near)|OpenGL近裁剪平面距离，单位为米（m）。|
+|float [far](#far)|OpenGL远裁剪平面距离，单位为米（m）。|
+
+## 结构体成员变量说明
+
+> phone | tablet | tv
+
+### far
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```cpp
+float AREngine_ClipPlaneDistance::far
+```
+
+**描述**
+
+OpenGL远裁剪平面距离，单位为米（m）。
+
+### near
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```cpp
+float AREngine_ClipPlaneDistance::near
+```
+
+**描述**
+
+OpenGL近裁剪平面距离，单位为米（m）。
+

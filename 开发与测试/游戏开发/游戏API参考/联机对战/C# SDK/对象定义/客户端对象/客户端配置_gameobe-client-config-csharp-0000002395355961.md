@@ -1,0 +1,4 @@
+# 客户端配置
+
+* **[ClientConfig](https://developer.huawei.com/consumer/cn/doc/games-references/gameobe-clientconfig-csharp-0000002361516120)**   
+* **[Signature](https://developer.huawei.com/consumer/cn/doc/games-references/gameobe-signature-csharp-0000002395196065)**   

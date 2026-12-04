@@ -1,0 +1,11 @@
+# EmailVerifyCode
+
+Email验证码信息类。
+
+## Parameters
+
+|Name|Type|Description|
+|:----|:------|:------------------|
+|kind|'email'|标识当前的验证码类型为Email类型。|
+|email|string|Email账号。|
+

@@ -1,0 +1,26 @@
+# AudioDecoder
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+AudioDecoder模块提供用于音频解码功能的函数。
+
+**系统能力：** SystemCapability.Multimedia.Media.AudioDecoder
+
+**起始版本：** 9
+
+**废弃版本：** 11
+
+**替代建议：** 当前模块下的接口均已废弃，开发者可使用[AudioCodec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-audiocodec)完成对应功能开发，单个接口的替代关系可查阅具体的接口说明。
+
+## 文件汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:------------------------------------------------------------------------------------------------------------------------------------|:-----------------|
+|[native_avcodec_audiodecoder.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avcodec-audiodecoder-h)|音频解码Native API的声明。|
+

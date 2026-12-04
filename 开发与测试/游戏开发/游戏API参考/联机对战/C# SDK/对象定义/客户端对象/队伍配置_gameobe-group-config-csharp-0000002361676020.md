@@ -1,0 +1,6 @@
+# 队伍配置
+
+* **[CreateGroupConfig](https://developer.huawei.com/consumer/cn/doc/games-references/gameobe-creategroupconfig-csharp-0000002395355977)**   
+* **[JoinGroupConfig](https://developer.huawei.com/consumer/cn/doc/games-references/gameobe-joingroupconfig-csharp-0000002361516132)**   
+* **[LeaveGroupConfig](https://developer.huawei.com/consumer/cn/doc/games-references/gameobe-leavegroupconfig-csharp-0000002395196077)**   
+* **[DismissGroupConfig](https://developer.huawei.com/consumer/cn/doc/games-references/gameobe-dismissgroupconfig-csharp-0000002361676024)**   

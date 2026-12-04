@@ -1,0 +1,20 @@
+# OH_LowPowerAVSink_Capability
+
+> phone 20+ | 2in1 20+ | tablet 20+
+
+```c
+typedef struct OH_LowPowerAVSink_Capability OH_LowPowerAVSink_Capability
+```
+
+## 概述
+
+> phone | 2in1 | tablet
+
+OH_LowPowerAVSink_Capability的前向声明。
+
+**起始版本：** 20
+
+**相关模块：** [AVSinkBase](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avsinkbase)
+
+**所在头文件：** [lowpower_avsink_base.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-lowpower-avsink-base-h)
+

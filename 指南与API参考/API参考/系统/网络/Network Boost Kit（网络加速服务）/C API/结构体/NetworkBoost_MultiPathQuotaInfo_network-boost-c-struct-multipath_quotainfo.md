@@ -1,0 +1,57 @@
+# NetworkBoost_MultiPathQuotaInfo
+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+多网配额信息，包含配额次数信息和时长信息。
+
+**起始版本：** 6.0.2(22)
+
+**相关模块：** [NetworkBoost](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-overview)
+
+**所在头文件：** [network_boost_handover.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-files-handover)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:-----------------------------|:-----------|
+|uint16_t [count](#count)|配额次数信息。|
+|uint16_t [duration](#duration)|配额时长信息，单位为s。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+## count
+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+
+```c
+uint16_t NetworkBoost_MultiPathQuotaInfo::count
+```
+
+**描述**
+
+配额次数信息。
+
+## duration
+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+
+```c
+uint16_t NetworkBoost_MultiPathQuotaInfo::duration
+```
+
+**描述**
+
+配额时长信息，单位为s。
+

@@ -1,0 +1,7 @@
+# User Authentication Kit
+
+|操作|旧版本|新版本|d.ts文件|
+|:----|:------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------|:------------------------------|
+|删除错误码|类名：UserAuthInstance； API声明：start(): void; 差异内容：12500001,12500004,12500007|类名：UserAuthInstance； API声明：start(): void; 差异内容：NA|api/@ohos.userIAM.userAuth.d.ts|
+|新增API|NA|类名：UserAuthTipCode； API声明：COMPARE_FAILURE_WITH_FROZEN = 7 差异内容：COMPARE_FAILURE_WITH_FROZEN = 7|api/@ohos.userIAM.userAuth.d.ts|
+

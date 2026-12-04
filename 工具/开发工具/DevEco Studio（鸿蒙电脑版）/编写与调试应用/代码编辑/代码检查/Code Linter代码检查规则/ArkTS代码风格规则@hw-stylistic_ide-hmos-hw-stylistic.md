@@ -1,0 +1,20 @@
+# ArkTS代码风格规则@hw-stylistic
+
+* **[@hw-stylistic/array-bracket-spacing](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-array-bracket-spacing)**   
+* **[@hw-stylistic/brace-style](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-brace-style-stylistic)**   
+* **[@hw-stylistic/comma-spacing](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-comma-spacing-stylistic)**   
+* **[@hw-stylistic/curly](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-curly)**   
+* **[@hw-stylistic/file-naming-convention](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-file-naming-convention)**   
+* **[@hw-stylistic/indent](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-indent)**   
+* **[@hw-stylistic/keyword-spacing](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-keyword-spacing-stylistic)**   
+* **[@hw-stylistic/max-len](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-max-len)**   
+* **[@hw-stylistic/no-multi-spaces](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-no-multi-spaces)**   
+* **[@hw-stylistic/no-tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-no-tabs)**   
+* **[@hw-stylistic/object-property-newline](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-object-property-newline)**   
+* **[@hw-stylistic/one-var-declaration-per-line](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-one-var-declaration-per-line)**   
+* **[@hw-stylistic/operator-linebreak](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-operator-linebreak)**   
+* **[@hw-stylistic/quotes](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-quotes-stylistic)**   
+* **[@hw-stylistic/semi-spacing](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-semi-spacing)**   
+* **[@hw-stylistic/space-before-blocks](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-space-before-blocks)**   
+* **[@hw-stylistic/space-before-function-paren](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-space-before-function-paren-stylistic)**   
+* **[@hw-stylistic/space-infix-ops](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-space-infix-ops-stylistic)**   

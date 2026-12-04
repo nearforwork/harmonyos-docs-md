@@ -1,0 +1,22 @@
+# 设备支持类型
+
+模拟器在不同系统上支持的设备类型见下表。
+
+|系统类型|设备类型|产品类型|备注|
+|:----------------------|:-------|:------------|:------------------------------------------------------------------------------------------------------|
+|Windows(X86) macOS(ARM)|Phone|Phone直板机|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 从6.1.0(23)开始，阔折叠品类下新增Pura X Max设备型号。 从26.0.1版本开始，三折叠品类下新增Mate XT2设备型号。|
+|Windows(X86) macOS(ARM)|Phone|Foldable双折叠|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 从6.1.0(23)开始，阔折叠品类下新增Pura X Max设备型号。 从26.0.1版本开始，三折叠品类下新增Mate XT2设备型号。|
+|Windows(X86) macOS(ARM)|Phone|WideFold阔折叠|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 从6.1.0(23)开始，阔折叠品类下新增Pura X Max设备型号。 从26.0.1版本开始，三折叠品类下新增Mate XT2设备型号。|
+|Windows(X86) macOS(ARM)|Phone|TripleFold三折叠|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 从6.1.0(23)开始，阔折叠品类下新增Pura X Max设备型号。 从26.0.1版本开始，三折叠品类下新增Mate XT2设备型号。|
+|Windows(X86) macOS(ARM)|Tablet|Tablet|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。|
+|Windows(X86) macOS(ARM)|2in1|2in1|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。|
+|Windows(X86) macOS(ARM)|2in1|2in1 Foldable|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 从26.0.1版本开始，2in1 Foldable品类下新增MateBook Fold S设备型号。|
+|Windows(X86) macOS(ARM)|Wearable|Wearable|-|
+|Windows(X86) macOS(ARM)|Wearable|WearableKid|-|
+|Windows(X86) macOS(ARM)|TV|TV|仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。|
+|Windows(X86) macOS(ARM)|Car|Car|从26.0.0版本开始，仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。|
+
+> 说明
+>
+> 使用x86模拟器时，C++工程及三方库需要编译出x86_64版本的so，请在工程级或模块级build-profile.json5的externalNativeOptions/abiFilters的值中增加"x86_64"，具体编译配置请参见[externalNativeOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-cpp#section0721057575)。
+

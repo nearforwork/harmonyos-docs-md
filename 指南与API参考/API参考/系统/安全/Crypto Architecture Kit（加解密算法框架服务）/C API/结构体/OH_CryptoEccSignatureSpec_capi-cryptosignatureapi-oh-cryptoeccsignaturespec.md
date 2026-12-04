@@ -1,0 +1,20 @@
+# OH_CryptoEccSignatureSpec
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct OH_CryptoEccSignatureSpec OH_CryptoEccSignatureSpec
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+ECC签名规格结构体，表示ECC签名规格。
+
+**起始版本：** 20
+
+**相关模块：** [CryptoSignatureApi](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptosignatureapi)
+
+**所在头文件：** [crypto_signature.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h)
+

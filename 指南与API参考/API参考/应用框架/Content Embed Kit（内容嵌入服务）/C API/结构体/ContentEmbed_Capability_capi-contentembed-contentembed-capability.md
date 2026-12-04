@@ -1,0 +1,20 @@
+# ContentEmbed_Capability
+
+> phone 24+ | 2in1 24+ | tablet 24+
+
+```c
+typedef struct ContentEmbed_Capability ContentEmbed_Capability
+```
+
+## 概述
+
+> phone | 2in1 | tablet
+
+声明ContentEmbed_Capability结构体类型。
+
+**起始版本：** 24
+
+**相关模块：** [ContentEmbed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed)
+
+**所在头文件：** [content_embed_proxy.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-proxy-h)
+

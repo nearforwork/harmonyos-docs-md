@@ -1,0 +1,33 @@
+# ffrt_deps_t
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct {...} ffrt_deps_t
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+依赖结构体，用于保存任务的依赖列表。
+
+**起始版本：** 10
+
+**相关模块：** [FFRT](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt)
+
+**所在头文件：** [type_def.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type-def-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:------------------------------------------------------------------------------------------------------------------------------|:------|
+|uint32_t len|依赖数量。|
+|const [ffrt_dependence_t*](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt-ffrt-dependence-t) items|依赖数据数组。|
+

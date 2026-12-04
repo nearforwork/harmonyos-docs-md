@@ -1,0 +1,12 @@
+# MatchTeamInfoParam
+
+|Interface Info|
+|:-----------------------------------------------|
+|export interface MatchTeamInfoParam 包含匹配规则的队伍信息。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:----------|:---------------------|:--------------------------------------------|
+|matchParams|Record<string, number>|自定义匹配参数，最多支持5条匹配规则。 > 说明 > 用于非对称匹配场景下存放队伍编号值。|
+

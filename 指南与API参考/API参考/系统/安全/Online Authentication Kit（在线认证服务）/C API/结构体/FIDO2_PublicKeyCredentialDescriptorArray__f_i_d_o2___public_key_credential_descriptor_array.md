@@ -1,0 +1,57 @@
+# FIDO2_PublicKeyCredentialDescriptorArray
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+PublicKey凭证描述符数组。
+
+**起始版本：** 6.0.0(20)
+
+**相关模块：** [FIDO2（通行密钥服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey)
+
+**所在头文件：** [fido2_api.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineauthentication_capi_header_fido2)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------|
+|uint32_t [allowCredentiallNum](#allowcredentiallnum)|允许凭证数目，最大为20。|
+|[FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_descriptor) * [allowCredentials](#allowcredentials)|认证凭据的附加参数列表。默认值为[]。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+### allowCredentiallNum
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+uint32_t FIDO2_PublicKeyCredentialDescriptorArray::allowCredentiallNum
+```
+
+**描述**
+
+允许凭证数目。
+
+### allowCredentials
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+FIDO2_PublicKeyCredentialDescriptor* FIDO2_PublicKeyCredentialDescriptorArray::allowCredentials
+```
+
+**描述**
+
+认证凭据的附加参数列表。默认值为[]。
+

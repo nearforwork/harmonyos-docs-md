@@ -1,0 +1,139 @@
+# NetworkBoost_HandoverComplete
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+连接迁移完成信息。
+
+**起始版本：** 5.1.0(18)
+
+**相关模块：** [NetworkBoost](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-overview)
+
+**所在头文件：** [network_boost_handover.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-files-handover)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[NetworkBoost_ErrorResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-overview#networkboost_errorresult-1) [result](#result)|连接迁移结果。|
+|bool [handoverContinue](#handovercontinue)|是否继续等待HandoverComplete消息，当存在两条以上路径时，会存在多个HandoverComplete消息。 true表示还有新链路待激活，系统还会上报HandoverComplete消息，一般发生在连接迁移到多个网络的场景。 false表示当前已经是最后一个HandoverComplete消息，连接迁移流程完成。|
+|uint32_t [oldPathLifetime](#oldpathlifetime)|老链路的剩余生存时长，单位为s，取值为任意正整数或0。|
+|[NetworkBoost_DataSpeedAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-struct-data_speed_action) [oldDataSpeedAction](#olddataspeedaction)|老链路发包建议。|
+|bool [pathTypeChanged](#pathtypechanged)|新老链路类型是否发生变更。true表示发生变化，如Wi-Fi<->蜂窝。false表示没有发生变化。|
+|[NetworkBoost_NetHandle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-struct-net_handle) [newNetHandle](#newnethandle)|新链路的NetHandle信息。|
+|[NetworkBoost_ReEstAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-overview#networkboost_reestaction-1) [reEstAction](#reestaction)|链路重建类型。|
+|[NetworkBoost_DataSpeedAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-boost-c-struct-data_speed_action) [newDataSpeedAction](#newdataspeedaction)|新链路发包建议。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+### handoverContinue
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+bool NetworkBoost_HandoverComplete::handoverContinue
+```
+
+**描述**
+
+是否继续等待HandoverComplete消息，当存在两条以上路径时，会存在多个HandoverComplete消息。
+
+true表示还有新链路待激活，系统还会上报HandoverComplete消息，一般发生在连接迁移到多个网络的场景。
+
+false表示当前已经是最后一个HandoverComplete消息，连接迁移流程完成。
+
+### newDataSpeedAction
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+NetworkBoost_DataSpeedAction NetworkBoost_HandoverComplete::newDataSpeedAction
+```
+
+**描述**
+
+新链路发包建议。
+
+### newNetHandle
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+NetworkBoost_NetHandle NetworkBoost_HandoverComplete::newNetHandle
+```
+
+**描述**
+
+新链路的NetHandle信息。
+
+### oldDataSpeedAction
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+NetworkBoost_DataSpeedAction NetworkBoost_HandoverComplete::oldDataSpeedAction
+```
+
+**描述**
+
+老链路发包建议。
+
+### oldPathLifetime
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+uint32_t NetworkBoost_HandoverComplete::oldPathLifetime
+```
+
+**描述**
+
+老链路的剩余生存时长，单位为s，取值为任意正整数或0。
+
+### pathTypeChanged
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+bool NetworkBoost_HandoverComplete::pathTypeChanged
+```
+
+**描述**
+
+新老链路类型是否发生变更。true表示发生变化，如Wi-Fi<->蜂窝。false表示没有发生变化。
+
+### reEstAction
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+NetworkBoost_ReEstAction NetworkBoost_HandoverComplete::reEstAction
+```
+
+**描述**
+
+链路重建类型。
+
+### result
+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+
+```c
+NetworkBoost_ErrorResult NetworkBoost_HandoverComplete::result
+```
+
+**描述**
+
+连接迁移结果。
+

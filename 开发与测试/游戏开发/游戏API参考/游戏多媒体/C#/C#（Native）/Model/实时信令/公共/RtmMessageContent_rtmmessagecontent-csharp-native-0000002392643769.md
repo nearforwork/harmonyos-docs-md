@@ -1,0 +1,14 @@
+# RtmMessageContent
+
+|Class Info|
+|:--------------------------------------|
+|public class RtmMessageContent RTM消息内容。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:------------|:-----|:-------------------|
+|MessageType|int|消息类型。 * 1：文本 * 2：二进制|
+|MessageString|string|文本消息内容。|
+|MessageBytes|byte[]|二进制消息内容。|
+

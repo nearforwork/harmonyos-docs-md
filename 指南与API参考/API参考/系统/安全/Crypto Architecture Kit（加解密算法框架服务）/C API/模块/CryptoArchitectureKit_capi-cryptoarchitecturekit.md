@@ -1,0 +1,22 @@
+# CryptoArchitectureKit
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+为开发者提供加密头文件的统一入口。
+
+**系统能力：** SystemCapability.Security.CryptoFramework
+
+**起始版本：** 12
+
+## 文件汇总
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------------------|:----------------|
+|[crypto_architecture_kit.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-architecture-kit-h)|为开发者提供加密头文件的统一入口。|
+

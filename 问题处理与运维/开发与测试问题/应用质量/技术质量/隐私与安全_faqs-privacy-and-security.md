@@ -1,0 +1,3 @@
+# 隐私与安全
+
+* **[文件隔离后被隔离文件能否通过系统文管或系统UI查看和操作](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-privacy-and-security-1)**   

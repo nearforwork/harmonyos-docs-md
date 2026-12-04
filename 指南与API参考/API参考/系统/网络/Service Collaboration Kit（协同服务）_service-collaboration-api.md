@@ -1,0 +1,8 @@
+# Service Collaboration Kit（协同服务）
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+
+* **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-arkts-api)**   
+* **[ArkTS组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-arkts)**   
+* **[C API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-capi)**   
+* **[错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-servicecollaboration)**   

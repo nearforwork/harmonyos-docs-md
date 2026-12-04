@@ -1,0 +1,20 @@
+# OH_AVImageGenerator
+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_AVImageGenerator OH_AVImageGenerator
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义OH_AVImageGenerator类型，用于生成指定时间点视频帧。
+
+**起始版本：** 18
+
+**相关模块：** [AVImageGenerator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avimagegenerator)
+
+**所在头文件：** [avimage_generator.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avimage-generator-h)
+

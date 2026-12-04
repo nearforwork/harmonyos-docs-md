@@ -1,0 +1,20 @@
+# ArkUI_ContentTransitionEffect
+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+
+```c
+typedef struct ArkUI_ContentTransitionEffect ArkUI_ContentTransitionEffect
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+内容过渡效果。
+
+**起始版本：** 21
+
+**相关模块：** [ArkUI_NativeModule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule)
+
+**所在头文件：** [native_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-type-h)
+

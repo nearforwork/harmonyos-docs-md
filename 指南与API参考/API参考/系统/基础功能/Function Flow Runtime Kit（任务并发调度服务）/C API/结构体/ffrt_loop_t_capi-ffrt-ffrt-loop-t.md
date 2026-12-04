@@ -1,0 +1,20 @@
+# ffrt_loop_t
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef void* ffrt_loop_t
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+loop句柄。
+
+**起始版本：** 12
+
+**相关模块：** [FFRT](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt)
+
+**所在头文件：** [loop.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h)
+

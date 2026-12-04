@@ -1,0 +1,13 @@
+# CopyContext
+
+|Class/Struct Info|
+|:--------------------------------------------------------------------------|
+|public readonly struct CopyContext 只读结构体，组件复制方法的上下文，用于自定义非blittable组件的复制方法。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:--------|:------|:----------|
+|SrcEntity|IEntity|源实体。|
+|TarEntity|IEntity|目标实体|
+

@@ -1,0 +1,19 @@
+# 基础能力
+
+* **[访问网络](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-network-access)**   
+* **[分包加载](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-subpackage-loading)**   
+* **[画布](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-canvas)**   
+* **[存储数据](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-data-storage)**   
+* **[文件系统](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-file-system)**   
+* **[访问媒体文件](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-media-access)**   
+* **[获取页面节点信息](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-page-node-retrieval)**   
+* **[分栏模式](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-frameset)**   
+* **[安全](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-security)**   
+* **[授权](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-authorization)**   
+* **[开发沉浸式页面](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-immersive-pages)**   
+* **[自定义tabBar](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-custom-tabbar)**   
+* **[按需注入和用时注入](https://developer.huawei.com/consumer/cn/doc/atomic-guides/on-demand-render-time-injection)**   
+* **[阻断式更新](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-blocked-update)**   
+* **[数据预拉取](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-data-preloading)**   
+* **[携带参数拉起ASCF元服务](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-open-atomicservice-with-parameters)**   
+* **[want参数解析](https://developer.huawei.com/consumer/cn/doc/atomic-guides/develop-want-parameter-parsing)**   

@@ -1,0 +1,20 @@
+# OH_AbilityRuntime_ModularObjectExtensionContext*
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+```c
+typedef struct OH_AbilityRuntime_ModularObjectExtensionContext* OH_AbilityRuntime_ModObjExtensionContextHandle
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+表示ModularObjectExtensionAbility上下文的句柄。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [AbilityRuntime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-abilityruntime)
+
+**所在头文件：** [modular_object_extension_context.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-modular-object-extension-context-h)
+

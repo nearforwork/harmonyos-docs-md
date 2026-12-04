@@ -1,0 +1,4 @@
+# 嵌入式组件
+
+* **[全屏启动元服务 (FullScreenLaunchComponent)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-fullscreencomponent)**   
+* **[同应用进程嵌入式组件 (EmbeddedComponent)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-embedded-components)**   

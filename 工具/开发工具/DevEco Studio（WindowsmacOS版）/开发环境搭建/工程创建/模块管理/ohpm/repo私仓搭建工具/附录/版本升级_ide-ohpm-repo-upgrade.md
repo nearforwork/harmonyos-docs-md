@@ -1,0 +1,5 @@
+# 版本升级
+
+* **[1.0.1升级至2.X.X/5.X.X版本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-upgrade-101_to_2xx)**   
+* **[1.1.0升级至2.X.X/5.X.X版本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-upgrade-110_to_2xx)**   
+* **[2.X.X/5.X.X升级至更高版本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-upgrade-2xx_to_2xx)**   

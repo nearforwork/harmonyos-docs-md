@@ -1,0 +1,5 @@
+# 前台场景
+
+* **[前台帧率](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-foreground-frame-rate)**   
+* **[前台绘制渲染](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-foreground-render)**   
+* **[前台资源使用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-foreground-resource)**   

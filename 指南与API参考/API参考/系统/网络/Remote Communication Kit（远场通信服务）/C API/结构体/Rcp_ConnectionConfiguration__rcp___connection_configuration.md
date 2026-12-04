@@ -1,0 +1,70 @@
+# Rcp_ConnectionConfiguration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+连接配置。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:---------------------------------------------------|:------------------------------------|
+|long [maxConnectionsPerHost](#maxconnectionsperhost)|每台主机的最大连接数。 取值范围：1~2147483647。 默认值：6。|
+|long [maxTotalConnections](#maxtotalconnections)|最大总连接数。 取值范围：1~2147483647。 默认值为 64。|
+|long [maxCacheConnections](#maxcacheconnections)|最大缓存连接数。 取值范围：1~2147483647。 默认值为 64。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### maxCacheConnections
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+long Rcp_ConnectionConfiguration::maxCacheConnections
+```
+
+**描述**
+
+最大缓存连接数。
+
+### maxConnectionsPerHost
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+long Rcp_ConnectionConfiguration::maxConnectionsPerHost
+```
+
+**描述**
+
+每台主机的最大连接数。
+
+### maxTotalConnections
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+long Rcp_ConnectionConfiguration::maxTotalConnections
+```
+
+**描述**
+
+最大总连接数。范围由long决定。
+

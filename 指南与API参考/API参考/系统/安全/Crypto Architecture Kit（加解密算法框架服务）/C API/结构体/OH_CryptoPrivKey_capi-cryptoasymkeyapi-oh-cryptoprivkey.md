@@ -1,0 +1,20 @@
+# OH_CryptoPrivKey
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct OH_CryptoPrivKey OH_CryptoPrivKey
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+私钥结构体，表示私钥。
+
+**起始版本：** 20
+
+**相关模块：** [CryptoAsymKeyApi](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptoasymkeyapi)
+
+**所在头文件：** [crypto_asym_key.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-asym-key-h)
+

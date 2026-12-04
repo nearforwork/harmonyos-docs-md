@@ -1,0 +1,104 @@
+# net_ssl_c_type.h
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义SSL/TLS证书链校验模块的C接口需要的数据结构。
+
+**引用文件：** <network/netstack/net_ssl/net_ssl_c_type.h>
+
+**库：** libnet_ssl.so
+
+**系统能力：** SystemCapability.Communication.NetStack
+
+**起始版本：** 11
+
+**相关模块：** [netstack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netstack)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 结构体
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|typedef关键字|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------|:--------------------------|:--------|
+|[NetStack_CertBlob](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netstack-netstack-certblob)|-|证书数据结构体。|
+|[NetStack_CertificatePinning](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netstack-netstack-certificatepinning)|NetStack_CertificatePinning|定义证书锁定信息。|
+|[NetStack_Certificates](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netstack-netstack-certificates)|NetStack_Certificates|定义证书信息。|
+
+### 枚举
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|typedef关键字|描述|
+|:------------------------------------------------------------------|:------------------------------|:----------|
+|[NetStack_CertType](#netstack_certtype)|-|证书类型枚举。|
+|[NetStack_CertificatePinningKind](#netstack_certificatepinningkind)|NetStack_CertificatePinningKind|定义证书锁定类型枚举。|
+|[NetStack_HashAlgorithm](#netstack_hashalgorithm)|NetStack_HashAlgorithm|定义哈希算法。|
+
+## 枚举类型说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### NetStack_CertType
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+enum NetStack_CertType
+```
+
+**描述**
+
+证书类型枚举。
+
+**起始版本：** 11
+
+|枚举项|描述|
+|:-------------------------|:-------|
+|NETSTACK_CERT_TYPE_PEM = 0|PEM证书类型。|
+|NETSTACK_CERT_TYPE_DER = 1|DER证书类型。|
+|NETSTACK_CERT_TYPE_INVALID|错误证书类型。|
+
+### NetStack_CertificatePinningKind
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+enum NetStack_CertificatePinningKind
+```
+
+**描述**
+
+定义证书锁定类型枚举。
+
+**起始版本：** 12
+
+|枚举项|描述|
+|:---------|:------|
+|PUBLIC_KEY|公钥锁定类型。|
+
+### NetStack_HashAlgorithm
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+enum NetStack_HashAlgorithm
+```
+
+**描述**
+
+定义哈希算法。
+
+**起始版本：** 12
+
+|枚举项|描述|
+|:------|:------|
+|SHA_256|Sha256。|
+

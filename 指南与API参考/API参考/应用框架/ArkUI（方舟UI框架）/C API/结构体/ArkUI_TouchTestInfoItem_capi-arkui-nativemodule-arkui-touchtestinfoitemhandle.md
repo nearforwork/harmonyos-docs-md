@@ -1,0 +1,18 @@
+# ArkUI_TouchTestInfoItem*
+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+
+    typedef ArkUI_TouchTestInfoItem* ArkUI_TouchTestInfoItemHandle
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义触摸测试信息项句柄，用于表示触摸测试流程中的触摸测试信息项；触摸测试接口请参见[ui_input_event.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ui-input-event-h)。
+
+**起始版本：** 22
+
+**相关模块：** [ArkUI_EventModule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-eventmodule)
+
+**所在头文件：** [ui_input_event.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ui-input-event-h)
+

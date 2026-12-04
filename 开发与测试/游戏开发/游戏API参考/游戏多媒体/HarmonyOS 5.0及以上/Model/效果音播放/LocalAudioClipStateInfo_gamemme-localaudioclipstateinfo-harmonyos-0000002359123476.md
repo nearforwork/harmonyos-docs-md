@@ -1,0 +1,14 @@
+# LocalAudioClipStateInfo
+
+|Interface Info|
+|:---------------------------------------------------|
+|export interface LocalAudioClipStateInfo 本地音效文件状态信息。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:------|:--------------------------------------------------------------------------------------------------------------------------------------|:----------|
+|state|[HWAudioClipStateEnum](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-localaudioinfo-harmonyos-0000002392723457)|音效文件播放状态。|
+|soundId|number|音效ID。|
+|reason|string|音效播放失败时的原因。|
+

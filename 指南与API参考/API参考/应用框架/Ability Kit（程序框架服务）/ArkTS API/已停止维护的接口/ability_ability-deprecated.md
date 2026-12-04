@@ -1,0 +1,3 @@
+# ability
+
+* **[Want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-ability-want)**   

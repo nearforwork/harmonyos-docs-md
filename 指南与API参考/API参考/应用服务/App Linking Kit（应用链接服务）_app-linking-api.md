@@ -1,0 +1,5 @@
+# App Linking Kit（应用链接服务）
+
+> phone 5.0.3(15)+ | 2in1 6.1.0(23)+ | tablet 5.0.3(15)+
+
+* **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/applinking-arkts-api)**   

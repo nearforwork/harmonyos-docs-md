@@ -1,0 +1,33 @@
+# OH_Camera_ZoomRange
+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+
+```c
+typedef struct OH_Camera_ZoomRange {...} OH_Camera_ZoomRange
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+变焦范围配置。
+
+**起始版本：** 24
+
+**相关模块：** [OH_Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera)
+
+**所在头文件：** [camera.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:------------|:-----|
+|float minZoom|最小变焦值。|
+|float maxZoom|最大变焦值。|
+

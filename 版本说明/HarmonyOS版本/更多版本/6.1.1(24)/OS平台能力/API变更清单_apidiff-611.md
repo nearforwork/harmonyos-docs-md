@@ -1,0 +1,4 @@
+# API变更清单
+
+* **[6.1.1(24) Release引入的API](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/apidiff-6112)**   
+* **[6.1.1(24) Beta1引入的API](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/apidiff-6111)**   

@@ -1,0 +1,3 @@
+# 模块
+
+* **[MediaAssetManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-mediaassetmanager)**   

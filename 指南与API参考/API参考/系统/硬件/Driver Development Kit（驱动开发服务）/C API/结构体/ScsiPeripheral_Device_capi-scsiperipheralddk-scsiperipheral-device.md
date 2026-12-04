@@ -1,0 +1,20 @@
+# ScsiPeripheral_Device
+
+> 2in1 18+
+
+```c
+typedef struct ScsiPeripheral_Device ScsiPeripheral_Device
+```
+
+## 概述
+
+> 2in1
+
+不透明的SCSI设备结构体，用于表示与SCSI外设交互的设备句柄。
+
+**起始版本：** 18
+
+**相关模块：** [ScsiPeripheralDDK](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-scsiperipheralddk)
+
+**所在头文件：** [scsi_peripheral_types.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-scsi-peripheral-types-h)
+

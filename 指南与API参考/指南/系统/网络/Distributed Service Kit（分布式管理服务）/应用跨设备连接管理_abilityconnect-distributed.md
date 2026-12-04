@@ -1,0 +1,4 @@
+# 应用跨设备连接管理
+
+* **[跨设备连接UIAbility开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilityconnectmanager-guidelines)**   
+* **[增强连接开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/linkenhance-development-guide)**   

@@ -1,0 +1,20 @@
+# OH_Drawing_RecordCmdUtils
+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_Drawing_RecordCmdUtils OH_Drawing_RecordCmdUtils
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义指令录制工具，用于生成录制指令。
+
+**起始版本：** 13
+
+**相关模块：** [Drawing](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drawing)
+
+**所在头文件：** [drawing_types.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drawing-types-h)
+

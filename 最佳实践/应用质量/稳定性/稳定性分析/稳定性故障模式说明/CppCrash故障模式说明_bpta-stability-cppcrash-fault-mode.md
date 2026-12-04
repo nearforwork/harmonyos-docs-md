@@ -1,0 +1,8 @@
+# CppCrash故障模式说明
+
+* **[CppCrash故障检测机制及规格说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-cppcrash-fault-detection-mechanism)**   
+* **[SIGSEGV无效内存访问故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-cppcrash-sigsegv-fault-mode)**   
+* **[SIGABRT进程主动终止故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-cppcrash-sigabrt-fault-mode)**   
+* **[SIGBUS非法内存访问故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-cppcrash-sigbus-fault-mode)**   
+* **[SIGILL非法指令故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-cppcrash-sigill-fault-mode)**   
+* **[SIGTRAP断点或陷阱异常故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-cppcrash-sigtrap-fault-mode)**   

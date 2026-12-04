@@ -1,0 +1,63 @@
+# @correctness/accessibility-label-check
+
+在无障碍场景中，建议通过[accessibilityText](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-accessibility#accessibilitytext)为控件添加无障碍文本信息。
+
+## 规则配置
+
+```json5
+// code-linter.json5
+{
+  "rules": {
+    "@correctness/accessibility-label-check": "suggestion"
+  }
+}
+```
+
+## 选项
+
+该规则无需配置选项。
+
+## 正例
+
+```ts
+@Entry
+@Component
+struct AccessibilityLabelPositive {
+    build() {
+        Column() {
+            Text('文本')
+                .width(60)
+                .height(60)
+                .accessibilityText('返回')
+                .onClick(() => {})
+        }
+    }
+}
+```
+
+## 反例
+
+```ts
+@Entry
+@Component
+struct AccessibilityLabelNegative {
+    build() {
+        Column() {
+            Text()
+                .width(60)
+                .height(60)
+                .backgroundColor(0xeaeaea)
+                .onClick(() => {})
+        }
+    }
+}
+```
+
+## 规则集
+
+```screen
+plugin:@correctness/all
+```
+
+Code Linter代码检查规则的配置指导请参考[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-code-linter)。
+

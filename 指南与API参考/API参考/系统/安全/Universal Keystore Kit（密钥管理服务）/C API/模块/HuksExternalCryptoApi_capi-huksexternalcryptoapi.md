@@ -1,0 +1,20 @@
+# HuksExternalCryptoApi
+
+> phone 26.0.0+ | 2in1 22+ | tablet 24+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+通用密钥库（HUKS）针对外部密钥管理扩展的能力，包括提供者管理、Ukey PIN码管理及其它对应用提供的操作接口。
+
+**起始版本：** 22
+
+## 文件汇总
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------|
+|[native_huks_external_crypto_api.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-api-h)|定义面向外部密钥管理扩展的通用密钥库（HUKS）API。|
+

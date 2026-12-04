@@ -1,0 +1,8 @@
+# Remote Communication Kit（远场通信服务）
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+* **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-arkts)**   
+* **[C API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-c)**   
+* **[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)**   
+* **[故障日志关键字段说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-error-field)**   

@@ -1,0 +1,216 @@
+# 动态手势设置
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+动态设置组件绑定的手势，支持在属性设置时使用if/else语法，适用于需要根据组件状态或用户操作切换手势绑定的场景，可提升手势配置的灵活性。
+> 说明
+>
+> * 从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+>
+> * 本模块接口仅可在Stage模型下使用。
+
+## gestureModifier
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+gestureModifier(modifier: GestureModifier): T
+
+动态设置组件绑定的手势，适用于需要根据组件状态或用户操作动态切换手势绑定的场景。若在当次手势操作过程中触发了组件上的手势动态切换，该切换效果在当次手势结束（所有手指抬起）后的下一次手势操作中生效。
+> 说明
+>
+> gestureModifier不支持自定义组件。
+>
+> 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
+
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:-------|:------------------------------------|:-|:--------------------------------------------------------------------|
+|modifier|[GestureModifier](#gesturemodifier-1)|是|动态设置当前组件的手势绑定，支持if/else语法。 本参数为手势修改器，开发者需自定义class实现GestureModifier接口。|
+
+**返回值：**
+
+|类型|说明|
+|:-|:------|
+|T|返回当前组件。|
+
+## GestureModifier
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+GestureModifier用于封装组件手势的动态设置逻辑，开发者需自定义class实现GestureModifier接口，并在applyGesture中根据需要设置或切换组件绑定的手势。
+
+### applyGesture
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+applyGesture(event: UIGestureEvent): void
+
+手势更新函数，适用于需要根据组件状态或用户操作动态切换手势绑定的场景。
+
+开发者可根据需要自定义实现该方法，对组件设置需要绑定的手势，支持使用if/else语法进行动态设置。若在当次手势操作过程中触发了组件上的手势动态切换，该切换效果在当次手势结束（所有手指抬起）后的下一次手势操作中生效。
+
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:----|:-------------------------------------------------------------------------------------------------------------------|:-|:--------------------|
+|event|[UIGestureEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-uigestureevent#uigestureevent)|是|手势事件对象，用于设置组件需要绑定的手势。|
+
+## 示例
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 示例1（动态绑定手势）
+
+> phone | 2in1 | tablet | tv | wearable
+
+该示例通过gestureModifier动态设置组件绑定的手势。
+
+```ts
+// xxx.ets
+class MyButtonModifier implements GestureModifier {
+  supportDoubleTap: boolean = true;
+
+  applyGesture(event: UIGestureEvent): void {
+    // 根据supportDoubleTap状态绑定双击手势或拖动手势
+    if (this.supportDoubleTap) {
+      event.addGesture(
+        new TapGestureHandler({
+          count: 2,
+          fingers: 1,
+          // 从API version 23开始，新增distanceThreshold属性
+          distanceThreshold: 100
+        })
+          .tag('doubleTapGesture')
+          .onAction((event: GestureEvent) => {
+            console.info('Gesture Info is', JSON.stringify(event));
+            console.info('button tap');
+          })
+      );
+    } else {
+      event.addGesture(
+        new PanGestureHandler()
+          .onActionStart(() => {
+            console.info('Pan start');
+          })
+      )
+    }
+  }
+}
+
+@Entry
+@Component
+struct Index {
+  @State modifier: MyButtonModifier = new MyButtonModifier();
+
+  build() {
+    Row() {
+      Column() {
+        Column()
+          .gestureModifier(this.modifier)
+          .width(500)
+          .height(500)
+          .backgroundColor(Color.Gray)
+        Button('changeGesture')
+          .onClick(() => {
+            this.modifier.supportDoubleTap = !this.modifier.supportDoubleTap;
+          })
+          .margin({ top: 10 })
+      }
+      .width('100%')
+    }
+    .height('100%')
+  }
+}
+```
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Mekm7MspSDGhqHM0MjG_gA/zh-cn_image_0000002798153440.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCEACE47B5681877B581EA865598607444BB506E9E65B58F5015415B9138C460)
+
+### 示例2（动态绑定手势组）
+
+> phone | 2in1 | tablet | tv | wearable
+
+该示例通过gestureModifier动态设置组件绑定的手势组。
+
+```ts
+class MyButtonModifier implements GestureModifier {
+  isExclusive: boolean = true;
+
+  applyGesture(event: UIGestureEvent): void {
+    if (this.isExclusive) {
+      // 绑定互斥手势组
+      event.addGesture(new GestureGroupHandler({
+        mode: GestureMode.Exclusive,
+        gestures: [new TapGestureHandler({ count: 2, fingers: 1 }).onAction((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ExclusiveGroupGesture TapGesture is called');
+        }), new LongPressGestureHandler({ repeat: true, fingers: 1 }).onAction((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ExclusiveGroupGesture LongPressGesture is called');
+        }), new PanGestureHandler({ fingers: 1 }).onActionStart((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ExclusiveGroupGesture PanGesture onActionStart is called');
+        }).onActionEnd((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ExclusiveGroupGesture PanGesture onActionEnd is called');
+        })]
+      }));
+    } else {
+      // 绑定并行手势组
+      event.addGesture(new GestureGroupHandler({
+        mode: GestureMode.Parallel,
+        gestures: [new TapGestureHandler({ count: 2, fingers: 1 }).onAction((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ParallelGroupGesture TapGesture is called');
+        }), new LongPressGestureHandler({ repeat: true, fingers: 1 }).onAction((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ParallelGroupGesture LongPressGesture is called');
+        }), new PanGestureHandler({ fingers: 1 }).onActionStart((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ParallelGroupGesture PanGesture onActionStart is called');
+        }).onActionEnd((event) => {
+          console.info('event info is', JSON.stringify(event));
+          console.info('ParallelGroupGesture PanGesture onActionEnd is called');
+        })]
+      }));
+    }
+  }
+}
+
+@Entry
+@Component
+struct Index {
+  @State modifier: MyButtonModifier = new MyButtonModifier();
+
+  build() {
+    Row() {
+      Column() {
+        Column()
+          .gestureModifier(this.modifier)
+          .width(500)
+          .height(500)
+          .backgroundColor(Color.Gray)
+
+        Button('changeGestureGroupType')
+          .onClick(() => {
+            this.modifier.isExclusive = !this.modifier.isExclusive;
+          })
+          .margin({ top: 10 })
+      }
+      .width('100%')
+    }
+    .height('100%')
+  }
+}
+```
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Ak7pVCOwTAuUzbHJssxPCQ/zh-cn_image_0000002797993506.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3934B9BDA63420169AA54260FE17033B0F5884075B6E11D45448A4A7FFB45D1)
+

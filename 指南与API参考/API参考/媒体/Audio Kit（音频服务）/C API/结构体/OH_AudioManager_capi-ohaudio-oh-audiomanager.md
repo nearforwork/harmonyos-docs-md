@@ -1,0 +1,20 @@
+# OH_AudioManager
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_AudioManager OH_AudioManager
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+声明音频管理器。用于管理音频管理相关功能。
+
+**起始版本：** 12
+
+**相关模块：** [OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)
+
+**所在头文件：** [native_audio_manager.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-manager-h)
+

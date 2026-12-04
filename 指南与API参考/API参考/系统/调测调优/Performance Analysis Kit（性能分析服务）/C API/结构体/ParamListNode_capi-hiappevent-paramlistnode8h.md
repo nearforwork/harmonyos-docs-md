@@ -1,0 +1,20 @@
+# ParamListNode*
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct ParamListNode* ParamList
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+事件参数列表节点。用于组织和管理事件参数列表信息，通过ParamListNode可以构建参数链表，支持多参数事件的参数传递。
+
+**起始版本：** 8
+
+**相关模块：** [HiAppEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hiappevent)
+
+**所在头文件：** [hiappevent.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hiappevent-h)
+

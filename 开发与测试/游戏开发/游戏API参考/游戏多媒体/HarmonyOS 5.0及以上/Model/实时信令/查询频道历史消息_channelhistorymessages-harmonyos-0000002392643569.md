@@ -1,0 +1,5 @@
+# 查询频道历史消息
+
+* **[GetRtmChannelHistoryMessagesReq](https://developer.huawei.com/consumer/cn/doc/games-references/getrtmchannelhistorymessagesreq-harmonyos-0000002359123464)**   
+* **[GetRtmChannelHistoryMessagesResult](https://developer.huawei.com/consumer/cn/doc/games-references/getrtmchannelhistorymessagesresult-harmonyos-0000002392723441)**   
+* **[RtmChannelHistoryMessage](https://developer.huawei.com/consumer/cn/doc/games-references/rtmchannelhistorymessage-harmonyos-0000002358963572)**   

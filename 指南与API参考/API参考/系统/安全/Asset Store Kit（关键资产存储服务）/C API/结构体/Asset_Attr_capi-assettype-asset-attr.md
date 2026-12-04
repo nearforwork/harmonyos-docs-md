@@ -1,0 +1,33 @@
+# Asset_Attr
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct {...} Asset_Attr
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+关键资产属性，属性由标签和值组成，以键值对的形式存在。
+
+**起始版本：** 11
+
+**相关模块：** [AssetType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype)
+
+**所在头文件：** [asset_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------|:------------|
+|uint32_t tag|关键资产属性的标签。|
+|[Asset_Value](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-value) value|关键资产属性的值（内容）。|
+

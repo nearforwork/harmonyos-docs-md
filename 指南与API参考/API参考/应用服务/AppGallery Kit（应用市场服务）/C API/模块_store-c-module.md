@@ -1,0 +1,3 @@
+# 模块
+
+* **[ModuleInstall](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-c-moduleinstall)**   

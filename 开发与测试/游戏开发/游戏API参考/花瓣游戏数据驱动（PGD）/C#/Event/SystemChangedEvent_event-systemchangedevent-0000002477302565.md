@@ -1,0 +1,15 @@
+# SystemChangedEvent
+
+|Class/Struct Info|
+|:-------------------------------------------------------------------------|
+|public readonly struct SystemChangedEvent : IEvent 系统变化事件结构体，当系统状态发生变化时触发。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:---------|:---------------|:----------|
+|ChangeType|SystemChangeType|变化类型。|
+|System|PgdSystemBase|系统引用。|
+|Field|string|变化字段名。|
+|Value|object|变化值。|
+

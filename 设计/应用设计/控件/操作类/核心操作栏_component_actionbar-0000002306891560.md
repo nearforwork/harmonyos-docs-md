@@ -1,0 +1,46 @@
+# 核心操作栏
+
+核心操作栏悬浮在页面下方，是用于承载核心操作和功能的系统组件。开发信息请参阅 [HDS Action Bar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsactionbar) 文档。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/MoZVwu6GTXGmx730WMAqvQ/zh-cn_image_0000002311115060.png?HW-CC-KV=V1&HW-CC-Date=20261008T152549Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DF79BF5A04EEBDE3F9851F99D172591F2E580DD5D43CD937F2317F430E114D6 "点击放大")
+
+## 如何使用
+
+**操作栏用于承载当前页面的核心操作。**一般悬浮于页面底部，根据用户操作和页面状态变化配置多个核心操作，从而提供配合用户当前行为的功能，提升核心操作的便捷性。
+
+**扩展能力支持更多场景应用的可能性。**操作栏支持修改图标按钮大小、去掉主按钮、侧边布局，自定义能力使操作栏能够拓展实现更多体验。
+
+**材质和投影提升页面沉浸感受。**组件背板默认带有模糊材质和投影，能够提高该组件的悬浮感和可识别性。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/wQNlZ83-T_-M7s_-31Y9Gg/zh-cn_image_0000002311116904.png?HW-CC-KV=V1&HW-CC-Date=20261008T152549Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E4962AA44651FDEBEF74638C6A766E26D4808F0ADC995C377A40EFAC0EB4A3 "点击放大")
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/3eRjNRMxS2idoLwb3poVAw/zh-cn_image_0000002345019685.png?HW-CC-KV=V1&HW-CC-Date=20261008T152549Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F424F0FADB864A862B472E0EDD8FA0B2E0B3324DF48999BE26FAF29D89448BA "点击放大")
+
+## 视觉规则
+
+**多设备场景**
+
+采用默认操作栏进行多设备场景布局时，根据页面场景进行布局选择，推荐使用以下布局规则。
+
+**手机** **竖屏**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/DegTC-_eTsarOztc0iAGfA/zh-cn_image_0000002311308314.png?HW-CC-KV=V1&HW-CC-Date=20261008T152549Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD5B59DB9B1ECC97F0D7B6DF8271CB0A5A08C65A6A92F7BC8A79F6CCF54A8DD5 "点击放大")
+
+**手机横屏**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ahdgQ-t9RU6PvJES4fu4DA/zh-cn_image_0000002311309814.png?HW-CC-KV=V1&HW-CC-Date=20261008T152549Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E619A2389643D06900302A9450FC1136F090FD31975F9B8950FE98BE48E46A "点击放大")
+
+**Pad**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Jof-3e4eRH6iRfQvEa_ygQ/zh-cn_image_0000002345030697.png?HW-CC-KV=V1&HW-CC-Date=20261008T152549Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CAB129D1536F6CF8B93D3B4B6DEA8A3580B688113AF501AF74B9399B6C189A2 "点击放大")
+
+**电脑设备**
+
+键鼠交互模式下，鼠标停留在操作按钮上，呼出 Tips 说明操作名称。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/3_EiZ5eaTeS2zqQJWC9C8g/zh-cn_image_0000002311153582.png?HW-CC-KV=V1&HW-CC-Date=20261008T152549Z&HW-CC-Expire=31536000000&HW-CC-Sign=011548030CE3290420CFF0A3B5EAC5670FDFACE79D7179189E360A4F03A57275 "点击放大")
+
+## 开发文档
+
+[HdsActionBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsactionbar)
+

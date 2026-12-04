@@ -1,0 +1,32 @@
+# CameraManager_Callbacks
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+
+```c
+typedef struct CameraManager_Callbacks {...} CameraManager_Callbacks
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+相机设备状态的回调。
+
+**起始版本：** 11
+
+**相关模块：** [OH_Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-camera)
+
+**所在头文件：** [camera_manager.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-manager-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|
+|[OH_CameraManager_StatusCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-manager-h#oh_cameramanager_statuscallback) onCameraStatus|相机状态更改事件。|
+

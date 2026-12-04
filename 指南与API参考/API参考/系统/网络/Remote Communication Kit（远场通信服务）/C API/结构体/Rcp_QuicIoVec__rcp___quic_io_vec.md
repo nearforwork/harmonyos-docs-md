@@ -1,0 +1,57 @@
+# Rcp_QuicIoVec
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+用于存储二进制内容的数据结构。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp_quic.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_quic_h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-------------------------|:---------|
+|uint8_t *[data](#data)|指向数据内容的指针。|
+|uint64_t [length](#length)|数据内容长度。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### data
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+```cpp
+uint8_t* Rcp_QuicIoVec::data
+```
+
+**描述**
+
+指向数据内容的指针。
+
+### length
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+```cpp
+uint64_t Rcp_QuicIoVec::length
+```
+
+**描述**
+
+数据内容长度。
+

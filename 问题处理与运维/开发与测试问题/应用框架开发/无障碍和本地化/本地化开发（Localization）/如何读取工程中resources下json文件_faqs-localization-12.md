@@ -1,0 +1,4 @@
+# 如何读取工程中/resources下json文件
+
+json文件推荐放在rawfile目录下，通过[getRawFileContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resource-manager#getrawfilecontent9)接口访问。
+

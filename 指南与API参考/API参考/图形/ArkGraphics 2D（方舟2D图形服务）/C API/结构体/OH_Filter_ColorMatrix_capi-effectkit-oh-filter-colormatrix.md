@@ -1,0 +1,34 @@
+# OH_Filter_ColorMatrix
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+```c
+struct OH_Filter_ColorMatrix {
+    // ...
+};
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+定义一个用来创建滤镜效果的矩阵。
+
+**起始版本：** 12
+
+**相关模块：** [effectKit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-effectkit)
+
+**所在头文件：** [effect_types.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-effect-types-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+|名称|描述|
+|:------------|:------------------|
+|float val[20]|自定义颜色矩阵，值是一个5*4的数组。|
+

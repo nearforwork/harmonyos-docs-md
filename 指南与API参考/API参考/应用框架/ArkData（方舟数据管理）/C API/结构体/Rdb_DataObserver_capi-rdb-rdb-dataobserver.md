@@ -1,0 +1,33 @@
+# Rdb_DataObserver
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct Rdb_DataObserver {...} Rdb_DataObserver
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+表示数据观察者。
+
+**起始版本：** 11
+
+**相关模块：** [RDB](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb)
+
+**所在头文件：** [relational_store.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-relational-store-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:---------------------------------------------------------------------------------------------------------------------------------|:-----------|
+|void* context|表示数据观察者的上下文。|
+|[Rdb_SubscribeCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb-rdb-subscribecallback) callback|数据观察者的回调。|
+

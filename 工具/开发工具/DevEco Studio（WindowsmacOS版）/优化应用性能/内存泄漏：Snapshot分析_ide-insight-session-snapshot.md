@@ -1,0 +1,4 @@
+# 内存泄漏：Snapshot分析
+
+* **[Snapshot模板基本操作](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-snapshot-basic-operations)**   
+* **[案例：ArkTS内存泄漏分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkts-memory-leak-analysis)**   

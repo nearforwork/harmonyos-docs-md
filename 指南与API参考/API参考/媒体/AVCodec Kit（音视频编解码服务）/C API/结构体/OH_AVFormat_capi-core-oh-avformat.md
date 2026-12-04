@@ -1,0 +1,20 @@
+# OH_AVFormat
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_AVFormat OH_AVFormat
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+为OH_AVFormat接口定义native层对象。
+
+**起始版本：** 9
+
+**相关模块：** [Core](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-core)
+
+**所在头文件：** [native_avformat.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avformat-h)
+

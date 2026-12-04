@@ -1,0 +1,4 @@
+# hidumper
+
+* **[hidumper](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidumper)**   
+* **[PrivacyManagerService](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidumper-privacymanagerservice)**   

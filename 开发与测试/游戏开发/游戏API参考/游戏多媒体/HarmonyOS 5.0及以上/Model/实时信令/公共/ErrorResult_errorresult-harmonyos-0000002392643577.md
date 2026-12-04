@@ -1,0 +1,13 @@
+# ErrorResult
+
+|Interface Info|
+|:----------------------------------|
+|export interface ErrorResult 返回码对象。|
+
+## Property Summary
+
+|Name|Type|Description|
+|:---|:-----|:-------------------------------------------------------------------------------------------------------------------------------------|
+|code|number|[返回码](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-hwpgmeerror-harmonyos-0000002359123484#section7001115218)。|
+|msg|string|返回信息。|
+

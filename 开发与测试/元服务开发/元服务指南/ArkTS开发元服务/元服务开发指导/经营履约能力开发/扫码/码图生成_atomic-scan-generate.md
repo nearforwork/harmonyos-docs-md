@@ -1,0 +1,4 @@
+# 码图生成
+
+* **[通过文本生成码图](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-scan-barcodegenerate)**   
+* **[通过字节数组生成码图](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-scan-generatearray)**   

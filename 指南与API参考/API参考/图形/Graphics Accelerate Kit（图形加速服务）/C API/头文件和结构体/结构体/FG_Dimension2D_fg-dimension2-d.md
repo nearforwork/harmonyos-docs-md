@@ -1,0 +1,57 @@
+# FG_Dimension2D
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+## 概述
+
+> phone | tablet | tv
+
+此结构体描述2D图像分辨率，以px为单位。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [GraphicsAccelerate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_graphics_accelerate)
+
+**所在头文件：** [frame_generation_base.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/frame-generation-base-8h)
+
+## 汇总
+
+> phone | tablet | tv
+
+### 成员变量
+
+> phone | tablet | tv
+
+|名称|描述|
+|:-------------------------|:-----------|
+|uint32_t [width](#width)|图像宽度，以px为单位。|
+|uint32_t [height](#height)|图像高度，以px为单位。|
+
+## 结构体成员变量说明
+
+> phone | tablet | tv
+
+### height
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```c
+uint32_t FG_Dimension2D::height
+```
+
+**描述**
+
+图像高度，以px为单位。
+
+### width
+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+
+```c
+uint32_t FG_Dimension2D::width
+```
+
+**描述**
+
+图像宽度，以px为单位。
+

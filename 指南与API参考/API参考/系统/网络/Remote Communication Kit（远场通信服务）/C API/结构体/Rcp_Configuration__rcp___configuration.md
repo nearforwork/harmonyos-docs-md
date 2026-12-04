@@ -1,0 +1,109 @@
+# Rcp_Configuration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+请求配置。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------|
+|[Rcp_TransferConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___transfer_configuration) [transferConfiguration](#transferconfiguration)|传输配置。|
+|[Rcp_TracingConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___tracing_configuration) [tracingConfiguration](#tracingconfiguration)|请求追踪配置。|
+|[Rcp_ProxyConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___proxy_configuration) [proxyConfiguration](#proxyconfiguration)|代理配置。|
+|[Rcp_DnsConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___dns_configuration) [dnsConfiguration](#dnsconfiguration)|DNS配置。|
+|[Rcp_SecurityConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___security_configuration) [securityConfiguration](#securityconfiguration)|安全配置。|
+|void * [configurationPrivate](#configurationprivate)|可扩展字段。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### configurationPrivate
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+void* Rcp_Configuration::configurationPrivate
+```
+
+**描述**
+
+可扩展字段。
+
+### dnsConfiguration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_DnsConfiguration Rcp_Configuration::dnsConfiguration
+```
+
+**描述**
+
+DNS配置。
+
+### proxyConfiguration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_ProxyConfiguration Rcp_Configuration::proxyConfiguration
+```
+
+**描述**
+
+代理配置。
+
+### securityConfiguration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_SecurityConfiguration Rcp_Configuration::securityConfiguration
+```
+
+**描述**
+
+安全配置。
+
+### tracingConfiguration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_TracingConfiguration Rcp_Configuration::tracingConfiguration
+```
+
+**描述**
+
+请求追踪配置。
+
+### transferConfiguration
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_TransferConfiguration Rcp_Configuration::transferConfiguration
+```
+
+**描述**
+
+传输配置。
+

@@ -1,0 +1,35 @@
+# OH_AudioAccessoryNoiseReductionCapability
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+```c
+typedef struct {...} OH_AudioAccessoryNoiseReductionCapability
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义音频配件的降噪能力。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)
+
+**所在头文件：** [native_audio_accessory_common.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-accessory-common-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------|
+|uint32_t structSize|结构体大小，单位为字节（Byte）。 调用方需初始化此字段。 系统通过此字段校验结构体大小。|
+|const [OH_AudioNoiseReductionMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-common-h#oh_audionoisereductionmode) *supportedModes|支持的降噪模式数组。|
+|uint32_t supportedModeCount|支持的降噪模式数量。|
+|[OH_AudioNoiseReductionMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-common-h#oh_audionoisereductionmode) currentMode|设备当前降噪模式。 表示注册能力时的初始状态。|
+

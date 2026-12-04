@@ -1,0 +1,57 @@
+# FIDO2_AuthenticatorTransportArray
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+认证器传输方式数组。
+
+**起始版本：** 6.0.0(20)
+
+**相关模块：** [FIDO2（通行密钥服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey)
+
+**所在头文件：** [fido2_api.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineauthentication_capi_header_fido2)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------|
+|uint32_t [transportNum](#transportnum)|传输方式数量。|
+|[FIDO2_AuthenticatorTransport](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey#fido2_authenticatortransport-1) * [transports](#transports)|认证器传输方式。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+### transportNum
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+uint32_t FIDO2_AuthenticatorTransportArray::transportNum
+```
+
+**描述**
+
+传输方式数量。
+
+### transports
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+FIDO2_AuthenticatorTransport* FIDO2_AuthenticatorTransportArray::transports
+```
+
+**描述**
+
+认证器传输方式。
+

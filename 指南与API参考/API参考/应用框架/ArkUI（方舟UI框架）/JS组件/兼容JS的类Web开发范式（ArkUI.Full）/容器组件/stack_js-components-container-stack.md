@@ -1,0 +1,92 @@
+# stack
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+> 说明
+>
+> 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
+
+堆叠容器，子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件。
+
+## 权限列表
+
+> phone | 2in1 | tablet | tv | wearable
+
+无
+
+## 子组件
+
+> phone | 2in1 | tablet | tv | wearable
+
+支持。
+
+## 属性
+
+> phone | 2in1 | tablet | tv | wearable
+
+支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-attributes)。
+
+## 样式
+
+> phone | 2in1 | tablet | tv | wearable
+
+支持[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-styles)。
+
+## 事件
+
+> phone | 2in1 | tablet | tv | wearable
+
+支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-events)。
+
+## 方法
+
+> phone | 2in1 | tablet | tv | wearable
+
+支持[通用方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-methods)。
+
+## 示例
+
+> phone | 2in1 | tablet | tv | wearable
+
+```html
+<!-- xxx.hml -->
+<stack class="stack-parent">
+  <div class="back-child bd-radius"></div>
+  <div class="positioned-child bd-radius"></div>
+  <div class="front-child bd-radius"></div>
+</stack>
+```
+
+```css
+/* xxx.css */
+.stack-parent {
+  width: 400px;
+  height: 400px;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+}
+.back-child {
+  width: 300px;
+  height: 300px;
+  background-color: #3f56ea;
+}
+.front-child {
+  width: 100px;
+  height: 100px;
+  background-color: #00bfc9;
+}
+.positioned-child {
+  width: 100px;
+  height: 100px;
+  left: 50px;
+  top: 50px;
+  background-color: #47cc47;
+}
+.bd-radius {
+  border-radius: 16px;
+}
+```
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/zuKf4OdzQJCgJBI1xNKQFA/zh-cn_image_0000002826634045.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39CA2A23407FE071BDB0757FA8EA7A6222A9C74049C874187C3E738A8E77453)
+

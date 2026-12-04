@@ -1,0 +1,56 @@
+# notification.h
+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义通知服务API接口。
+
+**引用文件：** <NotificationKit/notification.h>
+
+**库：** libohnotification.so
+
+**系统能力：** SystemCapability.Notification.Notification
+
+**起始版本：** 13
+
+**相关模块：** [NOTIFICATION](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-notification)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 函数
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------|:------------|
+|[bool OH_Notification_IsNotificationEnabled(void)](#oh_notification_isnotificationenabled)|查询当前应用通知使能状态。|
+
+## 函数说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### OH_Notification_IsNotificationEnabled()
+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+
+```c
+bool OH_Notification_IsNotificationEnabled(void)
+```
+
+**描述**
+
+查询当前应用通知使能状态。
+
+**起始版本：** 13
+
+**返回：**
+
+|类型|说明|
+|:---|:---------------------------------------|
+|bool|true - 表示当前应用已使能通知。 false - 表示当前应用未使能通知。|
+

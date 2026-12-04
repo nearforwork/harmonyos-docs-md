@@ -1,0 +1,7 @@
+# Component & Tag
+
+* **[Component & Tag概述](https://developer.huawei.com/consumer/cn/doc/games-guides/pgd-tag-overview-0000002489533509)**   
+* **[组件系统](https://developer.huawei.com/consumer/cn/doc/games-guides/pgd-tag-component-0000002483512853)**   
+* **[标签系统](https://developer.huawei.com/consumer/cn/doc/games-guides/pgd-tag-system-0000002450552988)**   
+* **[优化性能技巧](https://developer.huawei.com/consumer/cn/doc/games-guides/pgd-tag-optimize-0000002483632857)**   
+* **[Component & Tag常见问题](https://developer.huawei.com/consumer/cn/doc/games-guides/pgd-tag-faq-0000002450393372)**   

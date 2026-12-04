@@ -1,0 +1,20 @@
+# ContentEmbed_Object*
+
+> phone 24+ | 2in1 24+ | tablet 24+
+
+```c
+typedef struct ContentEmbed_Object* ContentEmbed_ObjectHandle
+```
+
+## 概述
+
+> phone | 2in1 | tablet
+
+声明ContentEmbed_Object对象指针类型。
+
+**起始版本：** 24
+
+**相关模块：** [ContentEmbed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed)
+
+**所在头文件：** [content_embed_extension.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-extension-h)
+

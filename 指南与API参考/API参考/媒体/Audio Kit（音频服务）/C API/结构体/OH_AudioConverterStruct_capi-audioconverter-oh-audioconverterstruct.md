@@ -1,0 +1,22 @@
+# OH_AudioConverterStruct
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+
+```c
+typedef struct OH_AudioConverterStruct OH_AudioConverter
+```
+
+## 概述
+
+> phone | 2in1 | tablet
+
+声明音频格式转换器。
+
+音频格式转换器句柄用于执行音频格式转换相关功能。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [OHAudioSuite](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudiosuite)
+
+**所在头文件：** [native_audio_converter.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-converter-h)
+

@@ -1,0 +1,4 @@
+# 振动
+
+* **[振动开发概述](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-vibrator-overview)**   
+* **[振动开发指导](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-vibrator-guidelines)**   

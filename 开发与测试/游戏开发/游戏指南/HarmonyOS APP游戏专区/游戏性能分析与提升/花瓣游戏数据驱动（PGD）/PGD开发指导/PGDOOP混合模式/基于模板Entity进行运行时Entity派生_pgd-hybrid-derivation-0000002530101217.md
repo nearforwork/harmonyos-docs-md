@@ -1,0 +1,11 @@
+# 基于模板Entity进行运行时Entity派生
+
+```screen
+var singleEntityQuery = world.Query<SampleComponent>
+if (singleEntityQuery.HasSingleton<SampleComponent>)
+{
+    var tempEntity = singleEntityQuery.GetSingleton<SampleComponent>();
+    var entity = world.Instantiate(tempEntity);
+}
+```
+

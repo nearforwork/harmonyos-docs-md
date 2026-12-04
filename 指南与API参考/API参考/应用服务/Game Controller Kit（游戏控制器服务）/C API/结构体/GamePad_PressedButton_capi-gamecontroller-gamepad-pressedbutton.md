@@ -1,0 +1,20 @@
+# GamePad_PressedButton
+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+
+
+```c
+typedef struct GamePad_PressedButton GamePad_PressedButton
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+定义手柄按下的按键。
+
+**起始版本：** 21
+
+**相关模块：** [GameController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-gamecontroller)
+
+**所在头文件：** [game_pad_event.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h)
+

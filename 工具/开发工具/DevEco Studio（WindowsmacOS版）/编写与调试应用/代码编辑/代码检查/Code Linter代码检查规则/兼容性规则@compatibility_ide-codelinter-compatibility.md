@@ -1,0 +1,4 @@
+# 兼容性规则@compatibility
+
+* **[@compatibility/api-compatibility-check](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-api-compatibility-check)**   
+* **[@compatibility/deprecate-api-check](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deprecate-api-check)**   

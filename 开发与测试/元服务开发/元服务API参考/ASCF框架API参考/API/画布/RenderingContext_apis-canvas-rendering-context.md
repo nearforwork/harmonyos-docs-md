@@ -1,0 +1,10 @@
+# RenderingContext
+
+Canvas绘图上下文。
+
+目前只支持2d类型的上下文：
+
+[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-canvas-rendering-context-2d)：通过[Canvas.getContext('2d')](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-canvas-class#canvasgetcontext)获取。
+
+**起始版本：** 2.0.2
+

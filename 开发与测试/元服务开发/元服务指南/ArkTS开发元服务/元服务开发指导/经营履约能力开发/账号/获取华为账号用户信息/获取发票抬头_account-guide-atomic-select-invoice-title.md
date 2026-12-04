@@ -1,0 +1,26 @@
+# 获取发票抬头
+
+## 场景介绍
+
+当元服务需要获取用户发票抬头时，可使用[选择发票抬头Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusion-button-invoice-title)，帮助用户打开发票抬头选择页面进行选择或管理发票抬头。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/bYMN3kVWQM-skbbybPXyBw/zh-cn_image_0000002796898410.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C60D850AA195751D867E5ED917CCEC6CFF1E82DA1C5A06AF7E5BF287AA57565 "点击放大")
+
+## 业务流程
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9aXKLl9IRfyeKKPm-UNCAQ/zh-cn_image_0000002825418369.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF8D61852E4BFF80B581508BE9A0FCC76C983A576E027FCBAB82A2EBDEE59C4)
+
+流程说明：
+
+1. 用户需要使用发票抬头时，元服务通过调用Scenario Fusion Kit对应的Button组件并设置openType为CHOOSE_INVOICE_TITLE，打开华为账号发票抬头选择页。
+
+2. 用户可以在发票抬头选择页选择已有发票抬头或者跳转到发票抬头管理页进行增加，用户点击确认后将关闭发票抬头选择页面，并返回用户选择的发票抬头。
+
+## 开发前提
+
+在进行代码开发前，请确保已按照"开发准备"章节中的指导完成[配置签名和指纹](https://developer.huawei.com/consumer/cn/doc/atomic-guides/account-atomic-sign-fingerprints)、[配置Client ID](https://developer.huawei.com/consumer/cn/doc/atomic-guides/account-atomic-client-id)。该场景无需申请账号权限。
+
+## 开发步骤
+
+开发者可参考Scenario Fusion Kit的[选择发票抬头Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusion-button-invoice-title)开发指南完成代码开发。
+

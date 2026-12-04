@@ -1,0 +1,32 @@
+# ffrt_fiber_t
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct {...} ffrt_fiber_t
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+纤程结构体，用于存储纤程执行上下文。
+
+**起始版本：** 20
+
+**相关模块：** [FFRT](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt)
+
+**所在头文件：** [type_def.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type-def-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:-----------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|uintptr_t storage[ffrt_fiber_storage_size]|纤程执行上下文的内部存储。请勿直接访问，通过[ffrt_fiber_init](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-fiber-h#ffrt_fiber_init)初始化，通过[ffrt_fiber_switch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-fiber-h#ffrt_fiber_switch)切换。|
+

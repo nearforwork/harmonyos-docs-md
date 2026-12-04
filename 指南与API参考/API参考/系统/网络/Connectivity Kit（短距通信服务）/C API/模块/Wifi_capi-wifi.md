@@ -1,0 +1,20 @@
+# Wifi
+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+提供用于查询Wi-Fi开关状态的功能。
+
+**起始版本：** 13
+
+## 文件汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------|:----------------|
+|[oh_wifi.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-wifi-h)|定义查询Wi-Fi开关状态的接口。|
+

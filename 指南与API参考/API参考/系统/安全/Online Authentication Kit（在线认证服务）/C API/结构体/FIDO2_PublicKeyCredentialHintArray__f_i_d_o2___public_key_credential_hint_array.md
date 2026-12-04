@@ -1,0 +1,57 @@
+# FIDO2_PublicKeyCredentialHintArray
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+## 概述
+
+> phone | 2in1 | tablet
+
+认证方式指示数组。
+
+**起始版本：** 6.0.0(20)
+
+**相关模块：** [FIDO2（通行密钥服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey)
+
+**所在头文件：** [fido2_api.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineauthentication_capi_header_fido2)
+
+## 汇总
+
+> phone | 2in1 | tablet
+
+### 成员变量
+
+> phone | 2in1 | tablet
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|
+|uint32_t [hintNum](#hintnum)|认证方式指示数目。|
+|[FIDO2_PublicKeyCredentialHint](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey#fido2_publickeycredentialhint-1) * [hints](#hints)|认证方式指示列表。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet
+
+### hintNum
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+uint32_t FIDO2_PublicKeyCredentialHintArray::hintNum
+```
+
+**描述**
+
+认证方式指示数目。
+
+### hints
+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+
+```cpp
+FIDO2_PublicKeyCredentialHint* FIDO2_PublicKeyCredentialHintArray::hints
+```
+
+**描述**
+
+认证方式指示列表。
+

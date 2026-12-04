@@ -1,0 +1,36 @@
+# OH_Huks_PubKeyInfo
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+```c
+struct OH_Huks_PubKeyInfo {...}
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+定义公钥信息的结构体类型。
+
+**起始版本：** 9
+
+**相关模块：** [HuksTypeApi](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hukstypeapi)
+
+**所在头文件：** [native_huks_type.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-type-h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable | lite_wearable
+
+|名称|描述|
+|:-------------------------------------------------------------------------------------------------------------------------------------|:---------------|
+|enum [OH_Huks_KeyAlg](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-type-h#oh_huks_keyalg) keyAlg|公钥的算法类型。|
+|uint32_t keySize|公钥的长度，单位：Bit。|
+|uint32_t nOrXSize|n或X值的长度，单位：Byte。|
+|uint32_t eOrYSize|e或Y值的长度，单位：Byte。|
+|uint32_t placeHolder|占位符的大小，单位：Byte。|
+

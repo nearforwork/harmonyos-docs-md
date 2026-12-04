@@ -1,0 +1,5 @@
+# ArkTS API
+
+* **[@hms.enterpriseSpaceService.fileTransfer(空间数据传输)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/enterprisespace-spacedatatransfer)**   
+* **[@hms.enterpriseSpaceService.spaceManager(空间管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/enterprisespace-spacemanager)**   
+* **[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-enterprise-space)**   

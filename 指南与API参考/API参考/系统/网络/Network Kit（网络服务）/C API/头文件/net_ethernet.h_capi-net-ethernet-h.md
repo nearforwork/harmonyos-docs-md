@@ -1,0 +1,97 @@
+# net_ethernet.h
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+为以太网网卡模块提供C接口。
+
+**引用文件：** <network/netmanager_ext/net_ethernet.h>
+
+**库：** libnet_ethernet.so
+
+**系统能力：** SystemCapability.Communication.NetManager.Ethernet
+
+**起始版本：** 26.0.0
+
+**相关模块：** [NetEthernet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netethernet)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv
+
+### 函数
+
+> phone | 2in1 | tablet | tv
+
+|名称|描述|
+|:-----------------------------------------------------------------------------------------------------|:--------------|
+|[int32_t OH_Ethernet_GetMacAddress(Ethernet_MacAddrInfoList *macAddrList)](#oh_ethernet_getmacaddress)|获取以太网网卡MAC地址列表。|
+|[int32_t OH_Ethernet_GetNetAddress(Ethernet_NetAddrList *netAddrList)](#oh_ethernet_getnetaddress)|获取以太网网卡IP地址列表。|
+
+## 函数说明
+
+> phone | 2in1 | tablet | tv
+
+### OH_Ethernet_GetMacAddress()
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+
+```c
+int32_t OH_Ethernet_GetMacAddress(Ethernet_MacAddrInfoList *macAddrList)
+```
+
+**描述**
+
+获取以太网网卡MAC地址列表。
+
+**系统能力：** SystemCapability.Communication.NetManager.Ethernet
+
+**需要权限：** ohos.permission.GET_ETHERNET_LOCAL_MAC
+
+**起始版本：** 26.0.0
+
+**参数：**
+
+|参数项|描述|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
+|[Ethernet_MacAddrInfoList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netethernet-ethernet-macaddrinfolist) *macAddrList|以太网网卡MAC地址列表。|
+
+**返回：**
+
+|类型|说明|
+|:------|:------------------------------------------------------------------------|
+|int32_t|0 - 成功。 201 - 缺少权限。 2200001 - 参数错误。 2200002 - 无法连接到服务。 2201005 - 设备信息不存在。|
+
+### OH_Ethernet_GetNetAddress()
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+
+```c
+int32_t OH_Ethernet_GetNetAddress(Ethernet_NetAddrList *netAddrList)
+```
+
+**描述**
+
+获取以太网网卡IP地址列表。
+
+**系统能力：** SystemCapability.Communication.NetManager.Ethernet
+
+**需要权限：** ohos.permission.GET_NETWORK_INFO
+
+**起始版本：** 26.0.0
+
+**参数：**
+
+|参数项|描述|
+|:-------------------------------------------------------------------------------------------------------------------------------------------|:-----------|
+|[Ethernet_NetAddrList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netethernet-ethernet-netaddrlist) *netAddrList|以太网网卡IP地址列表。|
+
+**返回：**
+
+|类型|说明|
+|:------|:------------------------------------------------------------------------|
+|int32_t|0 - 成功。 201 - 缺少权限。 2200001 - 参数错误。 2200002 - 无法连接到服务。 2201005 - 设备信息不存在。|
+

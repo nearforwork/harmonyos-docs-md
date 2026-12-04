@@ -1,0 +1,70 @@
+# Rcp_StaticDnsRuleItem
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+描述单个静态DNS规则。
+
+**起始版本：** 5.0.0(12)
+
+**相关模块：** [RemoteCommunication](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview)
+
+**所在头文件：** [rcp.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv | wearable
+
+### 成员变量
+
+> phone | 2in1 | tablet | tv | wearable
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------|
+|char [host](#host) [[RCP_HOST_MAX_LEN](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#rcp_host_max_len)]|主机名。|
+|uint16_t [port](#port)|端口号。范围： [0, 65535]。|
+|[Rcp_IpAddress](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___ip_address) * [ipAddresses](#ipaddresses)|表示[Rcp_StaticDnsRuleItem.host](#host)对应的IP地址。|
+
+## 结构体成员变量说明
+
+> phone | 2in1 | tablet | tv | wearable
+
+### host
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+char Rcp_StaticDnsRuleItem::host[RCP_HOST_MAX_LEN]
+```
+
+**描述**
+
+主机名。
+
+### ipAddresses
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+Rcp_IpAddress* Rcp_StaticDnsRuleItem::ipAddresses
+```
+
+**描述**
+
+表示[Rcp_StaticDnsRuleItem.host](#host)对应的IP地址。
+
+### port
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+
+```cpp
+uint16_t Rcp_StaticDnsRuleItem::port
+```
+
+**描述**
+
+端口号。范围： [0, 65535]。
+

@@ -1,0 +1,4 @@
+# 自定义认证插件
+
+* **[自定义认证插件配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-custom-auth-plugin-configuration)**   
+* **[模板文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-custom-auth-plugin-template)**   

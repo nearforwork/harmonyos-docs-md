@@ -1,0 +1,20 @@
+# ArkUI_RoundRectShape
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct ArkUI_RoundRectShape ArkUI_RoundRectShapeOption
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义圆角矩形形状配置项，用于配置圆角矩形形状，并可用于创建渲染节点遮罩或裁剪。
+
+**起始版本：** 20
+
+**相关模块：** [ArkUI_RenderNodeUtils](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-rendernodeutils)
+
+**所在头文件：** [native_render.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-render-h)
+

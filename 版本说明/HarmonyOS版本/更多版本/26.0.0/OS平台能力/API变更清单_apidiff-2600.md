@@ -1,0 +1,5 @@
+# API变更清单
+
+* **[26.0.0 Release引入的API](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/apidiff-7003)**   
+* **[26.0.0 Beta2引入的API](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/apidiff-7002)**   
+* **[26.0.0 Beta1引入的API](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/apidiff-7001)**   

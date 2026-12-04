@@ -1,0 +1,20 @@
+# ContentEmbed_ExtensionProxy
+
+> phone 24+ | 2in1 24+ | tablet 24+
+
+```c
+typedef struct ContentEmbed_ExtensionProxy ContentEmbed_ExtensionProxy
+```
+
+## 概述
+
+> phone | 2in1 | tablet
+
+声明ContentEmbed_ExtensionProxy结构体类型。用于指向OE文档在客户端封装的文档嵌入和编辑的程序对象（简称客户端OE对象）。
+
+**起始版本：** 24
+
+**相关模块：** [ContentEmbed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed)
+
+**所在头文件：** [content_embed_proxy.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-proxy-h)
+

@@ -1,0 +1,32 @@
+# 解析应用minidump/coredump文件
+
+从26.0.0版本开始，DevEco Studio支持对应用minidump/coredump文件进行解析，展示堆栈信息，帮助开发者快速定位问题。
+
+## 获取dump文件
+
+* minidump文件：获取方式请参考[OH_HiAppEvent_SetEventConfig接口说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-crash-events#oh_hiappevent_seteventconfig接口说明)。
+* coredump文件
+  1. 应用需要在module.json5中配置[ohos.permission.ALLOW_COREDUMP权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all#ohospermissionallow_coredump)，配置方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
+  2. 在2in1设备的任务管理器中右键应用进程，选择**创建转储文件** 。
+
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/CFFW63QsSSybXXU4SmVZOA/zh-cn_image_0000002793023912.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FCBF709A92B6A69708C8302C50621AAF47B45F77B961F946A3800A5C0604DDF)
+
+  3. 创建成功后，会提示coredump文件的保存位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/bRsFGCX4SDmhexWDO0Um8w/zh-cn_image_0000002793023910.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=743AD5734E18B78BC7B33AA790B7EE28AFB15A18E81A83C938F76E1260F98760)
+
+## 解析dump文件
+
+1. 打开DevEco Studio的**Log** 窗口，点击**AnalyzeDump** 页签打开界面，选择要解析的dump文件和带调试信息的so目录（默认是模块下的build/{product}/intermediates/libs/{target}/{abi}，其中product和target默认是default，{abi}是设备CPU架构类型，如arm64-v8a），点击**Start Analyze** 开始解析。 说明
+   >
+   > 应用产生的dump，需要借助同一次构建生成的so文件中的符号信息才能解析。若使用源码变更后重新构建生成的so目录，可能会因符号不一致导致解析结果不准确或解析失败。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zzaUjImVR2u2ssDQmSnXiQ/zh-cn_image_0000002821823857.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A852032F37F117D5176E4ECF814B0E4B3E154E99E0164DBF6FE2DBF1FC1E9E6)
+2. 等待解析成功后，默认会展示异常线程和对应的堆栈，展开堆栈可查看变量信息，支持切换查看不同线程的堆栈，点击堆栈中的超链接可以跳转到对应的源码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8-v_o51ATLSCcY20wZopWQ/zh-cn_image_0000002821823863.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA539B80947B807D154DDD580D16E6F14804F56D7C65795EA48D5D9322DE6BA)
+
+3. 支持查看指定地址的内存，填写内存地址，点击**View** 即可查看。也可以直接右键点击变量查看内存。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/RxLEZ5QsSO2dEqToVv0mbw/zh-cn_image_0000002821823859.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE83443A0DFC2C9ED04F5BCC0CA83194CDFD3091BA9E597C9DF5D84FDC9CEAEA)
+
+   点击**Settings**，可设置进制、偏移量和展示的内存字节数量。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/vsGgZWupQICSFZRm33ICHg/zh-cn_image_0000002793023914.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=33483998F4A32DFD1E5DDBBAE141C1D987669B93B932C2F6F9A8A7ADBD4DD814)
+

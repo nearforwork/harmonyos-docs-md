@@ -1,0 +1,35 @@
+# Native侧如何使用hilog打印出日志信息
+
+1.在CMakeLists.txt中新增libhilog_ndk.z.so链接：
+
+```text
+target_link_libraries(entry PUBLIC libhilog_ndk.z.so)
+```
+
+2.在源文件中包含hilog头文件, 并定义domain、tag宏：
+
+```cpp
+#include "hilog/log.h"
+#undef LOG_DOMAIN
+#undef LOG_TAG
+#define LOG_DOMAIN 0x3200 // Global domain macro, identifying the business domain
+#define LOG_TAG "MY_TAG" // Global tag macro, identifying module log tags
+```
+
+3.打印日志，以打印ERROR级别的日志为例：
+
+注意，需要加上{public}才会显示打印内容，不添加默认是{private}
+
+```cpp
+int a = 5, b = 10;
+OH_LOG_ERROR(LOG_APP, "Pure a:%{public}d b:%{private}d.", a, b);
+```
+
+结果展示：
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/qClshGSgRpCZYIYwAQy7Lg/zh-cn_image_0000002624475902.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD4F286D25D69FCFE76BD543A1DF58FE05D76A83CF5FE55F1A317B3AAE41EF0 "点击放大")
+
+**参考链接：**
+
+[使用HiLog打印日志(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-guidelines-ndk)
+

@@ -1,0 +1,20 @@
+# OH_CryptoKeyAgreement
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct OH_CryptoKeyAgreement OH_CryptoKeyAgreement
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+密钥协商结构体，表示密钥协商上下文。
+
+**起始版本：** 20
+
+**相关模块：** [CryptoKeyAgreementApi](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptokeyagreementapi)
+
+**所在头文件：** [crypto_key_agreement.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-key-agreement-h)
+

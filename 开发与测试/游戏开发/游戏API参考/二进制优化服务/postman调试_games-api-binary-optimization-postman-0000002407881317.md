@@ -1,0 +1,4 @@
+# postman调试
+
+您可以使用[Postman在线调试](https://hwgamesupport.postman.co/workspace/hwgame-pgs~be88dd25-3018-42a8-b4ab-ca0e23b707d1/collection/12216910-4469a49c-437b-462b-b026-771b2b9bae7d?action=share&creator=12216910)接口。
+

@@ -1,0 +1,20 @@
+# ArkUI_RenderNode*
+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+
+```c
+typedef struct ArkUI_RenderNode* ArkUI_RenderNodeHandle
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义渲染节点指针，用于在ArkUI_RenderNodeUtils相关接口中表示和传递渲染节点对象。
+
+**起始版本：** 20
+
+**相关模块：** [ArkUI_RenderNodeUtils](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-rendernodeutils)
+
+**所在头文件：** [native_render.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-render-h)
+

@@ -1,0 +1,6 @@
+# 元服务版本升级适配问题
+
+**Q：HarmonyOS 4.4及以前版本升级到HarmonyOS NEXT版本后的历史数据如何适配留存？**
+
+**A**：HarmonyOS 4.4及以前版本升级到HarmonyOS NEXT版本不兼容，以前的元服务要在NEXT上使用API 11+重新开发。
+

@@ -1,0 +1,42 @@
+# hiai_helper.h
+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+
+## 概述
+
+> phone | 2in1 | tablet | tv
+
+查询CANN Kit版本以及检查模型支持情况的接口。
+
+**引用文件：** <CANNKit/hiai_helper.h>
+
+**库：** libhiai_foundation.so
+
+**系统能力：** SystemCapability.AI.HiAIFoundation
+
+**起始版本：** 4.1.0(11)
+
+**相关模块：** [CANN](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit)
+
+## 汇总
+
+> phone | 2in1 | tablet | tv
+
+### 枚举
+
+> phone | 2in1 | tablet | tv
+
+|名称|描述|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------|
+|[HiAI_Compatibility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hiai_compatibility) { HIAI_COMPATIBILITY_COMPATIBLE = 0, HIAI_COMPATIBILITY_INCOMPATIBLE = 1 }|编译后模型兼容性结果。|
+
+### 函数
+
+> phone | 2in1 | tablet | tv
+
+|名称|描述|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------|
+|const char * [HMS_HiAI_GetVersion](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hms_hiai_getversion) (void)|获取CANN Kit版本号，返回值为一个字符串，其格式遵循hiaiversion A~1~A~2~A~3~.X~1~X~2~X~3~.Y~1~Y~2~Y~3~.Z~1~Z~2~Z~3~规范。其中X~1~字段用于标识NPU支持状态。若X~1~为0，则表示不支持NPU；若X~1~为非0，则表示支持NPU。|
+|[HiAI_Compatibility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hiai_compatibility) [HMS_HiAICompatibility_CheckFromFile](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hms_hiaicompatibility_checkfromfile) (const char *file)|查询编译后储存在文件中的模型的兼容性。 若发生不兼容情况，建议重新编译模型。|
+|[HiAI_Compatibility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hiai_compatibility) [HMS_HiAICompatibility_CheckFromBuffer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hms_hiaicompatibility_checkfrombuffer) (const void *data, size_t size)|查询编译后储存在内存中的模型的兼容性。 若发生不兼容情况，建议重新编译模型。|
+

@@ -1,0 +1,7 @@
+# ArkTS API错误码
+
+* **[FIDO](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-onlineauthentication-fido)**   
+* **[IFAA](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-onlineauthentication-ifaa)**   
+* **[SOTER](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-onlineauthentication-soter)**   
+* **[通行密钥](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-onlineauthentication-passkey)**   
+* **[DID分布式数字身份服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-onlineauthentication-did)**   

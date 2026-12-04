@@ -1,0 +1,20 @@
+# OH_AudioVividMetaBuilderStruct
+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+
+```c
+typedef struct OH_AudioVividMetaBuilderStruct OH_AudioVividMetaBuilder
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+OH_AudioVividMetaBuilder的前向声明。
+
+**起始版本：** 26.0.0
+
+**相关模块：** [Core](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-core)
+
+**所在头文件：** [native_audio_vivid.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-vivid-h)
+

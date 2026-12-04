@@ -1,0 +1,20 @@
+# OH_RDB_TransOptions
+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+
+```c
+typedef struct OH_RDB_TransOptions OH_RDB_TransOptions
+```
+
+## 概述
+
+> phone | 2in1 | tablet | tv | wearable
+
+定义OH_RDB_TransOptions结构体类型。
+
+**起始版本：** 18
+
+**相关模块：** [RDB](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb)
+
+**所在头文件：** [oh_rdb_transaction.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-rdb-transaction-h)
+
