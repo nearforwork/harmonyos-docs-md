@@ -4,11 +4,11 @@
 
 调用napi_create_threadsafe_function创建ArkTS回调接口和线程安全回调函数，传入线程安全回调函数的ArkTS侧回调接口函数地址为0，无法正确获取到ArkTS侧回调函数的原始值。线程安全回调函数代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/-9_kP4AbTmCMMiFiXRjuig/zh-cn_image_0000002659258291.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA7F503CD3603ACF3B287A3CA0A0F6C7DFA24E614BA289DD5CFCC9FD32B618A8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/-9_kP4AbTmCMMiFiXRjuig/zh-cn_image_0000002659258291.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33511FFBF210F8038D90849F4DCE9F5829187F77623EC8E300E4D1A13EDD2B7 "点击放大")
 
 运行结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/YjgXqgb_SiWbgGEp0pbtXw/zh-cn_image_0000002659138351.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=23B199471A0682785F0CA2DB7C5BC4DD9701C14B44BB6E75A90584C736978C65 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/YjgXqgb_SiWbgGEp0pbtXw/zh-cn_image_0000002659138351.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB8AB35ADCE2B8C2063FE4774249509D04A358295D03329D9E600E3CC1B5868 "点击放大")
 
 ## 背景知识
 
@@ -51,7 +51,7 @@ napi_status napi_create_threadsafe_function(napi_env env,
 
 ## 问题定位
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/S6A-PPClQ5aqmN8zpzaQlw/zh-cn_image_0000002629059000.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E8761DF8CF0C027889EA33FC94D0AABD3B958BD67F0508A346D42B9D63B979D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/S6A-PPClQ5aqmN8zpzaQlw/zh-cn_image_0000002629059000.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB03681B6F97CE4692463EAFA67A82CC7D64E5925657EB269934215E482AC555 "点击放大")
 
 根据代码分析，发现ArkTS侧回调接口传入到线程安全函数的第三个参数，此参数关联async_hooks，用来追踪异步资源的API。
 

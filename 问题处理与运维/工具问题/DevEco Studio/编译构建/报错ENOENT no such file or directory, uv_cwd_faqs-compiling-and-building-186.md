@@ -4,7 +4,7 @@
 
 先构建一次项目，然后强制删除项目后手动恢复再重新构建，出现类似如下报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zwF-9_ljQPqJAUI1zSlXuA/zh-cn_image_0000002654838015.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=35288808F0645C321411D01DDFE456BCD46DABF239271E36ACAEDE1AF845F6E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zwF-9_ljQPqJAUI1zSlXuA/zh-cn_image_0000002654838015.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A530FCFB1AEEE585F01314C5422C9711416549E3017D85FF632DAAA643C323B)
 
 **问题原因**
 

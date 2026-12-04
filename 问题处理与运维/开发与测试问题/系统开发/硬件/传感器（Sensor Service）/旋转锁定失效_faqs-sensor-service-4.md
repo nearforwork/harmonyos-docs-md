@@ -8,7 +8,7 @@
 
 * [横竖屏切换](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-landscape-and-portrait-development)：为实现应用内既支持竖屏又支持横屏，并在不同页面呈现不同方向，需要在应用逻辑中动态切换窗口方向。目前在HarmonyOS系统中，窗口的旋转形态包括以下四种，窗口的状态对应真机实际状态如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/v6rqJmEWRwy1XOh3Dvp9dg/zh-cn_image_0000002686049237.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2072C1AA1F14EF666F76DEEC715F6B359A9040223A89120915CBC2B61A19147 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/v6rqJmEWRwy1XOh3Dvp9dg/zh-cn_image_0000002686049237.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFEC6126F3119E5917BB5EBC6118A5DC6034AFA2EA332661B575A251CEF85AC "点击放大")
 * [module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)的orientation标签：标识当前UIAbility组件启动时的方向。
 * [setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)：设置主窗口的显示方向属性，使用Promise异步回调。
 * [orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-e#orientation9)：窗口显示方向类型枚举。

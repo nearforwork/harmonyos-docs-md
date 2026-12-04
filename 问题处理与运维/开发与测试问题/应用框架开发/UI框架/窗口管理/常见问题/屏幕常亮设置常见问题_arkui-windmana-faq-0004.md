@@ -61,7 +61,7 @@ export struct SetScreenStatePage {
 
 运行结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/s3LOX_78S7e-K9uzts7bHQ/zh-cn_image_0000002795314303.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEB497A4E60FFC05467B2E108D0F519ECDDB4AA482E9EE973BD58302E607AD9E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/s3LOX_78S7e-K9uzts7bHQ/zh-cn_image_0000002795314303.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F102537C23940907AC6B0B16F99CB6A73C12B4D6E6BD1D2DB7AB5A7AF60AC053 "点击放大")
 
 **Q：为什么设置了屏幕常亮，但是在APP里依然会息屏？**
 

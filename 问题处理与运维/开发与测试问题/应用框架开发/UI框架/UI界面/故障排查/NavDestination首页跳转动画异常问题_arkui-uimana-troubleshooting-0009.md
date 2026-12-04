@@ -58,7 +58,7 @@
 
    上述实现方式，在打开应用时导航页总是会显示一瞬间，如何实现子页代替导航页成为首页的功能，并避免这种跳转异常？
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_L_xCG3URTGINuERKdU_0Q/zh-cn_image_0000002768133986.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=835C65872BC69B6346060AF250D31B0A67D9E859809256BBEB2B78B896ADE654 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_L_xCG3URTGINuERKdU_0Q/zh-cn_image_0000002768133986.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0DE7191A953EC4A135AD3B444D420A3CD21D6EE97434B9CB97290C9DD8F6699 "点击放大")
 
 ## 定位过程
 

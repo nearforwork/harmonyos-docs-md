@@ -72,7 +72,7 @@ animateTo适用于组件自身属性动画场景（如尺寸、颜色改变等�
 
 可以使用定时器来控制Progress组件进度值变化。用setInterval()方法创建定时任务，每间隔一段时间（如20毫秒）均匀地改变Progress组件进度值（如每次加1），即可实现预期效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/m3udkaMEROO64Gacx7Cpvw/zh-cn_image_0000002628388622.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CB149999A5F639E4C735787662737CE826BB811A0A07906532175A6E6CF089 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/m3udkaMEROO64Gacx7Cpvw/zh-cn_image_0000002628388622.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9ADE0200B06F51B9FF5FE523EF0C5655D7F4F6B22CADA1F3A83C8C6A1AFBA12 "点击放大")
 
 ```ts
 /**进度条最小值 */

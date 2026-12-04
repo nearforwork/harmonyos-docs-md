@@ -122,7 +122,7 @@ Stage模型下加载HAR中Worker线程文件存在以下两种情况：
 
 Q：在项目中引入ijkplayer实现录屏功能，引入ijkplayer本地HAR包后，编译时提示useNormalizedOHMUrl is not true，将该属性设置为true时，再打开项目时，整个项目直接出现白屏，无法进入到首页。报错信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/I8DiyAOgSbqZ87OJfxgIzg/zh-cn_image_0000002659138347.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D2336D35570856EC85AAE98035228E350B76DB5139209F32AD6DFF56C9B3AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/I8DiyAOgSbqZ87OJfxgIzg/zh-cn_image_0000002659138347.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DC2F48BA8CA36942BD961AC65DDF4B3232800ECC3A422C33E57D2169161CD9 "点击放大")
 
 A：根据报错信息分析得出是Worker路径不对，Worker使用有这样一个限制，当开启useNormalizedOHMUrl（在工程目录中与entry同级别的应用级build-profile.json5文件中，将strictMode属性下的useNormalizedOHMUrl字段配置为true）或HAR包被打包成三方包使用时，HAR包中使用Worker仅支持通过相对路径的加载形式创建。可参考Worker线程文件路径注意事项。
 

@@ -17,7 +17,7 @@
 
 以维吾尔语为例实现镜像语言功能步骤如下：
 
-1. 在entry/src/main/resources添加ug语言资源。右击resources->New->Resource Directory。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/KMF5UAfCR3-CjwcwxJm6nw/zh-cn_image_0000002658910929.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7F00ACA6CE28337119FCAF312A1412B027F4F09529A1C0B27F052CF229D967 "点击放大")
+1. 在entry/src/main/resources添加ug语言资源。右击resources->New->Resource Directory。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/KMF5UAfCR3-CjwcwxJm6nw/zh-cn_image_0000002658910929.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=364E3AA88CD77D965EEF892CE4F5B83AC3D2E4026D1056939641048F03B3C2C2 "点击放大")
 
 2. 在ug/element下添加string.json。
 
@@ -145,7 +145,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/BP7ZWmMhQaSoquCQJcWJqA/zh-cn_image_0000002658790979.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=BECF869F6D4D6D7834FBE43AB8801014593DAAAE36095DC678C5D09BFB6A85C8 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/BP7ZWmMhQaSoquCQJcWJqA/zh-cn_image_0000002658790979.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=45EBBCAEB35D84FCB10DB57095F0445A79D2B6DDEDD70B5794073FB969F0ECE6 "点击放大")
 
 
    * 图片不跟随系统语言方向示例代码参考如下：
@@ -196,7 +196,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/5g9U1Jl1TdKNy-GDVT9PCw/zh-cn_image_0000002628551624.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=3976E7AFCC8A43D28C50C6E6A70A0D8B4A0612349AC39E2870FB1DF8E483C140 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/5g9U1Jl1TdKNy-GDVT9PCw/zh-cn_image_0000002628551624.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D8B706E1986661229A34517B7A41EA94CB665A43E81E7F3AE02C7A3316A3AE "点击放大")
 
 ## 常见FAQ
 

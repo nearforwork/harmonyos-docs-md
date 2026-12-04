@@ -4,7 +4,7 @@
 
 按如下截图方式申请后台位置权限时，未弹出授权窗口，导致无法获取位置信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/8ifAhEuyRMGL6no5QMVpoA/zh-cn_image_0000002658913749.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=D474B3150FAD1F8093073F57E76742A669043CC51DB2553899D2D6D6670F1C89 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/8ifAhEuyRMGL6no5QMVpoA/zh-cn_image_0000002658913749.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A713AF93959292000ABFC106BF3CB766CF010261BA3D34A77E53A12FF6BAA5 "点击放大")
 
 ## 背景知识
 
@@ -66,16 +66,16 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/2DQt5kLKSJChTjOjbNETqQ/zh-cn_image_0000002658793803.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=2405D56300BA94FB45F494A2F320D6F729C31D5EAC5BE7870250FF2B6DE021D9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/2DQt5kLKSJChTjOjbNETqQ/zh-cn_image_0000002658793803.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF8B31FF204136964D15C679E66713055719935605AB3D90A0746F7EE4563FA3 "点击放大")
 2. 当用户点击弹窗授予前台位置权限后，如果APP运行到后台时也需要获取用户的位置信息，应用可以通过弹窗、提示窗等形式告知用户前往设置界面授予后台位置权限，在设置界面中将位置信息访问权限设置为**始终允许** ，点击**确认按钮** ，调用openPermissionsInSystemSettings()方法跳转到应用设置界面。
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/COw5sbrURLS4om4KsQWt-w/zh-cn_image_0000002628394532.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25DE0B2D1774C9F629247CFCCBD5D65C416F3299D35DF28364B515A203EACDE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/COw5sbrURLS4om4KsQWt-w/zh-cn_image_0000002628394532.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=C32B37C047FBAA5B970C3CA2BBAB93FF29A70F493FEAA07453D150F6C37B1844 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Mz_SCJdkSYSq9EUEn0Jovg/zh-cn_image_0000002628554426.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=5115A7A2A6648F2C77556CEB75BA6B463337D22C8B17277F0E336CC6678F83BC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Mz_SCJdkSYSq9EUEn0Jovg/zh-cn_image_0000002628554426.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A6B17C3FF79FC3F872368D0C58591ECEC10BFC6DF785BF03C6CEE0258424E1 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/x3gCk60AQyGm-68GZnsmWA/zh-cn_image_0000002658913751.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=33947F8DA59D27B6C472A55D84FC74BD24994F174E58478861B3D107EBF6DFA7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/x3gCk60AQyGm-68GZnsmWA/zh-cn_image_0000002658913751.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=9658FEEE248FAB5093714FF595B2FF60F9838680B34E97CCA7A8C74740E9EE0A "点击放大")
 
    ```screen
    import { AlertDialog } from '@kit.ArkUI';
@@ -133,7 +133,7 @@
 
    注：在entry模块的module.json5，需要将后台位置权限配置进去，位置信息访问权限设置界面才会看到**始终允许**的选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/yzZQSyuXQMujdUaIqKPf1A/zh-cn_image_0000002658793805.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE52343687A12A4DE8531A236B9D3D614280149E801EB3857798B26AB99BF6A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/yzZQSyuXQMujdUaIqKPf1A/zh-cn_image_0000002658793805.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07A6DE318F769F9FA38B1F9059EB69C9AEAC72CFC84AC3A32270261CCAB6E7E "点击放大")
 
 ## 总结
 

@@ -9,7 +9,7 @@
 * [measureText](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-measureutils#measuretext12)方法能够根据文本信息计算文本宽度。
 * [getAllDisplays](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetalldisplays9)方法能够获取display对象，display对象的width属性为屏幕的宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ImnCU1DhRZWowrMeMBDVYQ/zh-cn_image_0000002658842531.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E7B54B4DCF7EDE87CDC27A50A4DB1E96D7A743A940924FFFC74CE2379CF400 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ImnCU1DhRZWowrMeMBDVYQ/zh-cn_image_0000002658842531.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=341AB2AD31401350629515921FA5464490FEC79C4921DE55D780A20ADFE99F5A "点击放大")
 
 ## 解决方案
 

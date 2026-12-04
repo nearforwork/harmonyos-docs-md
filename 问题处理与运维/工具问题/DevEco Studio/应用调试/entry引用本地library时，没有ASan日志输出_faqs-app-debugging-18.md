@@ -19,5 +19,5 @@ entry引用本地library时，已经勾选ASan选择项，没有ASan日志输出
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/C2A86jx7QhirZt4EFOwkHA/zh-cn_image_0000002654798149.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=916ED30B37214BFA2D2DB33C0B96F1D96EDA5766C5CE968BAE03EF4C87B353A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/C2A86jx7QhirZt4EFOwkHA/zh-cn_image_0000002654798149.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B210A868C328ED13BB43B23F3FB2BF4718332AEA90337950D81A906AA3C7EE6)
 

@@ -5,7 +5,7 @@
 registerFont注册**应用全局生效**的自定义字体失败。
 
 * 预期效果：注册自定义字体后，在应用中能成功使用该字体。
-* 实际效果：注册自定义字体后，显示效果与默认字体相同。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0Uf2ehogQUOH3Opj9RIeBw/zh-cn_image_0000002684134941.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=454971F68B92CB32A0429EB428EAF2A04BCE097E945D7015044AB725209B4159 "点击放大")
+* 实际效果：注册自定义字体后，显示效果与默认字体相同。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0Uf2ehogQUOH3Opj9RIeBw/zh-cn_image_0000002684134941.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=2768A306DECB31D0AAF70112DA9E8E45B8FA402E0B4F670B60BCAECB40C0DFAE "点击放大")
 
 问题代码如下：
 
@@ -113,7 +113,7 @@ registerFont注册**应用全局生效**的自定义字体失败。
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yHfug15YR1iOMGoBapQIXA/zh-cn_image_0000002684295417.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=999D1015DB7E3D6A8D78AFB4339C6B6579C67576BA4EEA3527530392E9D155B5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yHfug15YR1iOMGoBapQIXA/zh-cn_image_0000002684295417.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A627EE92AA108E81B9318AE3A75EF710FE814899852955E557256985B4F2CA6 "点击放大")
 
 **其他注意事项：**
 

@@ -41,7 +41,7 @@
 
 实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/MVUPGBoXTji60wKu7pDM9w/zh-cn_image_0000002658913601.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=697A766FE4556DF573866B78BCA9C24BEA253EA1A361960BB6FBE01D54A4FE59 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/MVUPGBoXTji60wKu7pDM9w/zh-cn_image_0000002658913601.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FCCC86015F3D2C7DFC8330C287D99C8FB9F139EC8B864C23626F83B0403B4C4 "点击放大")
 
 完整示例参考如下：
 

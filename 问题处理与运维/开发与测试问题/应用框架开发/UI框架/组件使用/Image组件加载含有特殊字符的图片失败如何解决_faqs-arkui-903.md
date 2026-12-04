@@ -70,7 +70,7 @@ Image组件使用file://路径前缀的字符串的路径格式加载应用沙�
 
    可以看到展示结果中，URI的图片可以正常显示，而path的无法显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/WidCosPfSBKUrJnDGRqzdw/zh-cn_image_0000002628559670.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=06AA2C90DB809B5ED054F076E4C21BCC1D4034CAE6BD0C54FF9312047C6EDB7F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/WidCosPfSBKUrJnDGRqzdw/zh-cn_image_0000002628559670.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E1A3F75CDF27D37BA36DFF94470B38E391093C26ACF9D845B308FB9C141B58F "点击放大")
 
 完整示例代码如下：
 

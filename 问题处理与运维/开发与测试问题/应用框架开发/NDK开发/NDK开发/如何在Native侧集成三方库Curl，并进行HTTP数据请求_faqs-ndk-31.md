@@ -4,11 +4,11 @@
 
 具体使用步骤如下：
 
-1. 将移植后的Curl的so库放入Native工程的entry/libs/arm64-v8a/目录，将包含头文件的include目录放入entry/src/main/cpp目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ho9ga33ITKWFMCadIDLnGA/zh-cn_image_0000002624475894.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9CE6ECA1C4067E3486EEF3C61F9BC087D3335127DBB73E28076B3A10156376 "点击放大")
+1. 将移植后的Curl的so库放入Native工程的entry/libs/arm64-v8a/目录，将包含头文件的include目录放入entry/src/main/cpp目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ho9ga33ITKWFMCadIDLnGA/zh-cn_image_0000002624475894.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7822C113BC8B79F9172F16E473538D67D14E7AE3C933BB8D4014E7005699461 "点击放大")
 
-2. 在CMakeLists.txt文件中链接Curl对应的so库。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/9JUkAn_GRFmbAhwQPw2oZg/zh-cn_image_0000002654835203.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34ACFADD99E43CE870D02B8A605046539380BE64259E493A92831D9874C9289 "点击放大")
+2. 在CMakeLists.txt文件中链接Curl对应的so库。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/9JUkAn_GRFmbAhwQPw2oZg/zh-cn_image_0000002654835203.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D7478B6FE17941A03645A3F8599DD11E55775F8B38B29F716F7A1ADC0C7683 "点击放大")
 
-3. 在Native侧的.cpp文件中引入头文件curl.h，使用Curl的相关能力。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/cXBoMZdFSNCoMxAdg_r_KQ/zh-cn_image_0000002654795267.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1324968AC21732EECB934F6A5AADEAB05CD589719408BE64483BA05F2D7E68C5 "点击放大")
+3. 在Native侧的.cpp文件中引入头文件curl.h，使用Curl的相关能力。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/cXBoMZdFSNCoMxAdg_r_KQ/zh-cn_image_0000002654795267.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=33629A71240FDC85D26EE187C871F8F3C630FBDE9E624ECB9F3468AF0841646D "点击放大")
 
    具体可参考以下代码：
 
@@ -77,7 +77,7 @@
 
 终端使用curl指令获取的网站信息一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/VF2GP3tnS_2UsOGRIA-UlQ/zh-cn_image_0000002624635800.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=013F5B426F83C5D15EC7C16AD3CB40AFBFA830205FCB857D339E1ABB19C004CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/VF2GP3tnS_2UsOGRIA-UlQ/zh-cn_image_0000002624635800.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1DFAF41C5AAA50013DF76493B3975D25FFE7FED0A4D1355B592E1F5670D707 "点击放大")
 
 **参考链接**
 

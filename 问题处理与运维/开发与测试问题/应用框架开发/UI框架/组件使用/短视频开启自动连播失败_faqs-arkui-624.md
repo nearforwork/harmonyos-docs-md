@@ -11,7 +11,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing中的UIViewer工具，查看短视频播放页的布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PLt4rdHURnW1v-xpvpq10g/zh-cn_image_0000002628394268.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7037EEEBA31BC044C0D7F087E5EBF6677A685DD821B399C10311DA4A49AE62 "点击放大")
+1. 使用DevEco Testing中的UIViewer工具，查看短视频播放页的布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PLt4rdHURnW1v-xpvpq10g/zh-cn_image_0000002628394268.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6C491C16B02F3825953A30AD82A80601DDCA70CEAD3419C44F3439DD8B154A "点击放大")
 
    发现页面使用Video、Swiper组件搭配实现短视频播放功能，不涉及与H5页面的交互。
 2. 可以通过调用Swiper组件的showNext()事件主动跳转下一页，而页面切换时则会触发[onChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#onchange)、[onAnimationStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#onanimationstart9)、[onAnimationEnd](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#onanimationend9)这三个回调。排查代码，查看是否有在Swiper的页面切换回调里设置视频播放。

@@ -14,7 +14,7 @@
 
 错误示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/G_g_xWyIScy8hG4NLS_0Rg/zh-cn_image_0000002628554168.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CAA947F38A62C9DAC0622A6B7DB08E22174524AE3F4D87B419B95994BADACDF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/G_g_xWyIScy8hG4NLS_0Rg/zh-cn_image_0000002628554168.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=C658F38B3B5DE69A623082450AD6650E3F6033F7E15111DF72149B7F952C2E11 "点击放大")
 
 ## 分析结论
 

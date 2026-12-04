@@ -6,7 +6,7 @@ window模块提供的对截屏事件的监听，不仅在应用内截屏会触�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1POvJ1xWTtyVrZhilsNKQQ/zh-cn_image_0000002658841303.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A228891D95E3B141F3F53843B4FAD745172D28BEDE8BF80057340AA963E9CE7B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1POvJ1xWTtyVrZhilsNKQQ/zh-cn_image_0000002658841303.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=38980EF550690D9F9D0FCA52C643C4C0C3E465D3CDF4D303EFFB981D8714C2A8 "点击放大")
 
 ## 背景知识
 

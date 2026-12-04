@@ -38,7 +38,7 @@
 
 **Q：PhotoPicker组件点击缩略图进入预览界面，当PhotoPicker组件存在尺寸限制时，预览界面大小被限制为PhotoPicker组件的尺寸，体验不佳，想实现全屏预览的效果，当前效果如下。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Kh4LBqCwTRiI3IzF9N5KOA/zh-cn_image_0000002765913422.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=560DF800838C2A9198D7D69D1E8CD41802577CF722F436A72A01E2466C8F31F5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Kh4LBqCwTRiI3IzF9N5KOA/zh-cn_image_0000002765913422.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAAAF784B9E329EA1CCA7A5917F43A0773D33FD012791D4C9B813BB69438225 "点击放大")
 
 **A**：PhotoPicker组件点击缩略图进入预览界面，界面大小被限制可参考以下方案。
 

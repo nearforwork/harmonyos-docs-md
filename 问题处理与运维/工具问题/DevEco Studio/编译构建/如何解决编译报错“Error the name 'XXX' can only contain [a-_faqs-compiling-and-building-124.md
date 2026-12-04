@@ -4,7 +4,7 @@
 
 编译报错：文件名只能包含大小写字母、数字、下划线。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/B55VHVYoSA-3uEgQD2ffOg/zh-cn_image_0000002624638508.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=5853D1994186D6079B6CF5717329C8B7486345FD5A026591CFCF25559176C425)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/B55VHVYoSA-3uEgQD2ffOg/zh-cn_image_0000002624638508.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C3830211AF5C9AEB1583A4A66A1B1FC1D76A841201A12E9FBF06A1E35C7DB1)
 
 **解决方案**
 

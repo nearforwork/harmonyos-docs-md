@@ -16,7 +16,7 @@ The bundle name contains 7 to 128 characters, including only letters, digits, an
 
 自动签名时，bundleName没有带出，显示为空，导致出现上述报错。往上定位，发现是AppScope下的app.json5文件没有被识别到，继续定位，发现是设置了忽略app.json5文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/PnVw0h91QYKTJaWjvF0l-w/zh-cn_image_0000002658808643.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E561B74AE8970C580B9C5C211D82098ACC9E69E7F8C64B4CF828EDBD383D52D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/PnVw0h91QYKTJaWjvF0l-w/zh-cn_image_0000002658808643.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=559E983054DFDCD17A10AD73C957820C93021902B77F91BC20A6367A30E86DDA "点击放大")
 
 ## 分析结论
 

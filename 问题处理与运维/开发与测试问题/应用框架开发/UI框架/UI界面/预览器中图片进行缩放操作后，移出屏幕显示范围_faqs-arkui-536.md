@@ -4,7 +4,7 @@
 
 在预览器中对图片进行缩放操作后，由于缩放比例的变化，图片的显示区域可能超出当前屏幕的可视范围，导致部分或全部图像无法在屏幕上完整显示，需要通过拖动或调整缩放比例才能重新将其完整呈现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/RhM-J6oEScehRgPl7B6tYQ/zh-cn_image_0000002628391614.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBD037B3159E086650A3517D2ABA39300C6AC486554791502A6FA44987B6D4D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/RhM-J6oEScehRgPl7B6tYQ/zh-cn_image_0000002628391614.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1838B34607586B3E70A288FE8B78D89CB22C8DF2F4158C6F6574D9004353BF01 "点击放大")
 
 ## 背景知识
 

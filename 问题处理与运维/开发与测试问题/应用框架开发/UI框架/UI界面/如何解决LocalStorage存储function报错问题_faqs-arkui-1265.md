@@ -84,5 +84,5 @@ export struct LocalStorageDemo {
 
 运行截图如下：成功调用LocalStorage中存储的类对象的函数来打印数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/xM2esfLvQwCJLcHQ-3UdjQ/zh-cn_image_0000002658835373.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=429DF27BEA598715086ABF28583FC0EB37884197E2076363094063D4073584B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/xM2esfLvQwCJLcHQ-3UdjQ/zh-cn_image_0000002658835373.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ABFEC85944D6259FCBC80B65240A5C172842EB1B2BF29BAB6A1AEEAD6847186 "点击放大")
 

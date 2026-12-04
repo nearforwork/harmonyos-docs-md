@@ -13,9 +13,10 @@
 场景一：REST API业务响应码错误。
 
 * [80200001 认证错误](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response#section80200001-认证错误)，常见于请求头中Authorization参数鉴权失败，建议排查方向：
-  1. 确认用于申请JWT Token的[服务账号密钥](https://developer.huawei.com/consumer/cn/doc/app/hdc-credential-0000002723016406#section3554194116341)凭证中project_id、[推送请求接口URL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)中projectId与应用所属项目ID三者一致。
+  1. 确认用于申请JWT Token的[服务账号密钥](https://developer.huawei.com/consumer/cn/doc/start/api-0000001062522591#section3554194116341)凭证中project_id、[推送请求接口URL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)中projectId与应用所属项目ID三者一致。
   2. 请确认生成JWT Token的正确性后再推送消息，详情参见[基于服务账号生成鉴权令牌](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-jwt-token)。
   3. HarmonyOS 5及以上系统版本使用V3版本的REST API下发消息，鉴权方式只支持JWT Token令牌；不支持Access Token的鉴权方式。
+* 80200003 Access token expired，该报错指的是JWT过期（参考JWT Payload数据中的exp字段），与pushToken无关。请参考[基于服务账号生成鉴权令牌](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-jwt-token)重新生成JWT Token后再发送请求。
 * [80300002 当前应用无权限下发推送消息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response#section80300002-当前应用无权限下发推送消息)。请确保当前应用所属的项目已开通了推送服务，并基于该项目重新生成鉴权令牌，并重新尝试推送消息。建议排查方向：
   1. 是否已开通推送服务。
   2. 推送请求URL中的projectId与当前应用所属的项目是否一致。

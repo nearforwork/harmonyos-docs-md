@@ -4,7 +4,7 @@
 
 列表展开时，与正在下移的组件存在重叠，部分列表内容被下移的组件遮挡。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/w9JvH_ZiT8ySuChc1N3-gg/zh-cn_image_0000002658841935.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C65FB8BBB391FB746B52310EBCAC6767C87D1B76A9C0EE985CD7214A27CB64C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/w9JvH_ZiT8ySuChc1N3-gg/zh-cn_image_0000002658841935.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74347AF6C2C547E1906A88F7BBE2943B226AD86E113D9E53CDBFFB8EE17ECEC "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看发生异常的页面，发现问题组件为List组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/3_0QrfSTSXyCvQk0-MHuYQ/zh-cn_image_0000002628762564.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA7828A0A3F0115070ABB8F3888E85F18D2406A2CE711584043F1DFAFDA3061 "点击放大")
+1. 使用DevEco Testing查看发生异常的页面，发现问题组件为List组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/3_0QrfSTSXyCvQk0-MHuYQ/zh-cn_image_0000002628762564.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F88554D8342D48E6E1E261AF68D35D614F8F89781D8BCBD01D836E3D49A718B "点击放大")
 
 2. 查看该List组件的相关设置，List组件使用了OPACITY进行透明度形式的转场，其父组件使用animation在高度变化时使用动画，达到组件平移的动画效果。
 

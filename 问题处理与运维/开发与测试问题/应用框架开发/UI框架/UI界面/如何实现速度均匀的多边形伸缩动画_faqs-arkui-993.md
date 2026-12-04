@@ -131,7 +131,7 @@ export struct WidgetsProgress {
 
 演示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rNfT96OpQAaCMRsIW2ATjA/zh-cn_image_0000002658921035.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8010E866A235DD63CD8A8F701EFAB337F9933170390F8C93036514F6B6DE307D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rNfT96OpQAaCMRsIW2ATjA/zh-cn_image_0000002658921035.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0A6293F876B6633D16504E37AE374EE8799FBBF35FA490E28BBA0F573022A38 "点击放大")
 
 ## 背景知识
 

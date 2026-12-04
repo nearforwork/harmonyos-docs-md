@@ -24,13 +24,13 @@ hvigor ERROR: hvigor daemon: The number of hvigor daemon connections has reached
 
 取消使用守护进程，在IDE的设置中，点击File > Settings > Build, Execution, Deployment > Build Tools > Hvigor，取消勾选字段Enable the Daemon for tasks。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/5ag6OPGGQHCD0bOrDhOZfQ/zh-cn_image_0000002628409286.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=289C0AF9CE3DA063995B023B8115BCC21A24CEB5A2517CD63DD9F86A9C5AFD04 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/5ag6OPGGQHCD0bOrDhOZfQ/zh-cn_image_0000002628409286.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2324FC380D73B591F2EF33008FF3236142673D25BDAF35ABA8B92A713B4BF8C1 "点击放大")
 
 ## 常见FAQ
 
 Q：热部署没成功就点击运行，会报如下错误：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Z2vgIQE-S7efPRkA2HvVMw/zh-cn_image_0000002658808557.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=9713F00198924963E74A4910F978FEFCBAACC2C0EF10DCB7E84B1CB61FF8EB31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Z2vgIQE-S7efPRkA2HvVMw/zh-cn_image_0000002658808557.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=703A2DB4BF414638D568E28AA6787734D50711CB4A0713FA76E91230607F700B "点击放大")
 
 这种报错除了重启IDE还能怎么解决？
 

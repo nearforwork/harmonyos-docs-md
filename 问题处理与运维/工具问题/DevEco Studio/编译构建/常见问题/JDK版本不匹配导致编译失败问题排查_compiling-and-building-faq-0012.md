@@ -2,7 +2,7 @@
 
 **Q：通过命令行方式构建HarmonyOS应用或元服务过程中出现构建失败，现象如下图所示。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5CF6a3TlQjOo-NlyhKS9Ng/zh-cn_image_0000002799531795.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=8899FB865AD676F98CF42A4B87E1FC7C94D341FAB80D2956C334662F9DB2A704 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5CF6a3TlQjOo-NlyhKS9Ng/zh-cn_image_0000002799531795.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E123E7C621AC2EFD4841586ADFE4AAF37D304F4A828BDD230CEC7D7B6F939B6C "点击放大")
 
 **A**：该问题需使用配套的JDK 17版本解决，请根据如下方法进行修正：
 

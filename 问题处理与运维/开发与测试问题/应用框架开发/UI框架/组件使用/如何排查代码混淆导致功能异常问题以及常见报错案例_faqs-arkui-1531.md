@@ -99,7 +99,7 @@
 
 * 问题4：在下方路径创建obfuscation-rules.txt文件，并在此配置混淆规则，配置混淆可以参考[通过混淆助手配置保留选项](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-build-obfuscation#section19439175917123)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/EcIlDcssQVKvVEtMeuLePQ/zh-cn_image_0000002658846245.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2169DC01B462E09A1C8EAA559AC395D7C72B358FB46070BA13545B2844BFCEC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/EcIlDcssQVKvVEtMeuLePQ/zh-cn_image_0000002658846245.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D388F5EAE46C6D9104FAE02B1ABB8A58AA3C6B14B5A2CC2C0E238E730E9E0AF2 "点击放大")
 * 问题5：在HAR模块下的module.json5文件中将"metadata"字段下的"name"设置为"UseTsHar"，修改产物为ts文件。
 * 问题6：HAR包B参考[ArkGuard混淆开启指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation-guide)配置consumer-rules.txt。
 * 问题7：重新下载[DevEco Studio](https://developer.huawei.com/consumer/cn/download/)。
@@ -143,17 +143,17 @@ A：debug包不支持混淆，debug包以便于调试。只有release模式才�
 * 混淆后的文件目录：build/default/[...]/release/模块名。
 * 混淆名称映射表及系统API白名单目录：build/default/[...]/release/obfuscation。
   * 名称映射表文件：nameCache.json，该文件记录了源码名称混淆的映射关系。
-  * 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，工程源码中与其重名的元素不会被混淆。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/3QDBJqujSPGvxUuXTIeScw/zh-cn_image_0000002628766886.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBD61FBBEA57CF119D380D37387FB58972DD270D5E8E6CE003A3EC028850A39 "点击放大")
+  * 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，工程源码中与其重名的元素不会被混淆。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/3QDBJqujSPGvxUuXTIeScw/zh-cn_image_0000002628766886.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3999595E4AA1F154FD31A266A0813E4913E7C75B0A6BAD03E248BB0CF338F86 "点击放大")
 
 Q：在不同源文件中，同样的写法new Object({[属性名]: 123})，查看编译后对应的文件，有的文件中的属性名会被混淆，有的属性名不会被混淆，这是什么原因呢？
 
 属性userOftenAppData被混淆效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2BTTHusdQYKMaLo4a8PCQg/zh-cn_image_0000002658966215.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7DE34B2577CE3BDF0681F579E590EF8FABC58016CED9A72377A1152F9356950 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2BTTHusdQYKMaLo4a8PCQg/zh-cn_image_0000002658966215.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF97609173099045AF9B8BC2B2FBF0D3C25B356A3ED72282696A02FBB7D0E7B "点击放大")
 
 属性isFromChat未被混淆效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/v_evBckVTYGUjI1MuyEi5w/zh-cn_image_0000002628606994.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0AB766114E8E6F5B1EEBD0DD36A13FE6A289583676667420D3DD23CCF73FF60 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/v_evBckVTYGUjI1MuyEi5w/zh-cn_image_0000002628606994.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=295AEE1202DFEF0C9DE1CA11AC7EEDA269DAA3355CFD5E8644CECC3B0FCC1345 "点击放大")
 
 A：
 
@@ -166,7 +166,7 @@ A：main_pages.json文件中包含的页面都需要使用@Entry装饰器。对�
 
 Q：新增一个模块提交代码到仓库，新建文件夹重新克隆仓库代码，编译报错，如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/zdqbxp0LR9-alQX1hTf50w/zh-cn_image_0000002658846253.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2337682A1DEF377A13A8188BFA3C93A26000E09892B81BAA626A832A6FABF7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/zdqbxp0LR9-alQX1hTf50w/zh-cn_image_0000002658846253.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D51E9CE9810E5C2463DC7C54CD35EFBAD8BE0992C552675496A8373BD79D08A9 "点击放大")
 
 A：请排查其他模块级和项目级的build-profile.json5中是否存在混淆配置项，若不存在，建议新增模块的build-profile.json5中也删除obfuscation节点。
 

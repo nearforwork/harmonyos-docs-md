@@ -62,7 +62,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/fo5vf9cRRZiOiJ34Cq8lWw/zh-cn_image_0000002658913723.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=7658ACFC77A02F4C2C8478FE831DACD5F2D88AF3D83ECC24EDAA0A3A47482ABE "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/fo5vf9cRRZiOiJ34Cq8lWw/zh-cn_image_0000002658913723.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=D470036B4D92D137807426589C59A7E6D1C09882B3FF1704FF96D2CF5D4B2ACE "点击放大")
 
   完整示例参考如下：
 
@@ -121,7 +121,7 @@
 
 * 若需实现类似跑马灯的循环颜色流动效果，可以通过结合animateTo，先重置渐变位置的状态，然后将渐变的起始颜色与终止颜色进行互换，最后使用递归实现循环。 效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FJCcguPQTpKdObiE-XQbYw/zh-cn_image_0000002628394510.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=6277B32EEA36A01F2E178DD556935634CE416D75C2887066CA3FBB848FDD133D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FJCcguPQTpKdObiE-XQbYw/zh-cn_image_0000002628394510.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E257C44F624870A491C275A6DAAB41953A69327D0064BFDA54A1966F54EF62 "点击放大")
 
   完整示例参考如下：
 

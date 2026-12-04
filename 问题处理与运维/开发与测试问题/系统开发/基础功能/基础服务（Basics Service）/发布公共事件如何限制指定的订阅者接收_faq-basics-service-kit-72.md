@@ -15,7 +15,7 @@
 
   以自定义custom.permission.Publisher权限为例，创建订阅者后可以通过命令hidumper -s 3299 -a -e来查询订阅者设置的权限是否生效。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ebEzBlxLRxa6csJpz-DU6w/zh-cn_image_0000002723210359.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=7258B64DB13069719D8E126F9B267D9B8AC1A72B84B4E910A4762A6A474145ED "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ebEzBlxLRxa6csJpz-DU6w/zh-cn_image_0000002723210359.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=291E5AF29DBCCB3D98DC34FDFDCCEBBA30C9F07098904B4D66183A5B48343CC0 "点击放大")
 * 方案二：发送方或订阅方指定包名。 如果可以明确只向某一个应用发送公共事件，或者只接收来自某一个应用的公共事件，也可以通过指定包名来约束发送方或订阅方。
 
   在发送公共事件时，发送方在[CommonEventPublishData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-commonevent-commoneventpublishdata)的bundleName属性指定接收方的包名，或订阅方在创建订阅者时，在[CommonEventSubscribeInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-commonevent-commoneventsubscribeinfo)的publisherBundleName属性指定发送方的包名，即可限制此公共事件不被其他任何应用所监听到。

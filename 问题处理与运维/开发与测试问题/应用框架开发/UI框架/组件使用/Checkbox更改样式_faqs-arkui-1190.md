@@ -6,7 +6,7 @@ Checkbox组件在交互的过程中有默认样式，但根据界面设计需求
 
 * 场景一：如何自定义边框的宽度？ 效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/wBjFMFA2T4KXeoV3z7dPUA/zh-cn_image_0000002658952183.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=3521A5A447665A550E73CBC3E649CAEA80208B8368FA005A522AF6D2686D4BCD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/wBjFMFA2T4KXeoV3z7dPUA/zh-cn_image_0000002658952183.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D3F8F0BD75081C76E54F1122C32CDCC0DDA8D71D200F68365B771865AEFD0C "点击放大")
 * 场景二：如何修改Checkbox未选择状态时的背景？
 
 ## 背景知识
@@ -85,7 +85,7 @@ Checkbox组件在交互的过程中有默认样式，但根据界面设计需求
 
   示例代码运行效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/wp2dk5_MRmqPCJF-Bm8JPA/zh-cn_image_0000002628592970.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEBD31DEF13B692306CC98438D20B36DC72DC0D32254709C30D5C39E1227798A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/wp2dk5_MRmqPCJF-Bm8JPA/zh-cn_image_0000002628592970.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=781F261DF6C6FC72F8F2F519D4D6100CF5C58FBDE7208AB191F3DCE6BBCE0626 "点击放大")
 
 
 * 场景二：通过contentModifier属性自定义圆形选择框样式，传入未选中时的默认背景图片，在点击事件中对当前背景图片进行取反，且使用CheckBoxConfiguration的triggerChange方法触发多选框选中状态变化从而实现背景的修改。 示例代码如下：
@@ -150,7 +150,7 @@ Checkbox组件在交互的过程中有默认样式，但根据界面设计需求
 
   示例代码运行效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/N3zkGLonT_qvzbuqlcef5g/zh-cn_image_0000002658832225.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C431201A6BF560A96C814795B702002FC6E6251A3B26178876C053D5FAA11F6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/N3zkGLonT_qvzbuqlcef5g/zh-cn_image_0000002658832225.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF89473A2F0625638AB2281DE012B0DDBA45C286D9F1F3530864A3321CCEAFC "点击放大")
 
 ## 常见FAQ
 

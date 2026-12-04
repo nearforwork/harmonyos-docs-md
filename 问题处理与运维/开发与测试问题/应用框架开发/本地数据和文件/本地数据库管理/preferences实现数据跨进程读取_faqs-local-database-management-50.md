@@ -112,7 +112,7 @@ AppStorage不适合跨进程共享数据。此场景"应用与卡片之间数据
 
    实现效果：上述代码实现token数据存入myStore文件，文件内容为token的值：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/igasA5OaSNq6kiXWPpGomA/zh-cn_image_0000002628899082.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=215C7460C332BD3714E038D0E2CFDAC4F1D2DF36B4F6C91AAEA2B3097AAF14A4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/igasA5OaSNq6kiXWPpGomA/zh-cn_image_0000002628899082.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=D949F1965473CD47D126FCF3D8F467A176A38083AE5B0347070BE6A06BA64B40 "点击放大")
 
 ## 常见FAQ
 

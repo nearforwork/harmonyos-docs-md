@@ -50,7 +50,7 @@ struct AnimateToExample {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/adjlcbFFR82MPmS7WXhTcw/zh-cn_image_0000002628605818.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=039DAD717F55F9ED071A7CC3C94371B00ECB21B4396F3A77AD1DB7365F3C7BCC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/adjlcbFFR82MPmS7WXhTcw/zh-cn_image_0000002628605818.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=67AFE80F65524EAC7C2BB9BCB1F6878936D4D72A46ED32DBA952C7C976664FBB "点击放大")
 
 ## 背景知识
 

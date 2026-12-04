@@ -102,7 +102,7 @@ struct onChangePause {
 
 Tabs页面切换时，tabBar切换动画发生的比较慢，需要等到Tabs页面完成切换时，tabBar才发生切换。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/zeIGxmBuToyjNoTguD4vWA/zh-cn_image_0000002804456473.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EF6FD26B028EA68C4A7C2D4ABB186D91EE9DD6946B05A242491032EF1F134B0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/zeIGxmBuToyjNoTguD4vWA/zh-cn_image_0000002804456473.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F2142DD49BA944155A86128ABF070DE66B21ACB3ED5C78189D40FBF2F9A740 "点击放大")
 
 ### 定位过程
 
@@ -265,11 +265,11 @@ struct TabsExample {
 
 返回主页面时标签栏跳转到第一个标签的位置，而非当前页面所在标签的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Dh_967lZTRuVY6YrjrrZAQ/zh-cn_image_0000002804458285.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DB9A5F448981F23EB2C91227BB66D9F1C52D37AE9213CA5984C2F8DE7F2E629 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Dh_967lZTRuVY6YrjrrZAQ/zh-cn_image_0000002804458285.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=14D632B61CE5B914EC9D2C8984BA7F7E72C65B93C172F63BEAF498C0A3B37C15 "点击放大")
 
 ### 定位过程
 
-1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/a9E_3uZATNe6dKykEKbd2g/zh-cn_image_0000002804299223.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84C25FABB5A0866F51B6262343707501C27BACF80F48CF73F9FBD1F902F8E0D "点击放大")
+1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/a9E_3uZATNe6dKykEKbd2g/zh-cn_image_0000002804299223.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CB0F66471BA977AC7882B7E9C163C2E08BB98E2CC88EFACE359000A919A5EA "点击放大")
 
 2. 继续排查，是否将Tabs的index值设置为0。 第二个页面点击返回时将Tabs的index值设置为0：
 
@@ -345,11 +345,11 @@ struct TabsChange {
 
 点击页面上的Tab标题，当前页签未停留在点击的Tab标题上，而是返回至第一个Tab标题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2Xz5LQOLSFuEj7QTrbp0KA/zh-cn_image_0000002775300968.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ACA879AA2A5FED10A06F5BD8D65BA456D46BA9BC34133F583DA948AC0E70D17 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2Xz5LQOLSFuEj7QTrbp0KA/zh-cn_image_0000002775300968.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2727280EDA436529922ED8DB883860CE8CE2DE9C21A6EBA2CEE1E9C51B190A "点击放大")
 
 ### 定位过程
 
-1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/OO1z4DPNTTu7DPtcloGUjA/zh-cn_image_0000002804460687.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5B4AB2B909EDC891AF62FCB7EA50FE2B91398F4501BB58D40E50E4F276F904 "点击放大")
+1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/OO1z4DPNTTu7DPtcloGUjA/zh-cn_image_0000002804460687.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD2D77DB0207E060C2FC43EF7DBD965B48B43B0E0670C57F131487A91D36615 "点击放大")
 
 2. 排查Tabs组件中在改变页签时，是否在动画结束后，重置了Tabs的索引值为0。
 

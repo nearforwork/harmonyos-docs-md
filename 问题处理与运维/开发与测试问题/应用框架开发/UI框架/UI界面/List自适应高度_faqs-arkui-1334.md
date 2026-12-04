@@ -67,7 +67,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DICGnUPCQ8282qRosRENNw/zh-cn_image_0000002628600018.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3E8FFAFF5F1F6B124A4848E325D7C1B8BF07E73013A3F889597C795EEEA93B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DICGnUPCQ8282qRosRENNw/zh-cn_image_0000002628600018.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A69A5789DB72FA339E212666089781B576F99D33F645FD0D2538B726A09CD440 "点击放大")
 2. 在父容器高度受限的场景下，可通过List组件的constraintSize接口中的[ConstraintSizeOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#constraintsizeoptions)属性设置maxHeight参数控制最大高度，实现动态伸缩布局。
 
    ```ts
@@ -120,7 +120,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/iazMx5YnSPynjfKIvXKmOg/zh-cn_image_0000002628759924.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=67FEFEDEFC5A607867EE08797D4552B7F1BFA22D8A1EC043988D24CFBC5E7FAC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/iazMx5YnSPynjfKIvXKmOg/zh-cn_image_0000002628759924.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=3034DCC13B2D4DB185D0E612F2F3CF1A51B85FE70A55F3F85CD0868C3A31916B "点击放大")
 
 ## 常见FAQ
 

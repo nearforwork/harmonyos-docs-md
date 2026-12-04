@@ -4,7 +4,7 @@
 
 点击Device Manager进行登录授权时，如果提示"找不到应用程序"，则无法打开浏览器登录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/9qzs8dQfS7KSlS2kJQEW8w/zh-cn_image_0000002624478754.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=63CE51BFBFA20943FA9707E9D678227BA69A132400B8EF69217893E31619B8FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/9qzs8dQfS7KSlS2kJQEW8w/zh-cn_image_0000002624478754.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=52F77E9479368578CD321125E0356B6BF49CD09AFED0612B85FDA267FA7B3C48)
 
 **解决措施**
 

@@ -4,7 +4,7 @@
 
 如下图，在切换网络图片时，若目标图片加载失败，界面不会更新为占位图，而是继续显示之前已加载成功的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/8VVcqc2MTB6xmYZ3lJO7Hw/zh-cn_image_0000002658797917.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD67CC07AFEFAEFA23AE5ECB7247DE4AD9D92CF67D0552956329376B75CA619B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/8VVcqc2MTB6xmYZ3lJO7Hw/zh-cn_image_0000002658797917.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=67890164358E3431DBB0E2D54BB2B0B7216332B2F55A163E095066BD7467DAAD "点击放大")
 
 问题代码如下：
 
@@ -103,5 +103,5 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/VbpwmjdIRt-rYC9dhMC5WA/zh-cn_image_0000002628558548.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=00DD7BEB628AC5801FEF187D199B210F1330B68ADAE06E543363840E5F019802 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/VbpwmjdIRt-rYC9dhMC5WA/zh-cn_image_0000002628558548.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5D5C76C59CCEEBB2EAE68B344EE2A39DF8A520E3FA4D0423BF0234DC7EE8D60 "点击放大")
 

@@ -4,7 +4,7 @@
 
 使用router的Single模式进行路由跳转时，跳转已存在的页面，如何接收参数？在页面的onPageShow生命周期函数中接收参数，切换后台会导致参数重置，如何处理？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/oE0NDAKtTGmAHTiA0FNTTw/zh-cn_image_0000002658791771.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=2972570567EE53B6FD1806636B408C3FD3EBBD871C0A2C827A90A0C91C160B40 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/oE0NDAKtTGmAHTiA0FNTTw/zh-cn_image_0000002658791771.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD88E8E61FBBC70DCF87099A0615C461EE23D9D03E9A0C8374BC09E129B116D "点击放大")
 
 ## 背景知识
 

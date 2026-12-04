@@ -115,7 +115,7 @@
 
    查看日志，只触发了PageB页面的onRenderExited回调。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/SmLv-wiiRfWUQooD_EjTmg/zh-cn_image_0000002628899174.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE440B5BA30AA90B022410A5EA9B120646A78EB76F7F84985F8418A3CB67932 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/SmLv-wiiRfWUQooD_EjTmg/zh-cn_image_0000002628899174.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FBC71AE222E7FB8CE6F0094EC9E82AB7176CB3A057963D8913785F357F2EE9E "点击放大")
 
    需要注意的是，setRenderProcessMode是静态方法，设置后对整个应用都生效，无需对每个Web页面重复设置。
 

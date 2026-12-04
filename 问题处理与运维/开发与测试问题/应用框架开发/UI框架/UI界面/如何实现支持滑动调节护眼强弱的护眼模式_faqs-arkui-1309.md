@@ -83,7 +83,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/HzWVMrbaQBq5FnFnduWlzw/zh-cn_image_0000002628758922.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DB8C499B21F10BDEE1190E15F3A27162227457EF4D9C7476B8E8EE18890F9C5 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/HzWVMrbaQBq5FnFnduWlzw/zh-cn_image_0000002628758922.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=4805A4ACC0BAB5FB70A4D03F7E655E9127E71954593D6608F0453DFEB5072592 "点击放大")
 
 
 * **场景二：为整个应用设置护眼模式。**
@@ -280,7 +280,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5dcAZ1mdTPe0n74L9fWxbQ/zh-cn_image_0000002658958251.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DC8687F23E9A3C076C25671A190B102133AD89511BBFFE6460A099BC29672D4 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5dcAZ1mdTPe0n74L9fWxbQ/zh-cn_image_0000002658958251.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B55F1609973F3383098F6B8899CA00B964806F2686FA95FAE8B0B48FBBF60A "点击放大")
 
 ## 总结
 

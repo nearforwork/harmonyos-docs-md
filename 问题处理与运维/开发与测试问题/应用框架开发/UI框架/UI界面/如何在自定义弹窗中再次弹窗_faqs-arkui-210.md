@@ -110,5 +110,5 @@ struct PopUpDialogAgainInCustomDialog {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/0lT2KxUwRg6Jhi23tI4IWw/zh-cn_image_0000002624635826.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7DD0925A23B00F0DC70E2318CBE2E9F2C27C7B7F195637BE5386A4E7648C5B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/0lT2KxUwRg6Jhi23tI4IWw/zh-cn_image_0000002624635826.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=59CCF54B7143184C09EA01706C75E3B0188424CE2CDFFFE4380903784F2E0E02 "点击放大")
 

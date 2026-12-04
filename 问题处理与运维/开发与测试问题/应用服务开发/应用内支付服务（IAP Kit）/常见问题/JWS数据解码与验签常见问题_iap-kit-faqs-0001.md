@@ -9,6 +9,36 @@
 3. 证书校验通过则从叶子证书获取到PublicKey；
 4. 使用Header指定的算法和获取到的PublicKey进行JWT验签，服务端验签参考文档：[JWS解码和验签示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-verifying-signature#jws解码和验签示例)。
 
+其中，步骤1中使用的Huawei CBG Root CA G2根证书文件RootCaG2Ecdsa.cer，可从IAP Kit[对返回结果验签](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-verifying-signature)文档下载，部署到服务器侧并配置证书路径，作为证书链校验的信任锚点。
+
+以Java语言为例的部分示例代码如下，代码中依次完成alg校验、x5c证书链校验、JWT验签及Payload的Base64URL解码：
+
+```java
+public static String checkAndDecodeJWS(String jwsStr) throws Exception {
+    if (jwsStr == null || jwsStr.isEmpty()) {
+        // TODO: Need to replace it with the actual business logic.
+        throw new Exception("jwsStr was null");
+    }
+    DecodedJWT decodedJWT = JWT.decode(jwsStr);
+    if (!HEADER_PARAM_ALG_ES256.equals(decodedJWT.getAlgorithm())) {
+        // TODO: Need to replace it with the actual business logic.
+        throw new Exception("alg must be ES256");
+    }
+    String[] x5cChain = decodedJWT.getHeaderClaim(HEADER_PARAM_X5C).asArray(String.class);
+    if (x5cChain == null) {
+        // TODO: Need to replace it with the actual business logic.
+        throw new Exception("x5c chain was null");
+    }
+    // Verify the x5c certificate chain and obtain the public key.
+    PublicKey publicKey = verifyChainAndGetPubKey(x5cChain);
+    // Use the public key to verify the signature of the jws.
+    JWTVerifier jwtVerifier = JWT.require(Algorithm.ECDSA256((ECPublicKey) publicKey)).build();
+    jwtVerifier.verify(decodedJWT);
+    // Decode and return the payload.
+    return new String(Base64.getUrlDecoder().decode(decodedJWT.getPayload()), StandardCharsets.UTF_8);
+}
+```
+
 **Q：JWS数据支持的证书类型有哪些？**
 
 **A：**通过TLS1.2和TLS1.3加密套件生成的证书目前JWS数据都是支持的。其中TLS1.3版本对应的加密套件是TLS_AES_128_GCM_SHA256、TLS_AES_256_GCM_SHA384和TLS_CHACHA20_POLY1305_SHA256，TLS1.2版本对应的加密套件是TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384，TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256，TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384和TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256。

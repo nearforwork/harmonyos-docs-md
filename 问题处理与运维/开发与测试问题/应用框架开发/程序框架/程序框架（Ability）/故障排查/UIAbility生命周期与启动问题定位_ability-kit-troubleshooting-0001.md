@@ -92,7 +92,7 @@ struct Index {
 
 应用启动后，在页面内容出现前显示黑屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/eIu9tVXuRWSNn30zBScVow/zh-cn_image_0000002797578507.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=74342B608A30D2FB6AE244CF4BACA1347B84FE319728B57C6DC4D9989E7F7E72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/eIu9tVXuRWSNn30zBScVow/zh-cn_image_0000002797578507.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D789862376961D128B5A5B12D23A2855B22DBF56E3882CC9A4DC8CDB13D2DE "点击放大")
 
 ### 定位过程
 
@@ -164,5 +164,5 @@ struct StartDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/PhL60ugTRUCLWIBUUxSl0w/zh-cn_image_0000002768139012.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DEBA9A0A7716578C90C87299559A3824001A63C6B5CD6F60BB73707B331839 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/PhL60ugTRUCLWIBUUxSl0w/zh-cn_image_0000002768139012.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A6052FFD204DD8C376D7572BBC903928358D98D0240B317A653CEB5BB675D8 "点击放大")
 

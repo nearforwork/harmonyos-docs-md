@@ -7,7 +7,7 @@
 
 ## 背景知识
 
-* 当存在连接复用\自定义DNS规则\本地DNS缓存时，请求按如下顺序依次执行： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/2jF4JNKsSROAUeKHyu9wFg/zh-cn_image_0000002663721703.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0FC1335967AB12359A25D33582D4B903E92C96FFDED9BB0A2E24C03F33630B "点击放大")
+* 当存在连接复用\自定义DNS规则\本地DNS缓存时，请求按如下顺序依次执行： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/2jF4JNKsSROAUeKHyu9wFg/zh-cn_image_0000002663721703.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=83DF03BF51884DCC322B3493C2EE59CA586EAF2FA18D65A7DA188E892C2B1EB3 "点击放大")
 
 * [wireshark](https://github.com/wireshark/wireshark)：一款强大的网络协议分析工具，用于捕获和分析网络数据包，帮助用户深入理解和调试网络通信问题。
 * [WebNetErrorList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-neterrorlist#webneterrorlist)：ArkWeb的网络协议栈错误列表，其中ERR_NAME_NOT_RESOLVED表示域名无法解析。
@@ -53,15 +53,15 @@
       ```
 
 3. **查看网络数据包** ，判断DNS解析请求数据包是否发出，使用dns.qry.name contains [域名]过滤pcap日志。
-   * 正常情况下，同时存在DNS请求及响应数据包： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/___SDHnHTuuX8CkOjFuH6g/zh-cn_image_0000002663802523.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B186AF6C5BCC1075E08D632C7C9CBFCE14FFF2DA6035C9CD75A70552ADBE8F29 "点击放大")
+   * 正常情况下，同时存在DNS请求及响应数据包： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/___SDHnHTuuX8CkOjFuH6g/zh-cn_image_0000002663802523.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=247BD516F1BE30ED6A790F52013FECECFB7549B6C16E22637C225EE3EABE1764 "点击放大")
 
-   * 若请求时间点存在DNS query数据包，没有query response响应包，ICMP返回Destination unreachable，需要检查DNS服务器是否可达。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/TSRpzRGdTLKXHcby9Z9BtA/zh-cn_image_0000002663722461.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=8896C9E0ADB38279AC2CFE0632B56D1A96FF2009D2B9CF359C8230691BF89478 "点击放大")
+   * 若请求时间点存在DNS query数据包，没有query response响应包，ICMP返回Destination unreachable，需要检查DNS服务器是否可达。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/TSRpzRGdTLKXHcby9Z9BtA/zh-cn_image_0000002663722461.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C81F18F3CDB6FD0D07DB75CA6127D424875BDB3156AA4EB219BA761AA967CD "点击放大")
 
-   * 若请求时间点存在DNS query数据包，响应返回No such name [域名]，需要检查域名是否拼写正确，或更换DNS服务器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VaCac1GeScWv62FdTEKXfQ/zh-cn_image_0000002633443396.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=E680B0BABF83D0EBD627D6125C70636B420CB2C5C9543928299DD2E9577E6C33 "点击放大")
+   * 若请求时间点存在DNS query数据包，响应返回No such name [域名]，需要检查域名是否拼写正确，或更换DNS服务器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VaCac1GeScWv62FdTEKXfQ/zh-cn_image_0000002633443396.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A201AE5C69D684CFDDD5DB98AD356DFF0210ED8FC5D37AFBD7B708E5FE2591E9 "点击放大")
 
 4. **检查是否存在连接复用** ：对于HTTP/2版本，强制启用连接复用；HTTP/1.1版本中，header的Connection: keep-alive代表启用连接复用，默认开启，客户端可通过设置Connection: close显示关闭连接复用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/04RBGLzdRxym5f9e4KKLqw/zh-cn_image_0000002633603292.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=9647354F32A918F57FAF6DB469E4835AAAECECDB6437742A09E520BF8CC0A910 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/04RBGLzdRxym5f9e4KKLqw/zh-cn_image_0000002633603292.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC9B17939C601CBB4E469C4D05C81CA1AA4A06AE96A4D347497076268ABA7BD "点击放大")
 
 ## 分析结论
 

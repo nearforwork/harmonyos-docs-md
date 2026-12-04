@@ -4,7 +4,7 @@
 
 应用运行过程中可能会出现JS crash异常，当出现未被捕获的JS crash异常时应用崩溃。如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/aOYTEfZvQby49PWuP-nc0g/zh-cn_image_0000002658907825.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6B7E1B95C78CD42ED76283F9AFE4D51337A68BE2920CF3383E0844A8ED1534 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/aOYTEfZvQby49PWuP-nc0g/zh-cn_image_0000002658907825.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=778FF35A6E5EA8E160D5EE7046EDD8AE0CB4AB068FACE633D1DE592BDE879861 "点击放大")
 
 ## 背景知识
 
@@ -145,5 +145,5 @@
 
    运行效果：出现JS Crash问题时应用无闪退并在日志中记录堆栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fpyoD3xrQXiufBaS1TuYOg/zh-cn_image_0000002658787889.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0611490B4AFF6D13CA69195850CE552E64F897ADEF56272CA797212793E60EE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fpyoD3xrQXiufBaS1TuYOg/zh-cn_image_0000002658787889.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BA920FE8263ADFE0A7D24D3FEA0A8D4A8BB198323A0EBC7D2C3DBDD27C00A7C "点击放大")
 

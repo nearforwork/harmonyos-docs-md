@@ -40,7 +40,7 @@ TextPicker组件如何禁止所有响应事件，或者禁止指定响应事件�
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/LAm3Pmj3SEKW6wraW_rHzg/zh-cn_image_0000002658794593.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FB73E87FAB6C473AAD0B967F81E3DF215D9F9734F094DADF25E375D6F87C6CC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/LAm3Pmj3SEKW6wraW_rHzg/zh-cn_image_0000002658794593.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC4A68978A6BBE48980B457645EC3D2D5FE262CE0BE81042584973683F4D4F7 "点击放大")
 2. 禁止组件指定的响应事件，可以通过onGestureJudgeBegin自定义手势判定函数，自主决定是否响应。如下相关代码实现了当前TextPicker的选中项点击事件被禁止，而不影响对其他手势事件的响应。
 
    ```screen
@@ -94,13 +94,13 @@ TextPicker组件如何禁止所有响应事件，或者禁止指定响应事件�
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/mNEIjKRUQUCwpH0Z2s5xDg/zh-cn_image_0000002628555226.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=CADBDC29A72942B3E4EABEBCBF9F37ED3A40595ECFE676B836D1FE7C9A35C152 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/mNEIjKRUQUCwpH0Z2s5xDg/zh-cn_image_0000002628555226.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA6F50B91D8BDA67D771497EE8FAFF58B8F879766CB8DD652203D3BC07000648 "点击放大")
 
    以长按手势为例，区分是否禁用对应的手势。代码中设置点击手势标志："点击tap1"无打印，长按手势标志打印："长按longPress"。
 
    日志如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ySKi2Wv5TE-LXPoJWogttg/zh-cn_image_0000002658914549.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFAC5058698A84B798361EE39B301290EBAC81B1CB7D7CC5D8DBEE82193FB95)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ySKi2Wv5TE-LXPoJWogttg/zh-cn_image_0000002658914549.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=97070E7A399FE03A9DF1BD94754E5A1DC8FCCE96B1291E2B9B89F299B3F74926)
 
 ## 总结
 

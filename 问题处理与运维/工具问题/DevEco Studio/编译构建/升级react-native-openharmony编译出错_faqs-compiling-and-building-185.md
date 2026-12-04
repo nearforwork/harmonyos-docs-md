@@ -4,7 +4,7 @@
 
 升级react-native-openharmony编译出错，类似如下报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/8yfMX1bJSsmATrXel5jEyQ/zh-cn_image_0000002624638608.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=70A1B26C7B1DD21F7C35B44D5A0F0F12119C3B712313880B7A2A04C7591A6586)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/8yfMX1bJSsmATrXel5jEyQ/zh-cn_image_0000002624638608.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=744E5137CD916ACC3D736D9D02D29C0EDF3FC59C8B4EE12E26DC59AA8449AA58)
 
 **问题原因**
 

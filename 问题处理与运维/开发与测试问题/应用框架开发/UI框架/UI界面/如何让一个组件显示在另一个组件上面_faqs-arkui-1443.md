@@ -40,7 +40,7 @@ struct ZIndexExample {
 
 运行效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/7wH12xu5QtGb23jcexokYQ/zh-cn_image_0000002628764156.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E3F3D8264AECF80E4DE5C9AD0A747B72179E78FE310F751B6C0EC89DC2519B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/7wH12xu5QtGb23jcexokYQ/zh-cn_image_0000002628764156.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=30BB2EA7251523941EAFC52B0DFB484DB58DCBECBBF59E15DBB0148FE8FA5DC5 "点击放大")
 
 ## 常见FAQ
 

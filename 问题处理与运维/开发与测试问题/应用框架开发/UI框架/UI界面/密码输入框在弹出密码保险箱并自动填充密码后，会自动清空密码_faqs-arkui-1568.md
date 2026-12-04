@@ -11,7 +11,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing For Device工具中的UIViewer查看页面布局，可以看到密码输入框使用的是TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/yDpOSrmuQfCDZFRmNiCvkw/zh-cn_image_0000002658969077.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=C38CA4E393C8867C08445210461B5233E7768394062BE36F18329CD25CFCD079 "点击放大")
+1. 使用DevEco Testing For Device工具中的UIViewer查看页面布局，可以看到密码输入框使用的是TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/yDpOSrmuQfCDZFRmNiCvkw/zh-cn_image_0000002658969077.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=78B716017A702D20C7800A3B30BD197868CA490A340E5AFCB9E1461554DBD3F2 "点击放大")
 
 2. 分析清空密码时的相关日志，没有打印明显清空密码的操作，打印了输入框获焦的日志，如下：
 

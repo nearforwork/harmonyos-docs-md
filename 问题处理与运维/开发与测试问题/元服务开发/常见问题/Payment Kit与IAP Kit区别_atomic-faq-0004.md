@@ -8,7 +8,7 @@
 2. 支持的支付方式：拉起收银台后，除了支持华为支付外，两者都支持支付宝支付和微信支付，Payment Kit的三方支付是需要选择[混合支付场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-mix)并完成[产品开通与配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-introduction#产品开通与配置)申请后才能实现三方支付，IAP Kit的支付宝支付和微信支付则是在华为账号-付款与账单-付款方式中添加后即可使用。
 3. 支付的场景：Payment Kit的场景主要是用于商城购物、免密代扣、数字人民币支付和用户身份验证服务，IAP Kit则是游戏中的会员、货币或者道具购买以及关卡的解锁，应用中则是连续包月类的会员，单次购买就解锁的虚拟商品。
 4. 支持的设备和地区：Payment Kit目前仅支持中国境内，支持的设备是Phone | Tablet | PC/2in1，IAP Kit在全球共支持183个国家或地区，具体可参考[华为IAP范围覆盖](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-appendix-coverage)，中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）支持的设备是Phone | PC/2in1 | Tablet | TV，其他国家或者地区支持的设备则是Wearable设备。
-5. 支付分成比例：Payment Kit是按应用所属行业分类及单笔订单费率的形式来收费的，具体可参考[华为支付业务收费标准](https://developer.huawei.com/consumer/cn/doc/pay-docs/hwzf-yewushoufei-0000001282367198)；IAP Kit同样也是按照行业分类进行收费，教育类分成比例是20%:80%，游戏类分成比例是50%:50%，其他行业的分成比例是30%:70%，具体可参考华为应用市场联运服务协议的[结算](https://developer.huawei.com/consumer/cn/doc/20204#h1-1717147806751-2)章节说明。
+5. 支付分成比例：Payment Kit是按应用所属行业分类及单笔订单费率的形式来收费的，网络媒体/计算机服务/游戏等虚拟商品类费率单笔1.0%，其他类单笔0.6%，针对公益、民生缴费、公共事业类商户将按照相关行业政策优惠定价；IAP Kit同样也是按照行业分类进行收费，教育类分成比例是20%:80%，游戏类分成比例是50%:50%，其他行业的分成比例是30%:70%，具体可参考华为应用市场联运服务协议的[结算](https://developer.huawei.com/consumer/cn/doc/20204#h1-1717147806751-2)章节说明。
 
 **Q：非游戏应用内的虚拟商品，类似于会员，金币的虚拟货币是否必须要接入华为应用内支付方式？**
 
@@ -38,9 +38,16 @@
 
 **Q：元服务中数字商品能否开通纯外部支付模式？**
 
-**A** ：数字商品无法开通纯外部支付，需要接入IAP Kit（应用内支付服务）实现支付。数字商品接入请参考[文档](https://developer.huawei.com/consumer/cn/doc/app/guidance-document-0000001933094208)，IAP Kit开发指导请参考[IAP Kit指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-kit-guide)。
+**A** ：数字商品无法开通纯外部支付，需要接入IAP Kit（应用内支付服务）实现支付，IAP Kit开发指导请参考[IAP Kit指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-kit-guide)。
 
 **Q：IAP Kit中商品权益包含虚拟商品和实体商品时，审核是否会有影响？**
 
 **A** ：IAP Kit只支持数字商品（虚拟商品），不支持实体商品。如果将实体商品也通过IAP Kit售卖，会因"商品类型不符/支付通道错误"被审核打回，具体可参考[IAP Kit接入限制](https://developer.huawei.com/consumer/cn/doc/HarmonyOS-Guides/iap-access-specifications#接入限制)。
+
+**Q：在应用市场内分发免费下载但具有应用内付费商品的应用，是否必须接入IAP Kit和商户服务？**
+
+**A**：是否必须接入取决于应用内付费商品的类型，具体如下：
+
+1. 数字商品（虚拟商品，如游戏道具、会员权益、虚拟货币、订阅服务等）：必须接入[IAP Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-iap)，并需[开通商户服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-enable-merchant-service)（商户入网）。IAP Kit支持消耗型商品、非消耗型商品、自动续期订阅商品和非续期订阅商品。根据接入规范要求，禁止直接调用支付宝、微信支付等第三方支付接口处理数字商品支付，否则可能导致应用无法上架，具体可参考[IAP Kit接入规范](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-access-specifications)。IAP Kit支持支付宝支付和微信支付，但不能独立对接，其支付宝支付和微信支付是在华为账号-付款与账单-付款方式中添加后即可使用。
+2. 实体商品或服务（如酒店预订、出行服务、充值缴费等）：应接入[Payment Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-introduction)（华为支付），需接入商户服务流程，支持直连商户、平台类商户、服务商等商户模型。
 

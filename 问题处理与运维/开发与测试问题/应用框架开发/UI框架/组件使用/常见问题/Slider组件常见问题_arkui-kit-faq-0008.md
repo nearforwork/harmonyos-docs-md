@@ -194,5 +194,5 @@ function buildSlider(config: SliderConfiguration) {
 
 运行效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/81PqUXFaRaW5Wzt85sKOTw/zh-cn_image_0000002793770213.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11CDE944AA9A5E9DCAB866B726975E17A85388EB7B2DD767CBD5F63021932F6 "点击放大")。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/81PqUXFaRaW5Wzt85sKOTw/zh-cn_image_0000002793770213.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D069406930C9280F5D851C5B23EB002C4778B3A7B057CC09AEDEC83150E401A3 "点击放大")。
 

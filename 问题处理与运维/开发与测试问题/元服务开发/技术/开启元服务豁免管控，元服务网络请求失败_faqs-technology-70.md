@@ -13,7 +13,7 @@
 
 1. 确认请求地址是否正确，可通过浏览器访问对应的URL地址，如果可正常访问，排除域名有误问题。
 2. 确认网络请求失败是否域名管控导致，可通过如下方法排查：
-   * 在日志中搜索关键字：DomainControl。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Xnp5t9drQ6aYY4mbCl1Kew/zh-cn_image_0000002658917777.png?HW-CC-KV=V1&HW-CC-Date=20261125T081905Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D1A04ED41591601D010B480FEE86B6705D942579B9298E3097600FED827BB3 "点击放大")
+   * 在日志中搜索关键字：DomainControl。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Xnp5t9drQ6aYY4mbCl1Kew/zh-cn_image_0000002658917777.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=7145E6238CEDE68B376C77C4BA76DA34B3EEFCE7C957AD5C754708B4AAB6B264 "点击放大")
 
      > 说明
      >

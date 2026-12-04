@@ -107,7 +107,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mHel3ZnLROiHt0bliHzbRQ/zh-cn_image_0000002659138339.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0158DC8C0D324058E8F0FE689454B487366F845A000515D2434D1DEE5D98E852 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mHel3ZnLROiHt0bliHzbRQ/zh-cn_image_0000002659138339.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DFEA7354D8592A37B7B70BC3673FB7C7DE0CAA22ECF54719BCAA72990774C90 "点击放大")
 
 
 * 场景二：

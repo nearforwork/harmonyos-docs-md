@@ -4,7 +4,7 @@
 
 在页面中的自定义弹窗中点击按钮进行页面跳转，跳转完成后，自定义弹窗不关闭，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/st50Nw2VRrW24v5P9g5JsQ/zh-cn_image_0000002797211317.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=51299F745F6241D14341B20E28A7A59249E4BB75F8CDA41768BF064BABAEBD30 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/thw4f3yuToyHiKcTRsBm-g/zh-cn_image_0000002797211317.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=645255CA7269EE770901A1F846E1998A8BAFA51357426F05405814762BF707CD "点击放大")
 
 主页代码如下所示：
 
@@ -142,7 +142,7 @@ ArkUI的弹出框默认设置为全局级别，弹窗节点作为页面根节点
 
   修改后的效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/JyTVOdSbRLeyK3Jufw5nqg/zh-cn_image_0000002768051332.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0B26F0AE269917E7E1E5B4932683C5336C47B39596C8034D5386D682192E7FF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/WaCfYy3iSU275kU1bK2drQ/zh-cn_image_0000002768051332.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC587A5F20C66C65E1169419912C4895E5B0DBA2A5E35FEC865AC23905D077DD "点击放大")
 * 在页面的生命周期回调函数[onPageHide](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#onpagehide)中添加关闭弹框逻辑可以实现弹窗自动关闭。
 
   ```ts
@@ -322,7 +322,7 @@ ArkUI的弹出框默认设置为全局级别，弹窗节点作为页面根节点
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/WPohsZrcTdquX2mPq-zeGg/zh-cn_image_0000002768051342.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=5210A9E412DE107D9F2D1EA1041F13DFEE953AF160DDA668F062F56D224836B7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/IKzSARzmR-elTPbjFAyEug/zh-cn_image_0000002768051342.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DFC9D99A91EA260BC8183727BA551127D185540D5069E9FF70EAC8AFBF7FD6D "点击放大")
 
 方案二：使用页面级弹出框。在弹出框的options入参中设置levelMode属性，值为LevelMode.EMBEDDED表示开启页面级弹出框能力，该方法仅支持API15及以上版本。目标跳转页面同方案一，主页面示例代码为：
 
@@ -390,7 +390,7 @@ struct PageNavigationFour {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/r01EfIftTJS_yxcrXtIOoA/zh-cn_image_0000002797331343.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C92452E96D9F8EB8DA42E6FF2CA09578E65EFFF33799CABA9264BDDB3941AA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KRYaULboSLe3Ji6jOTxPEg/zh-cn_image_0000002797331343.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2096139F04AFF72831764D45892548567677D5DEA3CA758BD75E9316B6F461D "点击放大")
 
 补充说明，使用Navigation跳转页面时，通过CustomDialogController配置LevelMode.EMBEDDED后，弹窗会挂载在Page根节点下，层级高于Navigation内所有NavDestination页面，路由跳转后弹窗仍然显示在最上层。此时需要通过[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-uicontext-custom-dialog)接口打开弹窗，并配置LevelMode.EMBEDDED和levelUniqueId属性，将弹窗节点挂载到NavDestination下，实现页面级弹窗。
 

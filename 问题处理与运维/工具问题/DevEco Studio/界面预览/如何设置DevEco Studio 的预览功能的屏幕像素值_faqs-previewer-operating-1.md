@@ -8,5 +8,5 @@ DevEco Studio的预览功能支持 phone、PC/2in1 和Foldable设备，但这些
 
 预览器有一个New Profile功能，支持手动配置屏幕尺寸和DPI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/kW3ajF4fReqG5Py2h6ZCGw/zh-cn_image_0000002624638360.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A36D38479FDA10683E52389BF2E43656B7BD35D247EA4912974A0652A040C51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/kW3ajF4fReqG5Py2h6ZCGw/zh-cn_image_0000002624638360.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B0DE1B6B5BAEE1EEDEE7D93113200C98BE9232677AE8C3C4CDFDC3985EAFB17)
 

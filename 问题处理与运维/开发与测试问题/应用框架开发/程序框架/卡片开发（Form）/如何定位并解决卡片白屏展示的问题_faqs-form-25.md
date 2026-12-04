@@ -4,7 +4,7 @@
 
 在开发服务卡片功能时，可能会出现卡片白屏显示异常的问题。这可能是因为卡片页面样式配置错误，也可能是因为没有遵循卡片的开发约束。如何通过卡片日志定位并解决问题？异常示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/XR9j2QBiRJa7MR0Do7r7-g/zh-cn_image_0000002658990875.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1BFFC0495DE81CB459216B6F2DFCA82061F2F326E97F1D8F985A39B9DA0FDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/XR9j2QBiRJa7MR0Do7r7-g/zh-cn_image_0000002658990875.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=D740F6C0166B8A28E51FBA4B611D273BEEEC7D90A5244D5CF8951E91A1453CC8 "点击放大")
 
 ## 背景知识
 
@@ -157,5 +157,5 @@ Q：在卡片开发过程中，很多import方法以及UI能力的使用不支�
 
 A：当卡片的页面功能复杂时，可能在卡片的实际运行时才崩溃报错，体现为卡片显示白屏。（注意：一个卡片报错后会导致应用的所有卡片渲染全部挂掉成为白屏）出现此类情况时，可以在IDE中查看日志，选择com.ohos.formrenderservice卡片渲染服务查看error日志看具体卡片渲染报错原因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/8QgpurgvRkO-WZQc2ZfPqQ/zh-cn_image_0000002628631666.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F40785F3649619B37E88A4245CE2D58786745C50BC84A5CF8119CD91DE66B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/8QgpurgvRkO-WZQc2ZfPqQ/zh-cn_image_0000002628631666.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B367BB525A00698D3EC784EB4CBAF9EB3C6DB60747E624A249A8FC370D8181E "点击放大")
 

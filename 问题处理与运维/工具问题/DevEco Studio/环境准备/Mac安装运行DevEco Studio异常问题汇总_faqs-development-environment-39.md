@@ -53,7 +53,7 @@ Mac DevEco Studio使用出现异常，原因有哪些。
   /Users/MyProject/entry/build/default/intermediates/stripped_native_libs/default --json-path /Users/MyProject/entry/build/default/intermediates/package/default/module.json --resources-path /Users/MyProject/entry/build/default/intermediates/res/default/resources --index-path /Users/MyProject/entry/build/default/intermediates/res/default/resources.index --pack-info-path /Users/MyProject/entry/build/default/outputs/default/pack.info --out-path /Users/MyProject/entry/build/default/outputs/default/entry-default-unsigned.hap --ets-path /Users/MyProject/entry/build/default/intermediates/loader_out/default/ets --pkg-context-path /Users/MyProject/entry/build/default/intermediates/loader/default/pkgContextInfo.json
   ```
 
-* **场景四：Mac DevEco Studio无法打开预览器和构建应用，报错hvigor ERROR:Failed：** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Kzq1anhFS1KZpgmlWLOGmw/zh-cn_image_0000002658924637.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=742E90AFADBDBCEE4244FD3B5DF639D12280C8820612DC22DE7B0D2E1A1809A1 "点击放大")
+* **场景四：Mac DevEco Studio无法打开预览器和构建应用，报错hvigor ERROR:Failed：** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Kzq1anhFS1KZpgmlWLOGmw/zh-cn_image_0000002658924637.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E0B5C4F906A96D87EB64285F22AA4086749A45172710E58222411E95FEC306 "点击放大")
 
 ## 分析结论
 
@@ -66,7 +66,7 @@ Mac DevEco Studio使用出现异常，原因有哪些。
 
 * **场景一：建议根据工程代码量和机器内存大小设置内存上限：**
 
-  设置方法，打开DevEco Studio，通过菜单栏的Help > Edit Custom Properties...，打开idea.properties配置文件。在文件中新增一行arkts.server.max.old.space.size=12288，然后重启DevEco Studio。具体数值可以视情况增大或减小。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/G10bGa5hQLG2w7TZgPK5og/zh-cn_image_0000002658804701.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=590D278314ECC39F16EE94D0C8FD607C598C46D4B7097C881682B7B29D53DA27)
+  设置方法，打开DevEco Studio，通过菜单栏的Help > Edit Custom Properties...，打开idea.properties配置文件。在文件中新增一行arkts.server.max.old.space.size=12288，然后重启DevEco Studio。具体数值可以视情况增大或减小。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/G10bGa5hQLG2w7TZgPK5og/zh-cn_image_0000002658804701.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=81ADA165C63464A0ECC89D1F07E7D98F6DC2F94F125BCAB12C81B4A4D4DC295C)
 * **场景二：**
   1. 删除用户Home目录下的hvigor，即删除下列文件：
      * /Users/xxx/node_modules；

@@ -32,7 +32,7 @@
 1. 同一个事件活动在不同场景下仅出现一个形态，如当前事件所承载的落地页在前台，则当前无胶囊；如当前为通知中心/锁屏，则不显示状态栏胶囊。
 2. 通知中心的实况卡片会默认显示在顶部，需避免滥用对用户造成打扰。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/tkVd4--9QPa4Tpqw2eqhhQ/zh-cn_image_0000002319444096.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BFB1828FCE90D401007C0876D2819D2496FFEC442BF5F0918222AC5C701A44 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/tkVd4--9QPa4Tpqw2eqhhQ/zh-cn_image_0000002319444096.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA2627222352DA7B950897632BA267B35113FAA86FCF76ED8B684CED01B4A168 "点击放大")
 
 ## 适用场景
 
@@ -62,11 +62,11 @@
 
 ## 基础交互
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/WcaVAdUWT7ikLcbNGEFdzQ/zh-cn_image_0000002353268329.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B7EFFD7388A83C19DD29144B1E1AC47B500AB329B071311E28D28DA9FEEAF4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/WcaVAdUWT7ikLcbNGEFdzQ/zh-cn_image_0000002353268329.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA3DD4F95810EA35FDE6F71F7F415D56914C14002FA40AF2BEAC388510A2AE77 "点击放大")
 
 点击单个胶囊，呼出悬浮卡片，胶囊消失；点击卡片空白处，进入对应详情页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/aosf783uRlGTk8LYUWpkZA/zh-cn_image_0000002062017414.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=25DB93EABAD1D39D28BF18E129D9CBFD37A7C7B9BB3F60623F5231D79D6A4519 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/aosf783uRlGTk8LYUWpkZA/zh-cn_image_0000002062017414.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1D6D026D3F3D9A3570C8507FE42761A60193EA1181149807B36FDF3A107735F "点击放大")
 
 进入沉浸态：锁屏后默认进入；点击锁屏卡片态头图；点击锁屏胶囊态。
 
@@ -83,12 +83,12 @@
 
 卡片支持固定区、辅助区、扩展区三个板块，其中固定区为必选，辅助区和扩展区为可选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/af_m8MuJSkCaP4wa0FWKHw/zh-cn_image_0000001955186865.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EBE16F7B1060F5274AA72F83F73528907431BCEA877581504463BEE0A1F0BA9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/af_m8MuJSkCaP4wa0FWKHw/zh-cn_image_0000001955186865.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3667B5646C30A80BAD859AEF6012FD826B51543D23BADADDD4A2D01198B6FF7 "点击放大")
 
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**固定区** 1. 左侧应用图标：表示实况窗来源，系统将直接展示应用桌面图标 2. 主文本：简要概述当前进展 3. 副文本：描述当前进展的详情或信息补充 4. 主副文本超长会截断显示，不支持跑马灯，合理控制字数|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Ge3B3xPEQSSsTPL-8YdFJw/zh-cn_image_0000001928187338.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6BDE7736D2D91ACBB133ADF3BFA349255B82175C728D34452F4EF86B395CBEA "点击放大")|
-|**辅助区** 1. 辅助区区域：44*44vp，支持展示：图片、胶囊带文字、icon & logo、纯文本 2. 支持应用在规定区域内，上传自定义元素大小、对齐方式的资源；不推荐截断显示 3. 文本大小推荐：8-12vp (默认 10vp) 4. 拓展按钮位: 44vp*70vp(宽度)；要求按钮在区域内右对齐； 系统默认: 10vp字体(可选择8-12vp)，胶囊高度22vp & 纯色背景 5. 若选择辅助区，则会挤占固定区宽度，可根据需求自选。请注意确保深浅模式效果。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Lh1Liu2DSjq1noDJeXC54Q/zh-cn_image_0000001928027974.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=8121127FAC7BF48A62ADC421B4C847CE3561FB364BAFBDA9A0693530ED727EC2 "点击放大")|
-|**扩展区** 支持进度可视化、强调文本、左右文本、赛事比分样式，具体根据业务类型和诉求进行详细设计。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/IjsochukSoKi3XixXAG8dQ/zh-cn_image_0000001956928701.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=276E326FF9529DA297A2FC9D8C3C5BEFFCF382E03316A789B0EFF5B1E97BB5C2 "点击放大")|
+|**固定区** 1. 左侧应用图标：表示实况窗来源，系统将直接展示应用桌面图标 2. 主文本：简要概述当前进展 3. 副文本：描述当前进展的详情或信息补充 4. 主副文本超长会截断显示，不支持跑马灯，合理控制字数|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Ge3B3xPEQSSsTPL-8YdFJw/zh-cn_image_0000001928187338.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=688E9C5008F89B07103C457F578F7E60D482F4A22F1D9C7DD91311AF3D2122CF "点击放大")|
+|**辅助区** 1. 辅助区区域：44*44vp，支持展示：图片、胶囊带文字、icon & logo、纯文本 2. 支持应用在规定区域内，上传自定义元素大小、对齐方式的资源；不推荐截断显示 3. 文本大小推荐：8-12vp (默认 10vp) 4. 拓展按钮位: 44vp*70vp(宽度)；要求按钮在区域内右对齐； 系统默认: 10vp字体(可选择8-12vp)，胶囊高度22vp & 纯色背景 5. 若选择辅助区，则会挤占固定区宽度，可根据需求自选。请注意确保深浅模式效果。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Lh1Liu2DSjq1noDJeXC54Q/zh-cn_image_0000001928027974.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D3E71815B8B1DCAEA645C366D1B44A8F3FAADF163B4F1C8A6D4F8A47C58944 "点击放大")|
+|**扩展区** 支持进度可视化、强调文本、左右文本、赛事比分样式，具体根据业务类型和诉求进行详细设计。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/IjsochukSoKi3XixXAG8dQ/zh-cn_image_0000001956928701.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F5B09F76922EA7EDC91A75058EBD939829F3325ABDFE4FFDFD847BDC62F4B3 "点击放大")|
 
 ### 模板类型
 
@@ -97,8 +97,8 @@
 *以下"应用色"均指代应用侧上传、可代表该应用品牌辨识度的色值。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|
-|**基础模板** **适用于不需要扩展区的内容较少、简易操作场景** 1. 当不填充扩展区内容时，仅显示1*4的卡片大小。图标、文本、辅助区规则与2*4一致。 2. 使用1*4时，请注意在辅助区提供必要的功能操作和引导。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/TjFwwE75TDeQmlib2DCikA/zh-cn_image_0000001929839544.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF7B2FDE3C879825A27264B8EDA70F6844B71D0E469E76D14B3EDD050FC995D "点击放大")|  |
-|**进度可视化模板** **适用于打车、外卖等需要呈现完整进程及当前节点的场景** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示当前节点阶段和详细信息，其中副文本可选关键词采用强调色，支持一种强调色，且需要与胶囊底色等其他自定义颜色一致； 3. 辅助区：支持添加辅助信息，如商品/商家图片等，挤占文本区域 4. 扩展区：支持进度和节点的可视化显示，节点数支持 2-5 个，进度条支持 3 个样式可选，并组合不同的图片展示样式。进度条可定义高亮色，建议与文本强调色、胶囊底色等保持一致。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/fw7Xvc_mT1iQbeS3kU3a1A/zh-cn_image_0000001929769428.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=426658205351B50E0FF8E054148F1B1127A8C3E384404AD4CF35FBF904A0D74F "点击放大")|  |
+|**基础模板** **适用于不需要扩展区的内容较少、简易操作场景** 1. 当不填充扩展区内容时，仅显示1*4的卡片大小。图标、文本、辅助区规则与2*4一致。 2. 使用1*4时，请注意在辅助区提供必要的功能操作和引导。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/TjFwwE75TDeQmlib2DCikA/zh-cn_image_0000001929839544.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=493BE11EB826964D1F5FB901889E4A0972F3AFF406DFFA7130DE26C9499B23A8 "点击放大")|  |
+|**进度可视化模板** **适用于打车、外卖等需要呈现完整进程及当前节点的场景** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示当前节点阶段和详细信息，其中副文本可选关键词采用强调色，支持一种强调色，且需要与胶囊底色等其他自定义颜色一致； 3. 辅助区：支持添加辅助信息，如商品/商家图片等，挤占文本区域 4. 扩展区：支持进度和节点的可视化显示，节点数支持 2-5 个，进度条支持 3 个样式可选，并组合不同的图片展示样式。进度条可定义高亮色，建议与文本强调色、胶囊底色等保持一致。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/fw7Xvc_mT1iQbeS3kU3a1A/zh-cn_image_0000001929769428.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1934F5EDCE89942BD78C1C85EC065D691BFE33473A6991DDBE8CD9C3E3698A "点击放大")|  |
 
 **进度样式说明**
 
@@ -124,13 +124,13 @@
 
 2、自定义覆盖类：系统限制长宽区域，最大高度56vp，应用根据设计所需诉求提供对应资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/W-rD4pyeSBORhFH4pUqO1A/zh-cn_image_0000001928027986.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E41E33B40D365E29CE7E0CB35025556D9B49B2AD3D6A2BED702F2E0F580DFDEC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/W-rD4pyeSBORhFH4pUqO1A/zh-cn_image_0000001928027986.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=5522FA95FB96657D29ECD2498DBC1CECDE720213FB4824A17ADE90A987EB488F "点击放大")
 
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|
-|**强调文本模板** **适用于取餐、排队等需要强调部分文本信息的场景** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示当前节点阶段和详细信息，其中副文本可选关键词采用强调色，支持一种强调色，且需要与胶囊底色等其他自定义颜色一致 3. 辅助区：支持添加辅助信息，如商家图片等，挤占文本区域 4. 扩展区：支持强调文本 (例：72988；请注意此处文本较大，为保证协调性更推荐英文字母和数字) 和标记辅助文本 (例：取餐码)；强调文本下划线可自定义颜色以及是否显示，右侧支持显示相关详情图；强调文本区和图片区共用卡片宽度 a. 下划线的颜色：建议使用应用色，若出现应用色不易浏览的场景可提供相近的色值，确保用户能够快速抓取应用特征记忆。下划线长度略长于文本 b. pic 区域内：可提供通知相关的图片或矢量插画等，应用可选择在区域内展示位置 (如居中或居右等) *为平衡卡片视觉重心，避免卡片信息左重右轻，需在强调文本模板的辅助区或扩展区（二选一即可）上传内容。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ke-xNTMzTBKfXJfs6Oh8wA/zh-cn_image_0000001929610056.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C244450840D22253D73F94C9BC274CAC83F1B110C023745E94C4EF446FFC74DF "点击放大")|  |
-|**左右文本模板** **适用于高铁、航班等左右信息对称的场景** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示当前节点阶段&对应节点的重要信息，其中副文本可选关键词采用强调色，支持一种强调色，且需要与胶囊底色等其他自定义颜色一致 3. 辅助区：支持添加辅助信息，如高铁/航班号，选择后会挤占文本区宽度 4. 扩展区：支持行程出发地/出发时间，目的地/到达时间；可根据业务类型替换居中图形样式 (如飞机、高铁等)。 a. 传递矢量图类型，会默认显示 18*18vp 的大小，左右会分别显示 3 个小圆点。 b. 传递非矢量图类型，则直接按应用传递的图片大小进行居中显示，最高不超过 32vp，否则按最大高度对图片进行等比缩放。 c. 请注意图形区域有最大高度限制，且需验证在深浅模式的卡片上的易读性，不推荐与卡片颜色相近的较白或黑灰。 *拓展区支持强调型和均衡型两种样式，区别在于文本使用组合的大小不同，强调型主体字号更大能够突出内容，均衡型字号相对小一些能够展示相对更多文本。 可通过[左右文本样式类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#section1181383342218)字段设置子样式类型，默认为强调型子样式。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/01A6BQhVRPOzH0uHvdU_sA/zh-cn_image_0000001956928705.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F97315F45C4AF0B9522B819ED5E99855826BAAC511A85C0FDD13D39063F3A79 "点击放大") 强调型 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/bbJsHF67Qx2Z1hKnCpDO7Q/zh-cn_image_0000002522733695.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2BBEAACAB886606A37B7167CACBECF37116D1F94869A9431D2703C3B2B02D1 "点击放大") 均衡型|  |
-|**赛事比分模板** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示比赛的当前节点&详细信息 3. 扩展区：支持队名/队徽图片，比分显示，中间可选择显示当前比赛辅助信息或"VS" a.pic 队徽：推荐使用无底板 png 图片 b.中间元素 (小节、时间、赛名等) 由赛事自定义 c.队伍名称可采用简写等方式，长度不可超出限制区域，超过后会直接截断|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/VWi6J91GRcGs7d0WJLDA_g/zh-cn_image_0000001956768901.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=7605FCC24BA8AE0FCD70B866A541FEF9DA9B60C9CEEBF06C180CA54AC6DF1E18 "点击放大")|  |
-|**导航定制模板** 1. 左侧大图：显示当前导航主要引导方向。 2. 右侧辅助区56*36vp：默认展示该应用的logo图标，位置如右图(默认)；也可选择传入其他资源，默认居中右对齐，或通过透明边框等形式控制资源效果(ex.1-2) 3. 扩展区：支持1-11个车道信息，间距将根据车道个数均等分。请注意提供的资源区分主次车道颜色，便于用户理解。 4. 为确保系统深浅模式显示效果，系统将对资源做赋色能力。1）提供车道信息资源时尽量使用png、svg格式，若上传jpg等其他格式则保留原样显示不支持赋色。2）资源输出时: 主要路径与次要路径的需使用同色不同透明度，不支持双色，否则易造成图标资源信息丢失等问题。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/eiwL3U5qRASAIROu_cb_tQ/zh-cn_image_0000001929769432.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4300E23152E2CCFD577817B6AD6D7D3D9BCF9815A3C17CC4FFD605956F5BBDA "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/23oXgczdTB-YAg5wZh8ung/zh-cn_image_0000002356192842.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F2A2C9DAECD05CA0095EE3D2824A6AABDB8B0926C921D1A5BDF2BF218402B03 "点击放大")|  |
+|**强调文本模板** **适用于取餐、排队等需要强调部分文本信息的场景** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示当前节点阶段和详细信息，其中副文本可选关键词采用强调色，支持一种强调色，且需要与胶囊底色等其他自定义颜色一致 3. 辅助区：支持添加辅助信息，如商家图片等，挤占文本区域 4. 扩展区：支持强调文本 (例：72988；请注意此处文本较大，为保证协调性更推荐英文字母和数字) 和标记辅助文本 (例：取餐码)；强调文本下划线可自定义颜色以及是否显示，右侧支持显示相关详情图；强调文本区和图片区共用卡片宽度 a. 下划线的颜色：建议使用应用色，若出现应用色不易浏览的场景可提供相近的色值，确保用户能够快速抓取应用特征记忆。下划线长度略长于文本 b. pic 区域内：可提供通知相关的图片或矢量插画等，应用可选择在区域内展示位置 (如居中或居右等) *为平衡卡片视觉重心，避免卡片信息左重右轻，需在强调文本模板的辅助区或扩展区（二选一即可）上传内容。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ke-xNTMzTBKfXJfs6Oh8wA/zh-cn_image_0000001929610056.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45E37ECB331DDA4A82734DA49A7B1F532761B3F31433C5F0C1B0F668FAD93B1 "点击放大")|  |
+|**左右文本模板** **适用于高铁、航班等左右信息对称的场景** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示当前节点阶段&对应节点的重要信息，其中副文本可选关键词采用强调色，支持一种强调色，且需要与胶囊底色等其他自定义颜色一致 3. 辅助区：支持添加辅助信息，如高铁/航班号，选择后会挤占文本区宽度 4. 扩展区：支持行程出发地/出发时间，目的地/到达时间；可根据业务类型替换居中图形样式 (如飞机、高铁等)。 a. 传递矢量图类型，会默认显示 18*18vp 的大小，左右会分别显示 3 个小圆点。 b. 传递非矢量图类型，则直接按应用传递的图片大小进行居中显示，最高不超过 32vp，否则按最大高度对图片进行等比缩放。 c. 请注意图形区域有最大高度限制，且需验证在深浅模式的卡片上的易读性，不推荐与卡片颜色相近的较白或黑灰。 *拓展区支持强调型和均衡型两种样式，区别在于文本使用组合的大小不同，强调型主体字号更大能够突出内容，均衡型字号相对小一些能够展示相对更多文本。 可通过[左右文本样式类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#section1181383342218)字段设置子样式类型，默认为强调型子样式。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/01A6BQhVRPOzH0uHvdU_sA/zh-cn_image_0000001956928705.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C28E3188CA74EB3AA4A9A0028F21A1726CD1B8FD3BF551DFC7EB4F39AD582D "点击放大") 强调型 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/bbJsHF67Qx2Z1hKnCpDO7Q/zh-cn_image_0000002522733695.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2131886F59FC57A42ABD590BBF7C0BB94E3D90A26D52AD170DE62EC0562A0D8 "点击放大") 均衡型|  |
+|**赛事比分模板** 1. 图标：支持表示来源的应用/服务图标 2. 文本：支持双行主副文本，显示比赛的当前节点&详细信息 3. 扩展区：支持队名/队徽图片，比分显示，中间可选择显示当前比赛辅助信息或"VS" a.pic 队徽：推荐使用无底板 png 图片 b.中间元素 (小节、时间、赛名等) 由赛事自定义 c.队伍名称可采用简写等方式，长度不可超出限制区域，超过后会直接截断|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/VWi6J91GRcGs7d0WJLDA_g/zh-cn_image_0000001956768901.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=78673B85F6644A2C3C20AA0E6D01882C16CFE5D7036BC36703886FA7E8622908 "点击放大")|  |
+|**导航定制模板** 1. 左侧大图：显示当前导航主要引导方向。 2. 右侧辅助区56*36vp：默认展示该应用的logo图标，位置如右图(默认)；也可选择传入其他资源，默认居中右对齐，或通过透明边框等形式控制资源效果(ex.1-2) 3. 扩展区：支持1-11个车道信息，间距将根据车道个数均等分。请注意提供的资源区分主次车道颜色，便于用户理解。 4. 为确保系统深浅模式显示效果，系统将对资源做赋色能力。1）提供车道信息资源时尽量使用png、svg格式，若上传jpg等其他格式则保留原样显示不支持赋色。2）资源输出时: 主要路径与次要路径的需使用同色不同透明度，不支持双色，否则易造成图标资源信息丢失等问题。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/eiwL3U5qRASAIROu_cb_tQ/zh-cn_image_0000001929769432.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB469C33A955B2F090FE077BC82039252F079A9C8619C511B99764B88BDB772 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/23oXgczdTB-YAg5wZh8ung/zh-cn_image_0000002356192842.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=80257ECA1EC31B50883FD37B1957C0D2C71DAD11DB4E3F018BAEB09369CD795C "点击放大")|  |
 
 ### 通用卡片模板使用说明
 
@@ -148,7 +148,7 @@
 
 示例二：将信息整合，在同一卡片内刷新替换
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/iGTirCRFRbmIHr4TOWjfJA/zh-cn_image_0000001955306697.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4218A1C11CCA30C31374C48C25F2F43C4A387FF9FFFD7171C307D65723889BB9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/iGTirCRFRbmIHr4TOWjfJA/zh-cn_image_0000001955306697.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=921CC5E5DFD4983A9269294F3DF1D9A12B5DDB4260D8C877654E92655221DBA2 "点击放大")
 
 ## 通用胶囊模板
 
@@ -156,13 +156,13 @@
 
 胶囊内需显示最精简、最重要的内容，保证用户一瞥即得。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/dQw8QpEbRBWplkuzsY6gUQ/zh-cn_image_0000002354672629.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1CF34565F30DED116B2C69BE671BBE8919B2F255BCB7C49202D4BA21DC3AA5B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/dQw8QpEbRBWplkuzsY6gUQ/zh-cn_image_0000002354672629.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D708221EFB74455F426B00B684F097818AED062405C21CA5DD73D5FEE3126EE "点击放大")
 
 **胶囊场景类型**
 
 胶囊与居中挖孔的设备软硬结合居中展示，在侧边挖孔或无孔场景下则居左展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/lCxJBymFQ8mxx13Yq7aoqg/zh-cn_image_0000002319297918.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=29FE4D73FDE6D91D5305474FA764409AD2350F3F44F76CED6D5D69DC3D34E824 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/lCxJBymFQ8mxx13Yq7aoqg/zh-cn_image_0000002319297918.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9748B48D03BC4AC5B005AF9F6DF9C93FCB33AB3B0D9C4E343081793B710BBCD "点击放大")
 
 **通用胶囊** **组成元素**
 
@@ -172,13 +172,13 @@
 
 3、文本：支持传入1-2段文本内容，尽量精简避免冗余和超长跑马灯；颜色为#FFFFFF，不支持定制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/5yMMABA7RXC5T7Ih_gdImw/zh-cn_image_0000002353197093.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20F700D8DF7F8170C636FADD9645F1078FCE354706E4AA56B271B99DEE66BBC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/5yMMABA7RXC5T7Ih_gdImw/zh-cn_image_0000002353197093.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEABD7F8F2AF72134BEACE5640B6D75CBA73104452DFDD27F7C61708549478E2 "点击放大")
 
 4、辅助图标区：提供右侧圆形槽位（系统裁切），支持例如红绿灯倒计时等其他可视化次要信息。
 
 * 需注意挤占关系：副文本会被右侧槽位挤压，可用空间不足时文本则渐隐展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Xu_0BpDDQTOKyZHYKXJhcw/zh-cn_image_0000002413963729.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E832CE10DA7572EE7550353CA49463481360BE26D45B8A51288E33BA96406B0D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Xu_0BpDDQTOKyZHYKXJhcw/zh-cn_image_0000002413963729.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA1E6CF0D5403B6616999B1AA4D0E9D47A0E4DB6C8E934AAA03A5EFBE60CCA2 "点击放大")
 
 **图标规则**
 
@@ -190,7 +190,7 @@
 
 2、默认将传入的品牌色生成圆形底板置于图标下方，如有其他色彩展示诉求，需导出在图标资源中
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/dPJfGpPBRSCRRuJQRxUH0g/zh-cn_image_0000002319391626.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC8057AA16BDD95FD78FF221E965041EE5103BED832F67662FC5041C212D4E57 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/dPJfGpPBRSCRRuJQRxUH0g/zh-cn_image_0000002319391626.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB07B2DB1C03153FB0170AB04BD622E3073526A0934007CD5897BED342BD1315 "点击放大")
 
 **文本布局规则**
 
@@ -202,7 +202,7 @@
 
 2、建议将单段超长文本拆解为双文本
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/SkXZ7NtITfyGr-4S7C514w/zh-cn_image_0000002319501196.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=77A85DCE68AA2815AAB9A762CBA9710A156D6E14CEDA04606667DD8945550FCD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/SkXZ7NtITfyGr-4S7C514w/zh-cn_image_0000002319501196.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=03508D323B108002A52EDC2D5B71D2A7B247215E73F6A6BDA2F34B266A30B4D0 "点击放大")
 
 **文本长度规则**
 
@@ -212,7 +212,7 @@
 
 2、如传入超长文本，在不同设备可用空间上，用渐隐效果展示，支持跑马灯
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/QcG2KwsqQZSuQD9EP0PXSA/zh-cn_image_0000002353323425.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5645392B3F843BEE2EC3C77D354B9E7B669CB6E1CC230EA51DEAC34BBDA2DD9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/QcG2KwsqQZSuQD9EP0PXSA/zh-cn_image_0000002353323425.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=C12AC67FB4923DF8824E769957FF3F4C567F82972C10374D9352498F2B76B33B "点击放大")
 
 **跑马灯规则**
 
@@ -222,7 +222,7 @@
 
 综上所述：推荐主文本精简 + 副文本较长的字符组合方式，注意避免文本超长
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/KuzmyH4jTImtZwJB6wmAJg/zh-cn_image_0000002353327405.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C314DCFB5995EC416C039AE95330C60FD0D4D2BBE605E85CCFC39455A2AB09F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/KuzmyH4jTImtZwJB6wmAJg/zh-cn_image_0000002353327405.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F64B93E0FB860678BDE063069E4A210610741ED3832EDD082F19E0266A89362 "点击放大")
 
 ## 锁屏模板
 
@@ -234,11 +234,11 @@
 
 显示固定区和辅助区内容，与实况窗卡片态的固定区和辅助区内容保持一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bjq6Bch0Rken-oGi5GXKpw/zh-cn_image_0000001956933341.jpg?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=789C933AA8E484C3B7729809E3DC05C766AF1984636EAC6ED2D1FD33CEB5276B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bjq6Bch0Rken-oGi5GXKpw/zh-cn_image_0000001956933341.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=F816AFBE01DF9164492BDDF1E88F526354CDED9360D8C87F29D758765AA9E47D "点击放大")
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**固定区** 1. 左侧应用图标：表示实况窗来源或业务定制图标，如为来源，系统将直接展示应用桌面图标；如为定制图标（例如导航箭头），需上传 36*36vp，避免被圆形遮罩裁切 2. 主文本：简要概述当前进展 3. 副文本：描述当前进展的详情或信息补充 4. 主副文本超长渐隐截断显示，支持跑马灯|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ZgCUIJ7lRT-T56O5Q5ICyg/zh-cn_image_0000001956773541.jpg?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF4B94A74DA6590394DC5675D106312667F9031A408DC5AFD3C3185B0C95C2D2 "点击放大")|
-|**辅助区** 1. 辅助区区域：36*36vp 支持展示：图片、胶囊带文字、icon & logo、纯文本 2. 支持应用在规定区域内，上传自定义元素大小、对齐方式的资源；不推荐显示截断 3. 文本大小推荐：8-12vp (默认 10vp) 4. 若选择辅助区，则会挤占固定区宽度，可根据需求自选 5. 拓展按钮位: 36vp～70vp（宽度）；要求按钮在区域内右对齐 a. 系统默认: 10vp字体（可选择8-12vp），胶囊高度22vp & 纯色背景； b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Y_K49SyITey-TpJBXfbxwA/zh-cn_image_0000001929774074.jpg?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E014ED75B2FE2E506D9BED446142C5B63815B9FFDCA3F93F633C7F27375E1271 "点击放大")|
+|**固定区** 1. 左侧应用图标：表示实况窗来源或业务定制图标，如为来源，系统将直接展示应用桌面图标；如为定制图标（例如导航箭头），需上传 36*36vp，避免被圆形遮罩裁切 2. 主文本：简要概述当前进展 3. 副文本：描述当前进展的详情或信息补充 4. 主副文本超长渐隐截断显示，支持跑马灯|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ZgCUIJ7lRT-T56O5Q5ICyg/zh-cn_image_0000001956773541.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E0459DB2B0B43B50EFE631E5A5D443E2AE85599B73E5048CDBB1D97EB56B011 "点击放大")|
+|**辅助区** 1. 辅助区区域：36*36vp 支持展示：图片、胶囊带文字、icon & logo、纯文本 2. 支持应用在规定区域内，上传自定义元素大小、对齐方式的资源；不推荐显示截断 3. 文本大小推荐：8-12vp (默认 10vp) 4. 若选择辅助区，则会挤占固定区宽度，可根据需求自选 5. 拓展按钮位: 36vp～70vp（宽度）；要求按钮在区域内右对齐 a. 系统默认: 10vp字体（可选择8-12vp），胶囊高度22vp & 纯色背景； b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Y_K49SyITey-TpJBXfbxwA/zh-cn_image_0000001929774074.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F670E0FC47449BA004D0E4FC911D3E13DA4AA181E68057CD0B724F17E3D3A77 "点击放大")|
 
 ### 锁屏沉浸态
 
@@ -250,11 +250,11 @@
 
 支持在锁屏实时更新进程。若不展示扩展区，可视化区域比例增大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/OXh9sj3OR3GU95qj36ZiXA/zh-cn_image_0000001955306705.jpg?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=468B8E4B315B2751BB26439ECA010E848DA67D7772E74E71FCAF4968D8EA6019 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/OXh9sj3OR3GU95qj36ZiXA/zh-cn_image_0000001955306705.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE4AC2680F2D9C74718585FCD6956D4308D26D5A63E2B26E8A426FB10A04F52 "点击放大")
 
 目前支持接入地图和静态图。地图类可视化区域支持地图拖动、缩放等交互操作，适用于导航、打车、外卖等场景；静态图类支持图片展示和刷新，适用于音乐、赛事等场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kYnJZNhHTEyZNuCX_CohPg/zh-cn_image_0000001955186905.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=491F7E8001133A137157A550CF5142CCFE4D63E3699F1583F4DD8BE254C23662 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kYnJZNhHTEyZNuCX_CohPg/zh-cn_image_0000001955186905.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=0163F9EE0D4A6009045FD8D4903AD4C22E164890CF9FA05391C2BB922129F38B "点击放大")
 
 ## 文本超长显示规则
 
@@ -270,7 +270,7 @@
 
 有辅助区：主文本最多显示 18 个英文字符，或 13 个中文字。副文本最多显示 22 个英文字符，或 15 个中文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/TU3-D3M9SviFNBPuOT4NqA/zh-cn_image_0000001928187390.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=622D0A2C6DB914ABFF5DABD5668541695EDB128760B701005CE4CD5A217B104A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/TU3-D3M9SviFNBPuOT4NqA/zh-cn_image_0000001928187390.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=8874C5D4AEB5C6A07D685A34B006F8EACAFACDF7FC998E96BD0D5AD364AC75DB "点击放大")
 
 ### 卡片扩展区
 
@@ -280,7 +280,7 @@
 
 赛事比分模板：辅助文本最多显示 8 个英文字符，或 5 个中文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mHvqqsPpS5iqb-F7pd-_WA/zh-cn_image_0000001928028026.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=777A357B25ADBB4CD2C1E469D3D2477B60525F5259BACECCFBFFF0E8A79B67D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mHvqqsPpS5iqb-F7pd-_WA/zh-cn_image_0000001928028026.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=727B39C2CB05E1E92A4BF726B986CF9D57C644FA16007E7066973C1AB261CE43 "点击放大")
 
 ### 锁屏模板
 
@@ -290,7 +290,7 @@
 
 有辅助区：主文本最多显示11个英文字符，或8个中文字，辅助文本最多显示14个英文字符，或9个中文字；支持跑马灯，超过后渐隐截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5rVuzvduT-6Eowe5NYZH4A/zh-cn_image_0000001955306721.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C84B72BA9A482482F5E0075690EC5A6D4710F279BAE987AFEE32C726C89CE30 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5rVuzvduT-6Eowe5NYZH4A/zh-cn_image_0000001955306721.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E010F21D22400608FE07E6E1908CC2931F7042D0F428F389AD893AF036467C "点击放大")
 
 **锁屏沉浸态**
 
@@ -300,7 +300,7 @@
 
 有辅助区：主文本最多显示 15 个英文字符，或 11 个中文字。副文本最多显示 21 个英文字符，或 14 个中文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Bfp8mqYUR5mnJhtWXWqdFw/zh-cn_image_0000001955186925.jpg?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=327AB8F06769A64CE1E7CD729305A19A972AF95E38F2F30E85BB52DA61DF66FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Bfp8mqYUR5mnJhtWXWqdFw/zh-cn_image_0000001955186925.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FB6980D942D65175C803A74CB386FB11CFFF0C1CB199240E042A35AABD859F "点击放大")
 
 2）卡片扩展区
 
@@ -310,7 +310,7 @@
 
 赛事比分模板：辅助文本最多显示 8 个英文字符，或 5 个中文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/88Gtq_ooQh6a8L56OQN-Ug/zh-cn_image_0000001928187406.png?HW-CC-KV=V1&HW-CC-Date=20261203T115800Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3495AB30DF35CEE26D72DD2093850B466A3C3199036C2E3E38467A4CE9EC3C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/88Gtq_ooQh6a8L56OQN-Ug/zh-cn_image_0000001928187406.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=16CEC5AD209538C6DB247F507FA3C65F316F616C73B679C8B07EF91FC3666A1F "点击放大")
 
 ## 设计模版和资源
 

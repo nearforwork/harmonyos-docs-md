@@ -12,7 +12,7 @@
 
 ## 解决方案
 
-1. 在项目中创建targetHap： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/HNkGxKzpTSu5TTP2dLF1UQ/zh-cn_image_0000002628628222.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E50537D55F6FE59715373F0C0CEC27124A50DDC32010994AE6109258A313F4B3 "点击放大")
+1. 在项目中创建targetHap： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/HNkGxKzpTSu5TTP2dLF1UQ/zh-cn_image_0000002628628222.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3EA37D64DD77CE764DB23288DEFEF0A9537A5E806E2FA531E383C0DECA6DBD "点击放大")
 
 2. 在entry模块中使用startAbility拉起targetHap模块的实例，需要配置bundleName和Ability名称，并在被拉起的HAP中配置期望打开的页面即可。发起侧示例代码如下：
 
@@ -64,7 +64,7 @@
    }
    ```
 
-3. 进入"Run">"Edit Configurations">"Run/Debug Configuration"，勾选主模块的Deploy Multi Hap/Hsp选框下的Deploy Multi Hap/Hsp Packages和All Modules选项，即可运行验证。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/W16tpZtnQfGflpviIlLUmg/zh-cn_image_0000002658867501.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC7E92049AEE1A78F4E1C8ABEFF6AC832B9E19E9D7907B643F8E7F0A5B534CFC "点击放大")
+3. 进入"Run">"Edit Configurations">"Run/Debug Configuration"，勾选主模块的Deploy Multi Hap/Hsp选框下的Deploy Multi Hap/Hsp Packages和All Modules选项，即可运行验证。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/W16tpZtnQfGflpviIlLUmg/zh-cn_image_0000002658867501.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E66A723839191DB9E47E8EC0263F4BC28A332B8CA5786E978E15D987E37AFA "点击放大")
 
 4. 若是有多模块页面跳转的需求，建议还是使用静态库HAR或动态库HSP，尽量避免涉及多HAP之间的页面跳转。
 

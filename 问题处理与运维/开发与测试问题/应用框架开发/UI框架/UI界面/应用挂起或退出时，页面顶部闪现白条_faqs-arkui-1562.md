@@ -4,7 +4,7 @@
 
 应用挂起或退出时，应用页面的上方出现白色区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/EkuEFNtCQBK-FHDLqdcE3w/zh-cn_image_0000002628769750.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B16E3D85A7900010CFA810D61AAC1BB91FA0CD6EFEF7920C5B029ECFE50004F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/EkuEFNtCQBK-FHDLqdcE3w/zh-cn_image_0000002628769750.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=7104782308A1201A8D1973C16C24315E045615DF75DEC794869B87608006F16F "点击放大")
 
 ## 背景知识
 
@@ -77,7 +77,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/7SwW08WmTAyOlp5BMFeiUA/zh-cn_image_0000002658969071.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B2D7B0AC923D3A2A6387B39219B10B2EFEC9D897D747DC3014813CDF352174 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/7SwW08WmTAyOlp5BMFeiUA/zh-cn_image_0000002658969071.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5CCCE9F35B3E5CBA5E9EAD44BACECF0B3800CE9FF9FDCD826CD247D7AE6409A "点击放大")
 * 页面中的组件配置[expandSafeArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-expand-safe-area#expandsafearea)属性，确保expandSafeArea属性生效，扩展组件的安全区域到状态栏。
 
   代码如下：
@@ -99,5 +99,5 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NXTKKXycRCqDN73_VFHrQg/zh-cn_image_0000002658849117.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACEBE407BF6A98762CE666C3AE99CCA0EC2810803C60362F0541E7AA72161104 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NXTKKXycRCqDN73_VFHrQg/zh-cn_image_0000002658849117.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=D91502B7FF75555DDFF1C2312B41DCA11B9C2D3DAD14AF5E2E871079E60A881E "点击放大")
 

@@ -15,17 +15,17 @@
 
 1. 在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)中，启用手机号码认证。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/BGVtV8xVSIagxHXTwd_aag/zh-cn_image_0000002658555602.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A0EEF3701FE2460305250615B68121EE36028BF8A4D7B199E5647980C7ED17C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/BGVtV8xVSIagxHXTwd_aag/zh-cn_image_0000002658555602.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F56F6466424643C262C56FB1378B02508CD557635FC9247F1E10A6BD12311D7 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/BMVjikkcRMKUUmIEARIMaw/zh-cn_image_0000002658395850.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CC38EA6ED29672F0277C03B82BCD76086E58D6A319E160125D39AFFBF336E8F "点击放大")
-2. 获取SDK配置信息，添加到项目中。将"agconnect-services.json"文件拷贝到DevEco Studio项目的"AppScope/resources/rawfile"目录下，"AppScope/resources"目录下默认不存在"rawfile"文件夹，需要您手动创建。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/buqMHYyiQf2m98Kv24lHyQ/zh-cn_image_0000002688435381.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A20E54765805DDD5D73326C0043B49290F12CBB2E784EFB18056779E9C88B57 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/BMVjikkcRMKUUmIEARIMaw/zh-cn_image_0000002658395850.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=2495B695A2EA81FF91D8AA5DB9B666E50C70C4E75BC4E58EFBDC240C32EA6272 "点击放大")
+2. 获取SDK配置信息，添加到项目中。将"agconnect-services.json"文件拷贝到DevEco Studio项目的"AppScope/resources/rawfile"目录下，"AppScope/resources"目录下默认不存在"rawfile"文件夹，需要您手动创建。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/buqMHYyiQf2m98Kv24lHyQ/zh-cn_image_0000002688435381.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C21B32AD7FB020D19D72C345E297639C338B58C792444CBD3841F16C39D179B "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/1r3fa9LERmuoSRwdKeuiTA/zh-cn_image_0000002688435429.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=E33339C20AE67DA58FA0EDBBF90B58CED4F9C617D3972CBA94A903721865B4DD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/1r3fa9LERmuoSRwdKeuiTA/zh-cn_image_0000002688435429.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2002D2CB7F206B9979F98E4497CB15B5D0E7B859B43420C424A244BAC6AA7D7 "点击放大")
 3. 添加配置文件后，需要在DevEco Studio项目中配置SDK依赖。可参考：[配置SDK依赖](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-integration-sdk-0000002236337006#section118271917153716)。
 
    并在"entry/src/main/module.json5"文件中添加网络权限：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Bjsi72QGTh6g1AZ0Sxt8QA/zh-cn_image_0000002688555733.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AEF31DCA76BAC682039A6C34592D3D3900B6EBF758AEA639E3DAED044F485D3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Bjsi72QGTh6g1AZ0Sxt8QA/zh-cn_image_0000002688555733.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B594269CD98E02CDE395A3234D91F8C66762E0A99B952261E56F862FEAC4201 "点击放大")
 4. 集成HarmonyOS 开发者中心 SDK，在EntryAbility的onCreate中初始化SDK，可参考：[集成SDK](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-integration-sdk-0000002236337006#section643311286432)。
 
 ## 常见FAQ

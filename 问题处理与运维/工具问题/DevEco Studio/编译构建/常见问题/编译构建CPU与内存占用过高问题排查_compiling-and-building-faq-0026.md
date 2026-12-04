@@ -39,7 +39,7 @@
   >
   > 当配置项"hvigor.pool.maxSize"和"ohos.arkCompile.maxSize"的值改小，"hvigor.enableMemoryCache"改为false后，可能会导致编译时长增加，请耐心等待。
 * 如果上述修改未能达到预期效果，可以尝试使用非并行模式执行编译。
-  * 在菜单栏中依次点击"File > Settings > Build, Execution, Deployment > Build Tools > Hvigor"，取消勾选"Execute tasks in parallel mode"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/sm-QVeTZQ8uMYwaeoJhFSw/zh-cn_image_0000002772910486.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D9764C281D003F77E4C5583DFDD560C3F23DBCCDC0595B553DBD67E39153C58 "点击放大")
+  * 在菜单栏中依次点击"File > Settings > Build, Execution, Deployment > Build Tools > Hvigor"，取消勾选"Execute tasks in parallel mode"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/sm-QVeTZQ8uMYwaeoJhFSw/zh-cn_image_0000002772910486.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=51A3BEBBB2F023C7B00F46A43D7E3FF748C1E099EB20E5B98EF37B953017021B "点击放大")
 
   * 在命令行最后添加--no-parallel，示例：
 

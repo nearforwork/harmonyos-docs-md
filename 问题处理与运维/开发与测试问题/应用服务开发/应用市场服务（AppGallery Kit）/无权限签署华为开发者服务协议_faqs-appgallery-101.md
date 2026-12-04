@@ -10,5 +10,5 @@
 
 查看当前账号角色与权限：HarmonyOS 开发者中心后台-用户与访问-个人信息-角色管理-查看权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/4gnvdtcdRheitNX8RkOe-w/zh-cn_image_0000002658793995.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69D8629240893B8B568E0E320DB41D680D0E84EBF28CB55BEDB9795D754824A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/4gnvdtcdRheitNX8RkOe-w/zh-cn_image_0000002658793995.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3DA3F1946A9FB34D2A1FBC4E20EB80B056BEE44F15AF8AEDDD41FEBB6BEC380 "点击放大")
 

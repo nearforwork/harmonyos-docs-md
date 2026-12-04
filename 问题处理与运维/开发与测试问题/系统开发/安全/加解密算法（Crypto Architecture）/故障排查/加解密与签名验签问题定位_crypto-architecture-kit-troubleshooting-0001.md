@@ -20,7 +20,7 @@ const symKey = symKeyGenerator.convertKeySync({
 
 运行上文代码，使用密钥进行DES加密时报错如下图所示，根据报错信息可以判断是Key长度问题引起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Hf0RA5FURE271ZBfa-KOYQ/zh-cn_image_0000002813787491.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B1E856DB27DB8E0E4E566EA28A5AF57F665E544A0A26EFC8983DCA7788E1278 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Hf0RA5FURE271ZBfa-KOYQ/zh-cn_image_0000002813787491.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=F43174361AB260B1E8DF94E0716EC94A027A131F62D65F53AC403C9CD99317F9 "点击放大")
 
 ### 分析结论
 

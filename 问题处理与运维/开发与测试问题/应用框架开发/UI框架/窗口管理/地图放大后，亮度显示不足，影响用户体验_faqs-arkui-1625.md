@@ -74,5 +74,5 @@ struct FixedBrightnessDemo {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/mkVk_pnfQFGJru2DMDW2LA/zh-cn_image_0000002658856845.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=614FC5ECA4F123DD3CAB6C2F6511B10EC854AA4AEE0B8DF16662ECB2BA2A8179 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/mkVk_pnfQFGJru2DMDW2LA/zh-cn_image_0000002658856845.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=474BB57F7ECDA614FBE357B30291C8D432B236D928C13C647973F7E730C00496 "点击放大")
 

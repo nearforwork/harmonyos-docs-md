@@ -4,14 +4,14 @@
 
 构建HSP模块时出现以下错误：Ohos BundleTool [Error]: hsp 包含 home 能力；Ohos BundleTool [Error]: CompressEntrance::main 校验失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hOo8yc3VRnSdcOM6unXQBA/zh-cn_image_0000002624478652.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5196A437CE11E8CEF62EDC32A5B0346CD2EB64045848988599EC10368DC26F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hOo8yc3VRnSdcOM6unXQBA/zh-cn_image_0000002624478652.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=41913498D3F9B1DC0A399D3180A14C570E497A5CE0093AD143068639B67969CD)
 
 **问题原因**
 
 1. 从DevEco Studio 5.0.2 Beta1版本开始，HSP支持配置UIAbility组件，除入口Ability外。
 2. 构建过程中，HSP模块会将依赖的HAR中的Ability与其自身配置合并。因此，HSP不支持依赖带有入口Ability的HAR。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KXmYfEyiSBKJmolHCvOlAw/zh-cn_image_0000002654798011.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA3B0C58164695493724DF32F5FA6275810CF728BBD097AA32165F4285524624)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KXmYfEyiSBKJmolHCvOlAw/zh-cn_image_0000002654798011.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=25694051EB638EF9738D08C28C7A1883E056B8C89EA10510BE9A3DAEA0425EBC)
 
 **解决措施**
 

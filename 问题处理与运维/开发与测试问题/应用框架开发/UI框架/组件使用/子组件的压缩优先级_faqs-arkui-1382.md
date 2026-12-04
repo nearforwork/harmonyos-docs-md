@@ -29,7 +29,7 @@ struct Index {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mmqWrn5wQKe3_wwUtVGe2Q/zh-cn_image_0000002658961871.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=C68F9584C25B6C5175BE974B754EC15791A1B336D10FF35AA0511EB48A10F34D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mmqWrn5wQKe3_wwUtVGe2Q/zh-cn_image_0000002658961871.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F6977F7A45C08B6020276978B18CF0661A526EAE4569A40F4C44570527389B1 "点击放大")
 
 ## 背景知识
 

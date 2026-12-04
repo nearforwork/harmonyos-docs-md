@@ -68,11 +68,11 @@ export struct SectionView {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/_l_4sM1DQnivUIg4Q_lIdg/zh-cn_image_0000002628766434.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=844C279D80FBDB4BEBAA68C4E59C740CA5A46A95C5E8C0550B841E84CACAD06F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/_l_4sM1DQnivUIg4Q_lIdg/zh-cn_image_0000002628766434.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAA32720ADBFD26ECA4C3198F9BB6CCBABEA8F008E6EBD53C77D420EB1DFD7EA "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/cHOAycizQdOO9IVgAzhV1g/zh-cn_image_0000002658965769.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA15B91DB60B20E0B99AD436CFE89C144156D5DB8195F8963F54986E3E5A2182 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/cHOAycizQdOO9IVgAzhV1g/zh-cn_image_0000002658965769.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7244ABE9EC1A14ABB2B2C118DEC131031A78A8AC132EB0518748EFA90A7054A "点击放大")
 
 ## 背景知识
 
@@ -89,7 +89,7 @@ export struct SectionView {
 
 本地运行代码，没有报错信息，@Builder函数被成功调用，但是内部的Text文本未显示，推测是传入自定义组件的参数值有问题，通过debug发现contentComponent方法中this.message的值为undefined。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mtGOmC5eQD-T46JsbPQxwg/zh-cn_image_0000002628606556.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CE0D2C41EC5897ACA98E23ED9CA67F21FDA05447F5A8AAC6E410C43ED786498 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mtGOmC5eQD-T46JsbPQxwg/zh-cn_image_0000002628606556.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=969E6B0FE5BE0D83264868E164158547876706BA5AF77CAC4D6E7981FD7A9A59 "点击放大")
 
 ## 分析结论
 

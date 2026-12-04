@@ -73,7 +73,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/41DL42qKRbe_uVSHsyd2Hg/zh-cn_image_0000002658791415.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1975CBA97FBDA06F21F07CEF8FEDF144FAF04D045F50A5C78DB76346D9C3F622 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/41DL42qKRbe_uVSHsyd2Hg/zh-cn_image_0000002658791415.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=834904F03DE720F625FA5103890929FB20091DD0BAB5BEACDBA226C1119CF08D "点击放大")
 * 场景二：实现Swiper组件在删除数据时切换到前一个元素而非第一个，有切换动画。
 
   可以通过使用Swiper组件的showNext和showPrevious方法解决，翻页默认带动效。
@@ -135,5 +135,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/tovdGiWfThuwkJGe44If1A/zh-cn_image_0000002628552030.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A75FA7A3CC0911FEAB8538B5AD5726CF9DCDEB701897EDFC07964A137D2740D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/tovdGiWfThuwkJGe44If1A/zh-cn_image_0000002628552030.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC74F58F7DBA0918FA0F58608DECE8FF2591D1545033C3F40F17CF5EF70C054C "点击放大")
 

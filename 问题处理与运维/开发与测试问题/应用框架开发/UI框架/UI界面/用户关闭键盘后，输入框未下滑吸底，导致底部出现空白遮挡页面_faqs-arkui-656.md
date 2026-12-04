@@ -4,7 +4,7 @@
 
 打开软键盘时，输入框会主动上滑避让键盘区域。但是关闭软键盘时，输入框没有及时下滑回弹，导致页面底部出现大面积空白。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/-HYQuTB7TPygS1ajqKEJfg/zh-cn_image_0000002658793785.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8C74A78744FE4885536903557E8BC80D2184298EAFB9482467309EF00BD3753 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/-HYQuTB7TPygS1ajqKEJfg/zh-cn_image_0000002658793785.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCEDAD90F80CEF099B8C383F908023050A9A8C448EF0699941CB2BF208985204 "点击放大")
 
 ## 背景知识
 
@@ -15,7 +15,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该问题组件为bindSheet半模态弹窗中的TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/LDTPLCzDR5CV6zZMeHRglw/zh-cn_image_0000002628554408.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DF8A73B5B856EC4F45DA2C86F36910B19F42A3A74F85712FCDCDCEB0C3FC191 "点击放大")
+1. 使用DevEco Testing查看问题组件，该问题组件为bindSheet半模态弹窗中的TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/LDTPLCzDR5CV6zZMeHRglw/zh-cn_image_0000002628554408.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FC54DB4576A83ABD4988252E8911DE7069BADF41A315B66B986E410CBCD8D5F "点击放大")
 
 2. 查看该bindSheet半模态弹窗所在页面的设置，该页面搜索keyboardHeightChange，页面未使用on('keyboardHeightChange')监听软键盘关闭，导致侧滑退出软键盘时bindSheet半模态弹窗仍然显示。
 
@@ -540,5 +540,5 @@ struct BulletComment {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KQ0JheoZR_-WmI3ClqHSHg/zh-cn_image_0000002658913733.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3494269D4179C03ABDC94274FC3552E1A1A68313C5EBA06FA00E7B38DFD1828 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KQ0JheoZR_-WmI3ClqHSHg/zh-cn_image_0000002658913733.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BDA2A9EAFDD1290E612503F94A35EFC2CB35D8ACF78FB3DD3831DC696125807 "点击放大")
 

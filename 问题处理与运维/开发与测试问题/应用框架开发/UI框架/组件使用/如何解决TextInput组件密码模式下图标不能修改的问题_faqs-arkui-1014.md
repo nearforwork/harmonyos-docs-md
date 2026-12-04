@@ -6,7 +6,7 @@ TextInput密码输入模式（Password）下系统控制密码显隐的PasswordI
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/nOgzZkSfS_m4682xDg82Ug/zh-cn_image_0000002658923997.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=83EFDCE9EE3F223F5E78248EAF19B693F13756B814F114A4032044A7109AB110 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/nOgzZkSfS_m4682xDg82Ug/zh-cn_image_0000002658923997.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA86069CBE523ACFEADF4321D4081244B03919FA8F5269346195386CD727BBEC "点击放大")
 
 ## 背景知识
 

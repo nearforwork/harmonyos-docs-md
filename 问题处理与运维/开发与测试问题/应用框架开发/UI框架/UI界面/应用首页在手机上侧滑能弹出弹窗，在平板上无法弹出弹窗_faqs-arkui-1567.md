@@ -144,5 +144,5 @@ struct CustomDialogUser {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/RqX1R6ViSv2R0Qkd8hwaMg/zh-cn_image_0000002628769760.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=7386D4BB87652D619152379F34E8F532211BC9DA66C5BEF3B6266BD3B4B3AE4B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/RqX1R6ViSv2R0Qkd8hwaMg/zh-cn_image_0000002628769760.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=D318BEA17336238367EBE4AC61BBE55DCF3AB17FE64D8F393D240EB4D43C90CE "点击放大")
 

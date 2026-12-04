@@ -84,11 +84,11 @@ export struct CanvasInListComponent {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/g53-OyydTjqk42lcE978rg/zh-cn_image_0000002628555364.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EA1FCBDA7DA8D0060CA2DBB365E785430D52461D2C0C10B8284C8A02053A988 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/g53-OyydTjqk42lcE978rg/zh-cn_image_0000002628555364.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=521179172640E1D58DB3974336474A123DD56FCA92B372AA8D480EEB49331C91 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/fbC81tbwTJGyZqS6BYhTGQ/zh-cn_image_0000002628395470.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7CF9C87205E70A50465C8B59A329379756207463C872109C5559A9C01F37468 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/fbC81tbwTJGyZqS6BYhTGQ/zh-cn_image_0000002628395470.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=99392E2036E309BE443F12A0992A5A9F61B3D815A51C0C0D707130E7E1BFFA1B "点击放大")
 
 ## 背景知识
 
@@ -98,7 +98,7 @@ export struct CanvasInListComponent {
 
 ## 问题定位
 
-1. 通过抓取性能Trace图，观察到在橙色标记的时间段内，存在多个方法执行耗时超出预期的情况。其中，Canvas的FireReadyEvent方法出现在关键路径上，表明当前帧的绘制任务未能按时完成，导致渲染延迟，从而引发界面卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Ah3sA60uS5qpAsUd2CqjgQ/zh-cn_image_0000002658914687.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64B024F0438098CBF304064B192AE60328BCC5CE45A0B2BA8E1AA607A79006A)
+1. 通过抓取性能Trace图，观察到在橙色标记的时间段内，存在多个方法执行耗时超出预期的情况。其中，Canvas的FireReadyEvent方法出现在关键路径上，表明当前帧的绘制任务未能按时完成，导致渲染延迟，从而引发界面卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Ah3sA60uS5qpAsUd2CqjgQ/zh-cn_image_0000002658914687.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A2619EA3880AAE5B98123589F4EC94E487EBE62F0B85B417DE63DD89726AEBB)
 
 2. 分析onReady中绘制方法：排查到使用了OffscreenCanvasRenderingContext2D方法，根据背景知识了解到离屏绘制的绘制速度较慢，尝试修改为在屏绘制，抖动消失。
 

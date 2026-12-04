@@ -4,7 +4,7 @@
 
 如何实现组件对角线布局效果，如一个子组件位于父组件的左上角，另一个子组件位于父组件的右下角。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/fIHCUTgBR4ebdreuIy3qog/zh-cn_image_0000002658913489.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D0D773D24F30E9295395263645FF8029150654E415B8B45B91AB18D857F246 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/fIHCUTgBR4ebdreuIy3qog/zh-cn_image_0000002658913489.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FEC708A4F409C6F76506A295E97015ADA80999E640F586F8E4F3988FC670CF "点击放大")
 
 ## 背景知识
 
@@ -61,7 +61,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/759tunenSD2zBJBhuF0clg/zh-cn_image_0000002658793541.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=4357B8E4073EAF94626FF0A710D5E08C85FBAAF535F0FF0053C365F051D7D7E1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/759tunenSD2zBJBhuF0clg/zh-cn_image_0000002658793541.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EDAE770B29D8EB1DED485ACD818316F3082CDD83D935939E86B4A1D611EFD26 "点击放大")
 * **方案二** ：使用Stack组件。
 
   实现原理：设置多个子组件在容器内的对齐方式，但需要定义里面Stack组件的宽高，来控制子组件重叠情况。
@@ -103,7 +103,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ujgm9wZKTbiibi82IV0qQw/zh-cn_image_0000002628554174.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A6F60E0E72EC613F4CCBFBECBA0B8EEDA1C29BFC507C1917C004FA154875128 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ujgm9wZKTbiibi82IV0qQw/zh-cn_image_0000002628554174.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27C360AF637885DA47D379806E8DE80DADCDA6CD6405E69320A5FAB4DBD163C "点击放大")
 * **方案三** ：设置position属性。
 
   实现原理： 基于父组件内容区四边确定位置，top/left/right/bottom分别为组件各边距离父组件内容区相应边的边距，通过边距来确定组件相对于父组件内容区的位置。
@@ -142,7 +142,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9BhPnWJ7S8mpeV0SSZnwEA/zh-cn_image_0000002628394276.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E230C34E4E28679089519705CADF4CBEB1CF160632FDE12677C8781EC1EE3E0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9BhPnWJ7S8mpeV0SSZnwEA/zh-cn_image_0000002628394276.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=678BB6CC91CC2DC8C808A5D20AE29C64B039EFAA9608ED4FF1D5D5D6ACE07F83 "点击放大")
 
 ## 总结
 

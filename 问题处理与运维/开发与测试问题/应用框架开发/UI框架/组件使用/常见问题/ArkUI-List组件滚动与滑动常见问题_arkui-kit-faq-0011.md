@@ -1,4 +1,4 @@
-# ArkUI-List组件滚动与滑动常见问题
+# List组件滑动与功能实现常见问题
 
 **Q：如何实现列表既可以左右滑、又可以上下滑动？**
 
@@ -475,7 +475,7 @@
 
    效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/N--rzSGMTJupIkpsjj4iOA/zh-cn_image_0000002795262643.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9A0AC139300719575E30B9AED380BB95FA88C174F3C6055A0C4D678526CAC9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jPzetgCsRta4olHxP37-LA/zh-cn_image_0000002795262643.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAB45ECC81043A36E15E72F6D8E15245FE0060E82C4FC8E56253A27FBA783FD8 "点击放大")
 
 **Q：在List组件中使用ListItemGroup的情况下，如何获取其中ListItem的索引值？**
 
@@ -505,7 +505,7 @@
 
   控制offsetRemain，滑动速度很缓慢，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/rsTh35rGRD62k9V1I5cwIA/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B37EF7A1008A77615AD52FAAB609174E05FADC174ABAE91A14085A854A8BF1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/806ASPPuTuuVh2LbgZ9IWQ/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F30BD0725795EA91A7975E2C7E4B91F64EC6889C14B459D655CCFBF0ADBC263 "点击放大")
 * onScrollIndex的入参firstIndex超过预期值时，表示已经滑动出了预期范围，用this.scroller.scrollToIndex()把滑动强制拉回到预期值。核心代码如下：
 
   ```ts
@@ -518,7 +518,7 @@
 
   下滑超过10之后继续滑动，会强制跳回10，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UQ4bWGvdTWWOnR8J8o7UKA/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=F371300B783E31C15A8F50B9E64488AD6D87BC11E12DCFAA8B45426B538BCC8E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/aziTbMY2TD2I4En6usFyBg/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4865BE6B36096CEBF178A74836C23F2F1F517290495EB14EF79C043A92516DEE "点击放大")
 
   全量代码如下：
 
@@ -652,7 +652,7 @@
   }
   ```
 
-* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8--O2s1-QDObGpQqQ3lH8Q/zh-cn_image_0000002795423231.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=04821FBF95695F41F8990BF594039160A7689C9A8BD4D6B637231F5EA0D2EAA1 "点击放大")
+* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/F0un30zAQcmNwIgffwtFIg/zh-cn_image_0000002795423231.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB09CF6798CB948735F2CF18959FA6F1809730D5C3CB9E2AC2B4DB9BAED4C3E "点击放大")
 
 场景二：消息列表从底部开始加载，点击按钮回到最新位置。
 
@@ -717,7 +717,7 @@
   }
   ```
 
-* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/_6uF-dh8R4OKwXv4fnvCww/zh-cn_image_0000002765865230.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0A0EF8CFDCEC2C52973EC20EB5E54786CC7DA1BABE103CD833CC7164D17194 "点击放大")
+* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/RvkE4MarQX-JtC-bGg8Jcw/zh-cn_image_0000002765865230.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC53079165A4174B5CCE64C0E90455A8DACABB8C8310F7FB270479856D6A76D "点击放大")
 
 场景三：图片异步加载完成后列表以顶部为锚点拉伸，最新消息被推出可视区域。
 
@@ -950,5 +950,199 @@ struct BindSheetTwoPage {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WRSy3rV-SKW7YJTimr83Pg/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2AA99F0DD9291F540EB1122BF57332CD65311DB7447631278D310037B949FFF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MTl8gb8pSwqWJtjYEX8VJg/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A1C640AE51574EB96A00C5922768FDF3C1A73C91B051B936539D560BB063CD "点击放大")
+
+**Q：如何通过List组件实现多标签页切换功能的界面？**
+
+所有的ListItem按标签分为三类，该界面的具体效果诉求如下：
+
+1. 响应滚动位置；例如，在资讯列表滚动时，如果滚动到第二个分类，则顶部分类标签栏也需要更新到对应的位置；
+2. 控制滚动位置；例如，点击标签，自动跳转到该标签对应分类中的第一个元素；
+3. 滑动后每个分类的末尾元素需要靠后对齐；例如，下图中的hotPage5是靠后对齐。
+
+A：实现方式如下：
+
+1. 使用List组件的[onScrollIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#onscrollindex)获取到当前界面的子组件的标号（currentListIndex），根据子组件标号操作对应标签颜色变化，实现标签响应列表滚动位置的效果；
+2. 使用[onClick](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#onclick12)为组件添加点击事件，该事件发生后调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrolltoindex)滑动到指定Index，实现List组件跳转；
+3. 使用通用事件[onTouch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#ontouch)识别抬手时，当前界面的子组件的标号（currentListIndex）是末尾元素时，调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrolltoindex)方法实现靠后对齐效果。
+
+   使用[onClick](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#onclick12)为组件添加点击事件，该事件发生后调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrolltoindex)滑动到指定Index，实现List组件跳转;
+
+   使用通用事件[onTouch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#ontouch)识别抬手时，当前界面的子组件的标号（currentListIndex）是末尾元素时，调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrolltoindex)方法实现靠后对齐效果；
+
+   ```ts
+   @Entry
+   @Component
+   struct TabsExample {
+     private arr: number[] = [];
+     private arrTitleBar: string[] = ['g1', 'g2', 'g3'];
+     private arrTitleBarEx: string[] = ['c0-5', 'c6-10', 'c11-14'];
+     private arrContent: string[] = ['content1: XXXXXXXXXXXXX', 'content2: XXXXXXXXXXXXX', 'content3: XXXXXXXXXXXXX'];
+     private scrollerForList: Scroller = new Scroller();
+     @State currentListIndex: number = 0;
+
+     aboutToAppear() {
+       for (let i = 0; i < 15; i++) {
+         this.arr.push(i);
+       }
+     };
+
+   // 自定义的构建标签栏内容的方法，接收标签标题和目标索引作为参数
+     @Builder
+     tabBuilder(title: string, targetIndex: number) {
+       Column() {
+         Button(title).fontColor(0 === targetIndex ? Color.White : Color.Black).backgroundColor('rgba(0, 0, 0, 0.05)');
+       }.width('100%')
+       .height(30);
+
+     };
+
+    // 自定义的构建标签栏内容的方法，接收标签标题和目标索引作为参数
+     @Builder
+     newsBuilder(targetIndex: number) {
+       Column() {
+       // 三元表达式判别标签内容及颜色
+         Text(this.calcNewsGroup(this.currentListIndex) === targetIndex ? this.arrTitleBarEx[targetIndex] :
+           this.arrTitleBar[targetIndex])
+           .margin({
+             top: 8,
+             bottom: 8,
+             left: 8,
+             right: 8
+           })
+           .onClick(() => {
+          // 实现点击标签list组件可以自动跳转到该标签对应listitem分类的首个item
+             this.scrollerForList.scrollToIndex(this.clickToNewsGroup(targetIndex), true);
+           })
+           .fontColor(this.calcNewsGroup(this.currentListIndex) === targetIndex ? Color.Black : Color.Gray);
+       }
+       .height(33)
+       .width(70)
+       .margin({ right: 20 })
+       .backgroundColor(this.calcNewsGroup(this.currentListIndex) === targetIndex ? 'rgba(255, 255, 255, 1)' :
+         'rgba(242, 243, 245, 1)')
+       .borderRadius(16)
+       .margin({
+         left: 10,
+         right: 10,
+         top: 40,
+         bottom: 40
+       });
+     };
+
+     calcNewsGroup(index: number): number {
+       if (index <= 5) {
+         return 0;
+       } else if (index <= 10 && index > 5) {
+         return 1;
+       } else {
+         return 2;
+       }
+     };
+
+     clickToNewsGroup(index: number): number {
+       if (index === 0) {
+         return 0;
+       } else if (index === 1) {
+         return 6;
+       } else {
+         return 11;
+       }
+     };
+
+     calcScrollAlign(index: number): ScrollAlign {
+       if (index === 5 || index === 10) {
+         return ScrollAlign.END;
+       } else if (index === 6 || index === 11) {
+         return ScrollAlign.START;
+       } else {
+         return ScrollAlign.AUTO;
+       }
+     };
+
+    // 组件的构建方法，用于定义组件的整体UI结构和布局
+     build() {
+       Column() {
+       // 画面顶部的标签
+         Column() {
+           Column() {
+             Row() {
+               this.newsBuilder(0);
+               this.newsBuilder(1);
+               this.newsBuilder(2);
+             }
+             .height(20);
+           }
+           .width('90%')// 设置宽度
+           .height(40)// 设置高度
+           .backgroundColor('rgba(242, 243, 245, 1)') // 背景色（可自定义）
+           .borderRadius(20)// 半径为高度的一半（60 / 2 = 30），形成胶囊形
+           .margin({ left: 18, right: 18 })
+           .justifyContent(FlexAlign.Center)
+           .alignItems(HorizontalAlign.Center);
+
+
+         // 画面中部的List组件，用于创建水平滚动的列表，设置了列表项间距、初始索引和滚动条
+           Row() {
+             List({ space: 20, initialIndex: 0, scroller: this.scrollerForList }) {
+               ForEach(this.arr, (item: number) => {
+                 ListItem() {
+                   Column() {
+                     Text('hotPage' + item)
+                       .width('100%')
+                       .fontSize(16)
+                       .fontColor(Color.Black)
+                       .backgroundColor('rgba(241, 243, 245, 1)')
+                       .borderRadius(16)
+                       .margin({ top: 20, bottom: 20 })
+                       .textAlign(TextAlign.Center)
+                       .align(Alignment.Top);
+                     Text('Content ' + this.arrContent[item % 3])
+                   // .textAlign(TextAlign.Center)
+                       .align(Alignment.Top);
+                   }
+                   .height('100%')
+                   .justifyContent(FlexAlign.Start)
+                   .alignItems(HorizontalAlign.Center);
+
+                 }
+                 .backgroundColor('rgba(242, 243, 245, 1)')
+                 .borderRadius(16)
+                 .width('100%')
+                 .height('100%');
+               }, (item: number) => JSON.stringify(item));
+             }
+             .onScrollIndex((firstIndex: number, lastIndex: number, centerIndex: number) => {
+               this.currentListIndex = centerIndex; // 获取到当前界面居中的子组件listitem
+             })
+             .chainAnimation(true)
+             .edgeEffect(EdgeEffect.Spring)
+             .listDirection(Axis.Horizontal)
+             .height('100%')
+             .width('100%')
+           // 识别抬手时，listitem为每个分类的末尾item既调用scrollToIndex并靠后对齐
+             .onTouch((event?: TouchEvent) => {
+               if (event) {
+                 if (event.type === TouchType.Up) {
+                   this.scrollerForList.scrollToIndex(this.currentListIndex, true,
+                     (this.currentListIndex === 5 || this.currentListIndex === 10) ? ScrollAlign.END :
+                       ScrollAlign.START);
+                 }
+               }
+             });
+           }
+           .alignItems(VerticalAlign.Top)
+           .width('100%')
+           .height('100%')
+           .padding({ top: 10 });
+         }
+         .width('90%')
+         .height('100%')
+         .justifyContent(FlexAlign.SpaceBetween)
+         .alignItems(HorizontalAlign.Start);
+       }
+       .width('100%');
+     };
+   }
+   ```
 

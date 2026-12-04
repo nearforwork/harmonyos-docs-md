@@ -122,7 +122,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/27Ql14rXSAuyCpHjQz1FnQ/zh-cn_image_0000002658793799.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=646C89CB10F6FC16236EBE4393ED44837D89EDD016E232DC98A16D4916C4D906 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/27Ql14rXSAuyCpHjQz1FnQ/zh-cn_image_0000002658793799.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB27E06F4A772D00243EF4C0B379AE51496E9330F42E84C3AB768F17979E5DC "点击放大")
 * **场景二：代码引导用户开启"后台位置"。**
 
   确认完成前台位置权限授权后，使用[requestPermissionOnSetting()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissiononsetting12)接口向用户申请后台位置授权：
@@ -153,7 +153,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/gdcUCBJrRmKle0dyeCNF4A/zh-cn_image_0000002628394530.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4E594685E0E76EC3527E71BBF5675F902B3954F459CA54E2B018CE369CFC77 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/gdcUCBJrRmKle0dyeCNF4A/zh-cn_image_0000002628394530.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF967515D3B3A6FFCDD1159550492842AB730ACBFBFC679ED9803D5B1D405E6 "点击放大")
 * **场景三：代码引导用户开启"系统位置"功能开关。**
 
   使用[isLocationEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagerislocationenabled)检查当前系统位置功能是否被禁用。如果位置功能被禁用则无法获取位置信息，需要调用[requestGlobalSwitch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestglobalswitch12)拉起半模态对话框打开位置开关。
@@ -183,7 +183,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7I8A-JGLQRu8z3o5CBIcqA/zh-cn_image_0000002628554424.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=439F891F4B255906664135092FD4CCE441BDB75DB0BF439E38507706303FF014 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7I8A-JGLQRu8z3o5CBIcqA/zh-cn_image_0000002628554424.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF4966AA4128083910E969D45D1D7776AEFD70666C0A58C2DC9EDE0D499FFDA "点击放大")
 
 完整代码如下，使用前请先在module.json5中声明ohos.permission.APPROXIMATELY_LOCATION、ohos.permission.LOCATION和ohos.permission.LOCATION_IN_BACKGROUND权限：
 

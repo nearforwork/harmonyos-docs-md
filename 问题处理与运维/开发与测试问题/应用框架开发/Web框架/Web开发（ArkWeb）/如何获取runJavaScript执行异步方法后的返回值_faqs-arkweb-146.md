@@ -4,7 +4,7 @@
 
 官方文档中提到[runJavaScript](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascript)执行异步方法无法获取返回值，该如何解决这个问题？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7ljtAAUjQm2mooJOSW1-Zw/zh-cn_image_0000002659138407.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=531BEAC49F11F369F468EB271F6A106E934C061B1B1775CE4CF9CD88F69413A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7ljtAAUjQm2mooJOSW1-Zw/zh-cn_image_0000002659138407.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=687B6CDF325F2385F7C5AB323F72DB34B1CE67F5AA56A41731E933167CD09464 "点击放大")
 
 ## 背景知识
 

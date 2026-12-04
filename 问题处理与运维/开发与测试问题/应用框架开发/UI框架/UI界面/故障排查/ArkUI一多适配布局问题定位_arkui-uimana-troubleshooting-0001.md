@@ -151,7 +151,7 @@ struct ShoppingPage {
 
 ### 定位过程
 
-1. 使用UIView查看平板上的页面布局，可见组件存在，只是挤压到了屏幕之外。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/W2uY7EUYRk2AT606mxG7Sw/zh-cn_image_0000002798744224.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=541B4A07931B6DB0A0D82E5FEA5D496EBAB4F5063EAA23D93A2C1A5709D6EC10 "点击放大")
+1. 使用UIView查看平板上的页面布局，可见组件存在，只是挤压到了屏幕之外。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/W2uY7EUYRk2AT606mxG7Sw/zh-cn_image_0000002798744224.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC7D0A1A604BF87DACE969780135406EA8187666F7810F659B339F6B130B160E "点击放大")
 
 2. 检查页面的相关组件的尺寸属性是否设置成了固定值。
 
@@ -351,7 +351,7 @@ struct BottomRectDemo {
   };
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/GkhrTB7yT4-bMwWktrdjzA/zh-cn_image_0000002798746682.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E5F7F7B8989859A5A16EAED772DC7A95E11634ACF9097A3850EB010F47C7EA "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/u3OC_ZdMTEK_4FbuNAugbg/zh-cn_image_0000002798746692.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D6D70BFA610C3088FF31B896E557B016FAED394514B49A3168C848054237B4 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/kV8r-cDKS6WhmTxfci9b3A/zh-cn_image_0000002827026657.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE42632B7F8E9D79EB0F2846B5086E7AF260B8B37B866BEF305BC212FC05615 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/GkhrTB7yT4-bMwWktrdjzA/zh-cn_image_0000002798746682.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03ED4C808B45436AB510417429DD1F33085BFD0C497676A45CD3D802F3183BE "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/u3OC_ZdMTEK_4FbuNAugbg/zh-cn_image_0000002798746692.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF2E5C8E0EE26359BB1B2EB64ACDC3263957C0B2AD9C8949D1873F5D4C3EF585 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/kV8r-cDKS6WhmTxfci9b3A/zh-cn_image_0000002827026657.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B3C4B422B0DEE08117F350584D20CCD879C814A33147755865BF1EE271F8FD "点击放大")
 
 * 在页面获取当前窗口的尺寸BreakPoint，并根据BreakPoint结合栅格布局来对页面中的组件进行适配。
 

@@ -172,7 +172,7 @@
     针对har包，BuildProfile文件中自动生成系统默认参数有：har版本号、编译模式、应用是否可调试、目标名称等；
   * 自定义构建参数查询： 如果开发者需要的包信息或者构建信息，在上述方式中都取不到，可以自定义在模块级、工程级的build-profile.json5文件中，构建完成后这些自定义参数会生成到对应的BuildProfile文件中，导出后代码里面即可直接获取；
 
-    其中Hvigor编译构建生成的BuildProfile类文件如图：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hjK9h_RJTnmTJ1RepYzg2w/zh-cn_image_0000002658990785.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1BC6238FA1014F8B71F627A79545ECAA2BEC7BC257A4A1C459524A1291A471 "点击放大")
+    其中Hvigor编译构建生成的BuildProfile类文件如图：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hjK9h_RJTnmTJ1RepYzg2w/zh-cn_image_0000002658990785.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B12D9D93AF4960C70E37F565064A75B3623245CD16BB0C3E49B49B76266BF21 "点击放大")
 
   对于自定义构建参数，详细调用示例：[动态获取自定义构建参数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-get-build-profile-para-sample)。
 

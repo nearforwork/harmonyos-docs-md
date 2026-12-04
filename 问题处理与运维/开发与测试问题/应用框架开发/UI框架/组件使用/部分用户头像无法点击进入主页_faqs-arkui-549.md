@@ -13,11 +13,11 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看无头像框的用户头像组件树，如下图所示，Stack容器中只有一个头像组件，并且clickable属性为true，所以可以点击并进入主页。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/SRnUjgbXQ7u339rg5Shxtw/zh-cn_image_0000002658910841.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=DADBFA314FA52EEC5FAB5BAE9FEC718A64B3E61E22DC97659CAF744F5D56D6B0 "点击放大")
+1. 使用DevEco Testing查看无头像框的用户头像组件树，如下图所示，Stack容器中只有一个头像组件，并且clickable属性为true，所以可以点击并进入主页。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/SRnUjgbXQ7u339rg5Shxtw/zh-cn_image_0000002658910841.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=6873B3A6789AF0164C899928646ABF8832B21D962691373486136A0E6537B802 "点击放大")
 
-2. 查看有头像框的用户头像组件树，如下面两张图所示，可以看到Stack容器中从上到下的顺序是：头像组件（clickable属性为true），头像框组件（clickable属性为false）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Ie3BQDrbRLSr2In5JvYxWg/zh-cn_image_0000002658790889.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=929095682593338B71F73B4B1717D0B5A206E614F420599A44E13329835B4F04 "点击放大")
+2. 查看有头像框的用户头像组件树，如下面两张图所示，可以看到Stack容器中从上到下的顺序是：头像组件（clickable属性为true），头像框组件（clickable属性为false）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Ie3BQDrbRLSr2In5JvYxWg/zh-cn_image_0000002658790889.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF1C0B0B1375ABD4F6460065569B88428AA9B6022F7FADDC61F8C03B67ED214 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/UbyZckckSGGEoXW8NuwiNA/zh-cn_image_0000002628551524.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=B944539D8D3F4188D5EAA567395189A49D98EE3B5B46A78C29870D7EEE799E76 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/UbyZckckSGGEoXW8NuwiNA/zh-cn_image_0000002628551524.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBDB9792F2D91C41A8534B734CC5F7A1A0AB719B07BDB18382B3123C7009C2DE "点击放大")
 
 ## 分析结论
 

@@ -4,11 +4,11 @@
 
 页面标题处显示链接内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/xav1I8UDQ2mxY6KVN8O5iw/zh-cn_image_0000002795303511.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=D87D2D90F4FB36D30ADDF93048BF4A663E0FA276FABE49BD52B84639E0B9EEFF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/xav1I8UDQ2mxY6KVN8O5iw/zh-cn_image_0000002795303511.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D4D6797FC2AC4B5EC74086A5498BECBFBCA4CF2E992F746F647893460572ED "点击放大")
 
 ## 定位过程
 
-1. 使用DevEco Testing-实用工具-UIViewer查看页面布局，标题为Text组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/oEAny4wFQE-J2UbPg6CJ5Q/zh-cn_image_0000002795463357.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=806E179BA32C1DED39BF762471BC928697EB6CD3C825B9E02B04956E492232C8 "点击放大")
+1. 使用DevEco Testing-实用工具-UIViewer查看页面布局，标题为Text组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/oEAny4wFQE-J2UbPg6CJ5Q/zh-cn_image_0000002795463357.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=79473BBDCAA8A9B6D27B786F88B84210891CE668F59699A825B0E0B30F342FD4 "点击放大")
 
 2. 查看该Web组件的设置，该Web组件使用onTitleReceive获取H5页面的标题，并通过Text组件显示标题。
 
@@ -164,5 +164,5 @@ struct WebVideo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/DbNocH2eSyGgaM8Fefjt7A/zh-cn_image_0000002766065434.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=E162E21D78C4E91C81A9F548493D0A6217CBBA0A484D3EF624C52DD2D84EFDF0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/DbNocH2eSyGgaM8Fefjt7A/zh-cn_image_0000002766065434.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=8428C1BA7A85299031BB67124B2FC5FA027B4BF522684AF9852F812C2AB7AF1C "点击放大")
 

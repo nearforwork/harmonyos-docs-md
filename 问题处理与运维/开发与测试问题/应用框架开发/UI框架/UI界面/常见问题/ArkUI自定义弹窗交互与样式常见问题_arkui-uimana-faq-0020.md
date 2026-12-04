@@ -2,7 +2,7 @@
 
 **Q：利用this.getUIContext().getPromptAction().openCustomDialog打开自定义弹窗，并且给dialog设置宽高100%依旧无法全屏，问题效果预览：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/QaspJHyUT3Sq2wWpqQTY0g/zh-cn_image_0000002796198816.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=A75CEDB5E2BB3486D41EC716F89A12BEBA3236F582C9EC983E9BA1989044DB99 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/QaspJHyUT3Sq2wWpqQTY0g/zh-cn_image_0000002796198816.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B44CDAB3F51D5D1D18D0A6AB1964ED4BD65A0DA64A780E2954FF36022BF2C534 "点击放大")
 
 **A：**解决方法如下：
 
@@ -137,11 +137,11 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ytAJ1DA1QfOtLN1f7jqQfA/zh-cn_image_0000002824679057.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D09E836A2ED7AD75F7315EA8DCF946352974C86A48C917C0B302E4A068FC643 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ytAJ1DA1QfOtLN1f7jqQfA/zh-cn_image_0000002824679057.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8874C59A9661E6EC78EE98CE93251C1AACA33703FD7243C82948A187F904353B "点击放大")
 
 **Q：如何给自定义弹窗使用CustomBuilder，实现下图的功能，且确认取消按钮需要一个带有倒计时的功能，倒计时结束后才能点击。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jW-CQm9XT8GK5WSCp49aEQ/zh-cn_image_0000002824679067.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2ACC349A4E894AA1B92705B3ABA49B9D3BA57226E6186A8D3943E7418522279 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jW-CQm9XT8GK5WSCp49aEQ/zh-cn_image_0000002824679067.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C609AD93299B95F4DB06BBC9491B6DD822FB1BD1B5D05296EBF2258F10EB0E "点击放大")
 
 **A：** 实现弹窗按钮计时禁用效果步骤如下：
 
@@ -296,7 +296,7 @@ struct Index {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ur8-3BxdTO-PQFFkwnR1Ww/zh-cn_image_0000002824559475.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0149E6214D4515EBA9810052D23A4C1854AC7F8136688DDF8C13E9489584254 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ur8-3BxdTO-PQFFkwnR1Ww/zh-cn_image_0000002824559475.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=275EB4DBFFAE8980645A2E12970BA4393E8827322CCD79FCDCBDF6F45516571C "点击放大")
 
 **Q：当弹窗内容高度不确定时，如何实现动态高度、最大高度限制以及滚动体验？**
 
@@ -411,13 +411,13 @@ struct customDialogScroll {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Frjxi5qwRXe6PFi3fk_oJQ/zh-cn_image_0000002796039630.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5954A6802D71C58826D42A1080F66CFC44E1DC76A6E5C2A884EA8D48C2EF8CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Frjxi5qwRXe6PFi3fk_oJQ/zh-cn_image_0000002796039630.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=35807A9574D58DCBC6D7CC0D342653887B10BBCE51A82F285D80BBE190A7C897 "点击放大")
 
 **Q：对于一个弹窗，如何使用非交互方式关闭，即支持使用代码关闭它，不是用户触摸屏幕操作关闭？**
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8iZwmDM_Qk2euIUq9jnMIw/zh-cn_image_0000002796039634.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2321A7A4886679435F1526DEE19256F5730ADFEBB21A76DB07E2A75668A118FB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8iZwmDM_Qk2euIUq9jnMIw/zh-cn_image_0000002796039634.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7F12B113C87AA851CA0F5C99420D6C87EE66FD28C25F790270E83AE14CEC46 "点击放大")
 
 **A：** 在aboutToAppear生命周期中调用setInterval方法实现一个倒计时功能，在倒计时结束后调用[关闭弹窗](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-custom-dialog-box#close)的方法并清理interval任务。
 

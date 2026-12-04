@@ -82,7 +82,7 @@ TabBar的布局效果可以根据不同的设计需求来实现多种样式。�
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/mAmm8XbMQPK1UiUD6zY0IQ/zh-cn_image_0000002628567120.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=1390A8A481FECBD1A16D301341FEA9244753C2383C57BCD9BFEAC0C2D1F5627D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/mAmm8XbMQPK1UiUD6zY0IQ/zh-cn_image_0000002628567120.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=B00E2EE50840233A725DD262664DBB71C731E8D257AF5EA46C5E178761F6D828 "点击放大")
   * **场景二：实现页签的居中或左右对齐的布局效果。**
 
     通过[barMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#barmode)可以设置TabBar布局模式，再加上[TabsOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#tabsoptions15)中的barModifier可以设置tabBar的align属性实现页签对齐布局效果。
@@ -197,7 +197,7 @@ TabBar的布局效果可以根据不同的设计需求来实现多种样式。�
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/5uo1yl_ISpq_aSgjZZ8tpA/zh-cn_image_0000002658926419.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C4832E84D62C758610D694BE39E18F1909721932929F185BE65881DCE9E3B6 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/5uo1yl_ISpq_aSgjZZ8tpA/zh-cn_image_0000002658926419.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FB314880BF4E3A524A0BBAC8A676457BB0B4F24405E5A317E41548729E4711F "点击放大")
   * **场景四：实现每个页签宽度均不相同的布局效果。**
 
     通过将[barMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#barmode10-1)设置为BarMode.Scrollable可滚动模式，tabBar的宽度即可以根据实际宽度显示。
@@ -246,7 +246,7 @@ TabBar的布局效果可以根据不同的设计需求来实现多种样式。�
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/K3vwxYjeRcewqaGXfF1Qtg/zh-cn_image_0000002628407220.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=33CC1FF52012F699DE99CB22E151A9E8011F7CCA81B2871121B05AB6030DFAF2 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/K3vwxYjeRcewqaGXfF1Qtg/zh-cn_image_0000002628407220.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDA4F8AE41CD56BFFA1DE254D04433CB2F6DBFF746A1DA636CE78CD915714A3C "点击放大")
 
     更多实现方式和详情可参考示例：[如何给tabBar页签设置不同宽度](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-580)。
   * **场景五：实现页签布局根据数量不同，进行动态调整的效果。**

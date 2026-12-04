@@ -4,11 +4,11 @@
 
 当同时预览多个工程时，点击帮助菜单中的"压缩日志"按钮，可能会因日志文件被占用而无法压缩。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/BnE-qz8yT6O5RjWcHc42GA/zh-cn_image_0000002654837765.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC4B26C4F984F866130030868BEBDAC3F6ADEBCD99163653D08EDCE088F3E3C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/BnE-qz8yT6O5RjWcHc42GA/zh-cn_image_0000002654837765.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=D52ABF2E131E5D60657520478D7E03BF32E3C3E20531420F1EC5DD2914A46530)
 
 此时右下角会出现压缩失败的提示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/PUOz7HU_QminQc7zNLx1dA/zh-cn_image_0000002624478454.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CCF1EABFF6D23BC4DE06AC010D628E98A3C507E6052A3729E1777553A81A64F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/PUOz7HU_QminQc7zNLx1dA/zh-cn_image_0000002624478454.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A0FBE458BA1A6A44DF61FDEACF58E18A2EAF92EE4738BD6037FA51A94A8854)
 
 **解决措施**
 

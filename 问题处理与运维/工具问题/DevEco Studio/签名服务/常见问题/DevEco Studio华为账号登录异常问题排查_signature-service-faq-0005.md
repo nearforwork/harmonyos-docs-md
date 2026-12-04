@@ -2,7 +2,7 @@
 
 **Q：使用浏览器登录华为账号并点击"允许"按钮后，浏览器将跳转至http://localhost:10101/xxx，显示"无法访问此网站"。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F4j8jgFXTESJDEuXW31hNA/zh-cn_image_0000002802224681.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=9502525AA92352825B725E7FA14803A9500FEFFDF44425C03DC710AA6F5CF94B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F4j8jgFXTESJDEuXW31hNA/zh-cn_image_0000002802224681.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=02ADBCA928D29A94EDEA9B4CCE4DACD4CA496B98FFF1E58B2F3E0E3830B99807 "点击放大")
 
 **A**：出现该问题的原因是登录授权过程中，DevEco Studio与华为账号之间的登录通道异常。具体原因包括点击了DevEco Studio登录界面的Cancel按钮，或者DevEco Studio在登录过程中异常关闭。
 

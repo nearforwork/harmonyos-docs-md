@@ -42,13 +42,13 @@ export struct TestDialogController {
 
 问题示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/eKVShuATQ62areKtDtR2uQ/zh-cn_image_0000002628765702.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C3660204D555B34096B9E5A40E8B16D55041476917041DC0C7A53165B9E1245 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/eKVShuATQ62areKtDtR2uQ/zh-cn_image_0000002628765702.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0CCB07DA0CEBBAFCEC42F5BFAEDD7ECDBB001040C6EBB754B245760D1D02350 "点击放大")
 
 期望是显示弹窗时，软键盘不收起，如何实现？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/KQNqyIvnRqedW_1gBXhYjg/zh-cn_image_0000002658965029.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9E4154ECB9C96BD02C3AEC06D630F72A51595B714795D920EF571DFD6DE025A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/KQNqyIvnRqedW_1gBXhYjg/zh-cn_image_0000002658965029.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B82798F6CA7F97F6325C58D04799E6052AFD6EA937C2CACD30B43B45A011F5 "点击放大")
 
 ## 背景知识
 

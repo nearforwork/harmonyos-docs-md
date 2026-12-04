@@ -4,7 +4,7 @@
 
 如何全局监听滑动事件，控制紫色子组件的显示隐藏，实现下图的功能？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/NzQyJzUTQNORhCLByq8oSA/zh-cn_image_0000002658911371.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=8924048A99A6FD2744BCA8F70A6266E42E8E6DC3054313030B7CBACBF26BB55A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/NzQyJzUTQNORhCLByq8oSA/zh-cn_image_0000002658911371.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=9127E2A697984A5C1D95D7F2E1D841E6F2D96D39BF49D0DE06243E9D75AAC40B "点击放大")
 
 ## 背景知识
 
@@ -238,5 +238,5 @@
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/1xX-UYNXTKCk5KXWarbXBA/zh-cn_image_0000002628392154.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECA4E7247CFDEF1C69EB896672C816F1C1C67FD59320903907BADE251FE36DF5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/1xX-UYNXTKCk5KXWarbXBA/zh-cn_image_0000002628392154.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=B10F8D949F77DBB2FBB7EC1E32CA42DB9E3AAD71EBEB62C199DBB7F4C3202D12 "点击放大")
 

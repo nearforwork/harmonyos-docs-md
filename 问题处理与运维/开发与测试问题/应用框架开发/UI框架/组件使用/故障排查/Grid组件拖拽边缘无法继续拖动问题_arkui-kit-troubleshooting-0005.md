@@ -6,11 +6,11 @@
 
 （1）原始元素排列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/UzYeUM8cQqyT1RVmI09t9g/zh-cn_image_0000002793383055.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E6E9AACFE630D6ED0CB30E35A9BF91D1A3CEDCC2F09E934CA1A07F7A2B996C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/UzYeUM8cQqyT1RVmI09t9g/zh-cn_image_0000002793383055.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=699E86DA14760BAA2E330D78097BEC73A19AB530A7609B380BD0DE5156185FD4 "点击放大")
 
 （2）拖拽元素至边缘位置时，无法继续拖动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/5ANSygpySqWn_N85N_pjNQ/zh-cn_image_0000002764144440.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB07DD3E42A04EB9603C8B11A0AC058BD2E84938D8186C84DAD993738FB494A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/5ANSygpySqWn_N85N_pjNQ/zh-cn_image_0000002764144440.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A6127E92A9E9EAAA2ED0E4EB0B23944D9A0E49AF35B968A8A12566193999919 "点击放大")
 
 ## 定位过程
 
@@ -21,7 +21,7 @@
    * 如果被拖动超过2个index，最终的目标位置还是在**上栏**，就往上滑。
    * 如果被拖动的目标位置在下图的**下栏**，就往下滑。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/3_iYDR7ESfCGvkUVodzuNg/zh-cn_image_0000002764144676.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=69487AB1AEFFD3B92ABA382C35514BFBF5B25233946BE615FA8D7DBDAD483975 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/3_iYDR7ESfCGvkUVodzuNg/zh-cn_image_0000002764144676.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECEB1A64B57E2FA36A767AE7837B990E9386B6BA5B292AC6058C6ACB208EB9A2 "点击放大")
 
 ## 分析结论
 
@@ -188,7 +188,7 @@ struct GridExample {
 
 问题解决后效果如下图所示，拖拽元素能够自动滚屏：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/NfTnGRtTRSWo0-2kOoJeNA/zh-cn_image_0000002763986368.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=A237F212576683204B4F64FE816AEFBFC18F6B4B6DD7AB26EC40DBA36D602C2D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/NfTnGRtTRSWo0-2kOoJeNA/zh-cn_image_0000002763986368.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=248C143B03251B432A04274F8911CEDC6A67972E567C31B4E3A191E7ED602C57 "点击放大")
 
 从API Version 26 Release开始，Grid支持使用[onMove](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-drag-sorting#onmove)进行拖拽排序，支持拖拽到边缘时自动滚动，无需手动实现滚屏逻辑。使用方式为在ForEach中设置onMove回调处理数据移动，具体可参考[Grid组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)中的拖拽排序示例。
 

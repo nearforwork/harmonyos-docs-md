@@ -102,7 +102,7 @@ struct Index55 {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/EeXSXef1TIiAUtSx5rJ8kw/zh-cn_image_0000002766076806.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=3970EA92371794F0DBF6586017375F852D1B009A672C5E95C14BDC167EBD2231 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/EeXSXef1TIiAUtSx5rJ8kw/zh-cn_image_0000002766076806.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2F482F5A0223E6F4BD28F8D7D77A3DA4B3BE9478DBFBFE4A8F07711C0E04498 "点击放大")
 
 **Q：如何解决弹出多个弹窗，无法关闭的问题？问题代码如下：**
 
@@ -121,11 +121,11 @@ closeDialog() {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iQEGHK0oT1KDoSYucliPkA/zh-cn_image_0000002795315663.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=26BAD689350601E0E20C3DB7EA3420A8AB4C0BD3F56E8D5F1E55F924BDC98041 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iQEGHK0oT1KDoSYucliPkA/zh-cn_image_0000002795315663.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E9CA800D01ED68A914C8B602B944B5DD053C839FF886E682EC5B1235D894BC9 "点击放大")
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/fBPK2N-SSX6VhX8xGC0WSA/zh-cn_image_0000002795475457.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB8E42B4ED803C25163509189E3E10E5FE91C6E806C061F0CD092269D12C51C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/fBPK2N-SSX6VhX8xGC0WSA/zh-cn_image_0000002795475457.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E6C51BE3FDAAB9B85219439556DB88FF90FA64221CAB57DD8D374B12FA936A "点击放大")
 
 **A** ：弹窗关闭的代码有误，"DialogUtils.contentNode = null"关闭一个弹窗就清空了，后面调用就都是null，所以关不掉。方案如下：用个数组存储每个弹窗的contentNode，每关闭一个pop()一个，并将数组最后一个值赋值给contentNode，关闭的就是上一个弹窗的contentNode。完整示例如下：
 
@@ -358,7 +358,7 @@ struct Index {
 
 问题效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/5IjziEKqQieD8980kfjMtw/zh-cn_image_0000002765917346.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4271BE22EDD5286403DAA7AED26CC8B9F5F7D813F033BE7631C0CB76F6BF45 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/5IjziEKqQieD8980kfjMtw/zh-cn_image_0000002765917346.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B68682DD236292195BDFED0F600D276D6940C4FD55BADD8C897EA00D4B538DC "点击放大")
 
 **A**：由于系统级弹窗的模态化窗口级别较高，不可与CustomDialog或openCustomDialog同时弹出，因此禁止直接弹出子窗口或其他弹窗，必须按照先后顺序展示。
 
@@ -444,7 +444,7 @@ struct Index {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/-ilRQnTwSfuSaG1GSIusjw/zh-cn_image_0000002795475973.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1D6A534170CC59FFD59CBB26EDF5AAB0B3A9E485E83736AF0436A3C2BD8837E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/-ilRQnTwSfuSaG1GSIusjw/zh-cn_image_0000002795475973.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D3C1D0A8DEF12830217C62199D8CB50BA1DD5C6F2B6656C7436348C2567236 "点击放大")
 
 **Q：点击Web内组件同时弹出alert弹窗和系统弹窗，拉起alert弹窗时，Web进程会阻塞等待应用恢复如何规避？**
 

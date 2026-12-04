@@ -9,19 +9,19 @@ HarmonyOS系统使用TextInput输入手机号，通过onChange函数实现手机
 
 当前效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ApVChT-_RT-596Z_I4LV_A/zh-cn_image_0000002658794575.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C3E06A77498F317FD1528DB0EA72DA65A088BE1467CEC06D001B6768F8A38A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ApVChT-_RT-596Z_I4LV_A/zh-cn_image_0000002658794575.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB19EED607FD3069402E525E6C48EF12F5C5061F5E80E890AC764A1FBD17D30B "点击放大")
 
 针对号码123/4567/8910，删除了7和8之间的空格，TextInput空格先被删除，之后value值刷新，展示：123/4567/8910，光标位于末尾。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/7izegssVQqaY-4LPlhiRcQ/zh-cn_image_0000002628555208.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F435DD4DDBDF84FF1C3381DDD125E98D0132D74395ADC16040ECE27EDC84BA98 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/7izegssVQqaY-4LPlhiRcQ/zh-cn_image_0000002628555208.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1115E22254395B3E995F369AC6340F4EA7F1EDC4FCA27E1A0F18A3A88387F11 "点击放大")
 
 预期效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/8AYIMXU1QvKvLeIH0Y2q9A/zh-cn_image_0000002658914529.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1459D90C6390ABB4349F237E0E644D79B0224ECFF1E677F46A0FCC1ADF304580 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/8AYIMXU1QvKvLeIH0Y2q9A/zh-cn_image_0000002658914529.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5883B79CB7F2A97CBCDB3EDB74D4F9A0A53968BCF4914EDF9595199CB74374 "点击放大")
 
 针对号码123/4567/8910，删除了7和8之间的空格，实际删除数字7，展示：123/4568/910，光标在数字6后面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/TKxtoqwMQ0q6tb3y2MDiTg/zh-cn_image_0000002628395304.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F97F97819D4DD3FD55176F16B1AD877DDDB9BEDC870EBCC7AA3CFA390DBC36C9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/TKxtoqwMQ0q6tb3y2MDiTg/zh-cn_image_0000002628395304.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D008AD55894DE34EEE4CB694BF714FF41787E76AA5CF130B92EC535C010C06 "点击放大")
 
 删除数字6，展示123/4578/910，光标位于数字5后面。
 

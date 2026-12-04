@@ -2,7 +2,7 @@
 
 **Q：如何在Swiper最后一项的尾部设置一个添加按钮，并自定义按钮的大小？效果预览：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/sRAlt7wYTpu2o80gUhgrbg/zh-cn_image_0000002793586631.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=415F320D85AB43F45DFE19C00083FAD533CB8524DE594D4DAE44A31CD851F91C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/sRAlt7wYTpu2o80gUhgrbg/zh-cn_image_0000002793586631.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5496D75D0BC15CA3A0D566838EF491F021CC411C511063453118394D5085817 "点击放大")
 
 **A** ：在外层使用Scroll组件，内部依次排列Swiper组件和添加按钮，设置Swiper优先滑动。当Swiper滑动到末尾时，继续滑动的为外层Scroll组件，显示出添加按钮。
 
@@ -178,7 +178,7 @@ struct StageDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Q0Zmqc7TTi-WGjykqPIYjg/zh-cn_image_0000002793507491.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=562FD9D8190A4EC29BF73E50D6365180B44036C2F85C06892832400C74CE5FC9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Q0Zmqc7TTi-WGjykqPIYjg/zh-cn_image_0000002793507491.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C51B80F11278D69551C7F33B0F7F21B260AF1027C97EB639628456FF49EDB0FF "点击放大")
 
 **Q：Swiper里嵌套不同的视频，滑动Swiper时（比如从第一个Item滑动到第二个Item），如何让之前的Item暂停视频播放？**
 
@@ -237,7 +237,7 @@ struct demoExample {
 
 **Q：使用Swiper组件的DotIndicator构建导航指示器，并将导航点底部相对于Swiper的位置属性bottom设置为0，该指示器无法完全贴底，具体演示如下：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/B_0wsaC0RjeUCYg4ZeYryw/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C4233D3AC671C52A6D9629FF2985A41B75BC2BAC3529C0F26A980350DAEC7B2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/B_0wsaC0RjeUCYg4ZeYryw/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B144D018C5D7B8C36A352D925AEC412DCCC5186E564BEF4850C0C7AED48B092 "点击放大")
 
 **上下左右存在留白，如何实现可以去除内边距的导航指示器效果？**
 
@@ -300,7 +300,7 @@ struct demoExample {
 
   方案二运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/hKwEB2pqSuy8IBZR9FxgdA/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A6AE4845A120629E2643FD9DC2252D3CCFC15C315B0E350A5918CF7DB74B7F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/hKwEB2pqSuy8IBZR9FxgdA/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2368AEEBD01A729D3A2A2751C09A3681722E25525E0EA61D8E308878C8501A2 "点击放大")
 
 
 * 方案三：采用API15中Indicator组件。Indicator组件采用的依旧是Swiper中的默认指示器样式，一样有32vp的交互高度限制，不过该组件将Swiper与指示器单独分割，可以通过Column组件单独封装指示器，再通过clip属性裁剪，控制Indicator组件高度，其它的与方案二类似采用Stack组件封装。 具体参考代码如下所示：
@@ -351,7 +351,7 @@ struct demoExample {
 
   方案三运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/jbXXHJTeQXieAShseiaUzg/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACFB2D4B21DE23188CE7668E23735239402DE8CF1632FA052A0252333C7706AF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/jbXXHJTeQXieAShseiaUzg/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F0B6C5E1E017FF068BCBE9B33783F4079F4593577BBEF86A29D4325BDB0B972 "点击放大")
   > 注意
   >
   > 若方案三指示器背景为透明，不使用clip裁剪也可。同时若背景颜色为透明，也可采用margin属性，设置底部为负值达成类似消除内边距的效果。
@@ -407,7 +407,7 @@ struct demoExample {
 
   效果如下：Swiper初始化显示最后一页内容，滑动Swiper会改变showIndex，改变showIndex也能滑动Swiper。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/w5MbMXBQRxu5iM_-AL5SNw/zh-cn_image_0000002764196330.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB55BB497B02B688600C634D3B027D80F1D5CF9CB4AEA943F024631CB43363BE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/w5MbMXBQRxu5iM_-AL5SNw/zh-cn_image_0000002764196330.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC864FB296C7856979151367F046E8AB2D4E4E5B4D10A916713837DBF887611 "点击放大")
 
 **Q：Swiper的index方法显示指定位置无滑动动画，期望和手动滑动动画一致。**
 

@@ -6,7 +6,7 @@ PC应用使用OffscreenCanvas离屏画布绘制鼠标路径，绘制路径不平
 
 问题效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/zPQBcRUaRsOlMo0hT6OmQw/zh-cn_image_0000002658801089.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B70D46E6A7C8467979BD1DC58F2EFF57F55B27009C0DF3A31247EC2198C8432 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/zPQBcRUaRsOlMo0hT6OmQw/zh-cn_image_0000002658801089.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=9023D999778A8215FFF10C406E183394E0C49F1155EBD41488400C1E4A9C160F "点击放大")
 
 问题代码如下：
 
@@ -167,15 +167,15 @@ struct Index {
 
 120Hz刷新率+离屏渲染：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/qbg8WBJ-S6GnNfSWolu0oQ/zh-cn_image_0000002628401816.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1568CAA61DD6A9D28B8F127F402B978AEAA3A694797ABD6A4E235E3C50352B5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/qbg8WBJ-S6GnNfSWolu0oQ/zh-cn_image_0000002628401816.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5A3B2AE92BAB6F30A3876E2C67E574DE3923A81D44F73EBB153BDDF3B34BDDE "点击放大")
 
 60Hz刷新率+在屏渲染：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/dySLBBFTT9C3v0sSTfV1Ug/zh-cn_image_0000002628561724.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D01EFB244576D0B27D6C373A7A7B96ABB476DB0549818B8B641BA5BE1E6176 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/dySLBBFTT9C3v0sSTfV1Ug/zh-cn_image_0000002628561724.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=5770A7CB9CE3D5552D6B03A1463F3527A9AB1B08C6295A4F130E0C47D79379B2 "点击放大")
 
 120Hz刷新率+在屏渲染：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uDCDM35oTVm_KtIDRBZTUg/zh-cn_image_0000002658921037.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B1FE4EC45F7F20B788955E774EDA2400CCDD65F1C56B8DB96EC26243F93F7C7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uDCDM35oTVm_KtIDRBZTUg/zh-cn_image_0000002658921037.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=080A8A18516E5149DB77A82B58ADFE74DCF0587032DD44E209F3FABB3F6D74BF "点击放大")
 
 ## 修改建议
 

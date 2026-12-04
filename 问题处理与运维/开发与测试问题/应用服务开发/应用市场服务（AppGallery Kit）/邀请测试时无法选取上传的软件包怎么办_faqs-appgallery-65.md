@@ -2,14 +2,14 @@
 
 ## 问题现象
 
-* 场景一，软件包已上传并通过检测，但在发布邀请测试时所有软件包选项均显示为灰色不可选状态。如下，已上传软件包： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/NMmQUIUxTD63HTKT5a9duw/zh-cn_image_0000002628554520.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=98241B8A3C19F3E94F70C6084F9E72C7C8416FD21781B9A77F30EDE4973FD659 "点击放大")
+* 场景一，软件包已上传并通过检测，但在发布邀请测试时所有软件包选项均显示为灰色不可选状态。如下，已上传软件包： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/NMmQUIUxTD63HTKT5a9duw/zh-cn_image_0000002628554520.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF4D87A6527F95483952E37FB31592378398C04E7D99ABB7682CF83965222442 "点击放大")
 
   版本选项全是灰色的，无法选取：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/DEOPFFgaSg6IoUkYiL_isg/zh-cn_image_0000002658913841.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B2C38AB50322B2370F2B469318F89C4370D2BEC4B6869BEDCDF0C896AADDE83 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/DEOPFFgaSg6IoUkYiL_isg/zh-cn_image_0000002658913841.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=1118B698419D943635ABA561E082F5631F6401E76373D5FD81FAA4E948B670AA "点击放大")
 * 场景二，在发布环节版本选取界面，选择的待发布软件包提示该状态为较低版本，不能选择使用。 问题截图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/BPhC8o2eTEOrhnYVLwFQOA/zh-cn_image_0000002658793899.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1EFB71DF3E77B2CB29403175362458679DB0773F438CA81B20CAE3AEA0416CB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/BPhC8o2eTEOrhnYVLwFQOA/zh-cn_image_0000002658793899.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CC8E70267433B50555E3BAAD6B9A8F0849AF6F5732B54AE0356DC3582243886 "点击放大")
 
 ## 解决方案
 

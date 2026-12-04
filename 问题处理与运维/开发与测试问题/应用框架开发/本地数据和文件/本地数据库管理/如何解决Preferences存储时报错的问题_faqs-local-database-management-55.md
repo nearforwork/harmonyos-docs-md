@@ -12,7 +12,7 @@ Parameter error.The type of value must be less then 16 * 1024 * 1024 bytes.
 
 Preferences的[运作机制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persistence-by-preferences#运作机制)如下图所示，用户程序通过ArkTS接口读写对应的数据文件。开发者可以将持久化文件的内容加载到Preferences实例，每个文件唯一对应到一个Preferences实例，系统会通过静态容器将该实例存储在内存中，直到主动从内存中移除该实例或者删除该文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/tiSLvy49Qwyhc2M5Z_F3hQ/zh-cn_image_0000002659258293.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=11586802CA8D8575850626D0E5B6C10157E385042C9732C53E5261990BAE81BB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/tiSLvy49Qwyhc2M5Z_F3hQ/zh-cn_image_0000002659258293.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=5397BD59AE0BD8B76C30CA83148374EB84B5D207A16F336161FBB747272EDDEE "点击放大")
 
 Preferences在使用过程中会存在以下[约束限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persistence-by-preferences#约束限制)：包括[通用限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persistence-by-preferences#首选项通用限制)、[XML模式约束限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persistence-by-preferences#xml模式约束限制)以及[GSKV模式约束限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persistence-by-preferences#gskv模式约束限制)。
 

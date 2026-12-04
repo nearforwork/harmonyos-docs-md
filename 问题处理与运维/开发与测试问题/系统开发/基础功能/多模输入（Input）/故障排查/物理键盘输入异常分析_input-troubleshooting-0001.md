@@ -18,7 +18,7 @@
 * [Input Kit（多模输入服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/input-kit)：为多种输入设备提供服务，如触控板、触摸屏、鼠标、键盘等。通过对这些输入设备上报驱动事件的归一化处理，确保不同输入设备与用户交互体验统一和流畅。相关API请参考[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/input-arkts)。
   1. [运作机制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/input-overview#运作机制)：多模输入能力作为系统为应用提供的一种基础服务，通过处理上报的输入设备驱动事件，完成输入事件管理、接收、预处理、分发，通过inner SDK与JSkit上报应用，具体运行机制如下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/EBcsVlIgRU-96Zn18F14SQ/zh-cn_image_0000002801612475.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5664A8A44048675112257F972F01C9A9191B9EDC850C68E2090206C5E8D9C8D "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ha-9jyl1QyCaHVnTlReDvg/zh-cn_image_0000002800411844.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DB1C5A5D3D89D0A3D63CE5775E8AFE09669DFFD73C597C1D2CC2203B0AB0A38 "点击放大")
   2. [输入设备开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/inputdevice-guidelines)：当用户需要输入文本时，输入法会根据当前是否插入了物理键盘来决定是否弹出虚拟键盘，开发者可以通过监听设备热插拔判断是否有物理键盘插入。 说明
      >
      > [事件拦截开发指导（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/interceptor-guidelines)：多模为应用提供了创建和删除按键、输入事件（鼠标、触摸和轴事件）拦截的能力。使用场景例如：云桌面应用需要拦截按键、鼠标、触摸和轴事件。
@@ -27,9 +27,9 @@
   2. [按键事件数据流](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interaction-development-guide-keyboard#按键事件数据流)：按键事件由外设键盘等设备触发，经驱动和多模处理转换后发送给当前获焦的窗口，窗口获取到事件后，会尝试分发三次事件。三次分发的优先顺序如下，一旦事件被消费，则跳过后续分发流程。
      1. 首先分发给ArkUI框架用于触发获焦组件绑定的onKeyPreIme回调和页面快捷键。
      2. 再向输入法分发，输入法会消费按键用作输入。
-     3. 再次将事件发给ArkUI框架，用于响应[onKeyEventDispatch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeyeventdispatch15)事件、获焦组件绑定的[onKeyEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeyevent)回调以及走焦。
+     3. 再次将事件发给ArkUI框架，用于响应[onKeyEventDispatch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeyeventdispatch15)事件、获焦组件绑定的[onKeyEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeyevent)回调以及走焦
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/FU6FhAw-RcuvxPtO5vh79A/zh-cn_image_0000002772372638.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=976384B003F40F2B4966FBE76130F436898A2A3E640B79A3E0B94345A864D225)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_mUqWr9nRfm43W9GU2jUJw/zh-cn_image_0000002800252324.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61A028DADA5C598E4A70DB95678B2FCA25B9F65B08F095B4B3A471140187083 "点击放大")
 
         当某输入框组件获焦，且打开了输入法，此时大部分按键事件均会被输入法消费。
 
@@ -40,9 +40,9 @@
      >
      > 当绑定方法的组件处于获焦状态下，外设键盘的按键事件会触发该方法，回调参数为[KeyEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#keyevent对象说明)，可由该参数得到当前按键事件的按键行为（[KeyType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#keytype)）、键码（[keyCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)）、按键英文名称（keyText）和事件来源设备类型（[KeySource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#keysource)）等信息。
 
-## 定位过程
+## 问题定位
 
-* 检查组件是否获焦：查看组件类型，搜索其对应API属性对于焦点的设置以及聚焦是否正确，如[defaultFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#defaultfocus9)和[requestFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-focuscontroller#requestfocus12)。
+* 检查组件是否获焦：查看组件类型，搜索其对应API属性对于焦点的设置以及聚焦是否正确，如[defaultFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#defaultfocus9)和[requestFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-focuscontroller#requestfocus12)
 * 检查按键事件分发是否正确：
   1. 搜索onKeyPreIme，查看用于触发获焦组件绑定的onKeyPreIme回调和页面快捷键设置是否正确。 说明
      >
@@ -70,6 +70,8 @@ Web组件获焦后消费了键盘事件，事件不会冒泡回传给ArkUI父组
 
 使用defaultFocus和requestFocus等方式，确保输入框组件在物理键盘输入时获得焦点，详情请参考[支持焦点处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event)。
 
+组件能否收到按键事件取决于其是否处于当前焦点链上：当前组件获得焦点时，可以收到按键事件；子组件获得焦点时，可以接收子组件未消费的冒泡按键事件；其他无关组件获得焦点时，收不到按键事件；应用处于后台时，不能通过onKeyEvent实现全局按键监听。可以将[focusable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#focusable)属性设置为true允许组件获焦，将[defaultFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#defaultfocus9)属性设置为true设置默认焦点，也可以通过焦点控制接口主动请求焦点。
+
 **场景二**：
 
 onKeyEvent、onKeyPreIme和onKeyEventDispatch的区别仅在于触发的时机，当绑定方法的组件处于获焦状态下，外设键盘的按键事件会触发上述方法，回调参数为[KeyEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#keyevent对象说明)。相关示例可以参考[onKeyEvent & onKeyPreIme](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-interaction-development-guide-keyboard#onkeyeventonkeypreime和onkeyeventdispatch)。
@@ -78,6 +80,46 @@ onKeyEvent、onKeyPreIme和onKeyEventDispatch的区别仅在于触发的时机�
 > onKeyEvent事件默认是冒泡的（stopPropagation方法可阻止冒泡，参考[示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#示例4使用stoppropagation阻止冒泡)）。
 >
 > 每个按键都有两次回调，分别对应KeyType.Down和KeyType.Up，表示按键被按下、然后抬起。
+
+从API Version 15开始，onKeyEvent回调支持返回boolean类型：返回true表示消费该按键事件，阻止其继续向父组件冒泡；返回false表示不消费该事件，允许其继续冒泡；也可以在回调中调用event.stopPropagation()显式阻止冒泡；回调无返回值且未阻止冒泡时，事件默认继续冒泡。API Version 15以下版本，可在回调中调用event.stopPropagation()阻止冒泡。不建议无条件返回true，否则可能影响方向键走焦、Tab键切换焦点等正常交互。
+
+以下示例在指定组件上响应回车键并阻止其向父组件冒泡，其他按键则继续向父组件传递：
+
+```ts
+import { KeyCode } from '@kit.InputKit';
+
+@Entry
+@Component
+struct Index {
+  build() {
+    Column() {
+      Text('按键监听区域')
+        .focusable(true)
+        .defaultFocus(true)
+        .onKeyEvent((event: KeyEvent): boolean => {
+          if (event.keyCode === KeyCode.KEYCODE_ENTER) {
+            if (event.type === KeyType.Down) {
+              console.info('回车键按下');
+            } else if (event.type === KeyType.Up) {
+              console.info('回车键抬起');
+            }
+         // 消费回车事件，阻止冒泡
+            return true;
+          }
+     // 其他按键继续传递
+          return false;
+        })
+    }
+    .onKeyEvent((event: KeyEvent) => {
+      console.info(`父组件收到按键: ${event.keyCode}`);
+    })
+  }
+}
+```
+
+回车键对应[KeyCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)中的KEYCODE_ENTER，方向键对应KEYCODE_DPAD_UP、KEYCODE_DPAD_DOWN、KEYCODE_DPAD_LEFT、KEYCODE_DPAD_RIGHT。对于长按产生的重复按键事件，需要根据业务需求进行防重处理。
+
+若需要在输入法处理之前拦截按键，可在获焦组件上绑定[onKeyPreIme](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeypreime12)并在回调中返回true，此时页面快捷键、输入法、onKeyEventDispatch和onKeyEvent均不再触发。电源键、音量键等由系统优先处理的实体按键，无法通过普通组件的onKeyEvent接收或拦截。
 
 **场景三**：
 

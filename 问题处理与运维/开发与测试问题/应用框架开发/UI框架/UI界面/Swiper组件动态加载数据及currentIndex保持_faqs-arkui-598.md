@@ -222,7 +222,7 @@ struct SwiperExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ghfmX4msRfm8M8l4Ht8L2A/zh-cn_image_0000002692946929.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA1F50188A6DB4E8516796408E4B1F489759516F43AD1399953F6F1E09F7855 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ghfmX4msRfm8M8l4Ht8L2A/zh-cn_image_0000002692946929.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F8BF898648692B95226DB6D2AF861BC7BC459010F8CDBDEBA4C3BC4B69783B8 "点击放大")
 
 另外，针对currentIndex跳变和算法增量更新场景，补充以下方案：
 

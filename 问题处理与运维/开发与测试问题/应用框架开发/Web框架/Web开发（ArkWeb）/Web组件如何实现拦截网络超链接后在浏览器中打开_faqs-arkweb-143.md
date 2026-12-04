@@ -6,7 +6,7 @@ Web中加载包含网络图片链接的HTML网页，如何实现点击网络图�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/i0llbsE-R1iOD1uM167sqw/zh-cn_image_0000002659258357.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEEA69687E9B8DCDAF81E5B6926F82D44EF3329C509344F535EA34463352DAF5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/i0llbsE-R1iOD1uM167sqw/zh-cn_image_0000002659258357.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=D622B5CCA12762C49C0905981FB5D70A402956031EFD65C053CAE320290AC316 "点击放大")
 
 ## 背景知识
 

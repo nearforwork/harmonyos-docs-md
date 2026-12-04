@@ -79,7 +79,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/DAWUzGp2R8mifnpgAVo96A/zh-cn_image_0000002658797921.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A55DD58BA206FBD00A05790F16AC3633EAD7AB4FEFDD935FF30CF746211033D6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/DAWUzGp2R8mifnpgAVo96A/zh-cn_image_0000002658797921.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC14C8FC7C425B2039F7D08110CFFB74DA70288C4E1878EFA4A73F130190545 "点击放大")
 
 
 * 文本所在的页面为H5页面： 修改H5页面文本的设置，限制块内显示行数为1，规定当文本溢出时显示省略符号来代表被修剪的文本，参考代码如下：
@@ -159,7 +159,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Uw4xHtwSTz2xnPd18U-vwQ/zh-cn_image_0000002628558550.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1A510CB130448CD74384E50784C46A6C7F62D902884C5540EEC54AE5DFB8B6C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Uw4xHtwSTz2xnPd18U-vwQ/zh-cn_image_0000002628558550.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CE9D7DCC4FAAC1D9DDD439A53C8C1F2605747F5382BD2BD6956D414AA49225 "点击放大")
 
 
 * 调整页面布局。通过缩小字体大小以及拓宽父组件容器等方式，确保文本在一行内显示。

@@ -4,7 +4,7 @@
 
 页面使用弹窗进行提示时，弹窗阴影过重，遮挡页面内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/waQluHU7TuyGlZZmVTptJw/zh-cn_image_0000002628558814.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE1E371F833871D83415C4FB6BDB66E6FEEA470F40388EA9848460973958DF5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/waQluHU7TuyGlZZmVTptJw/zh-cn_image_0000002628558814.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=127C9534DC6CB943CB76F57284A741F9A70A32C66BB8E7FBCCA11FE92C6169E7 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题页面，该弹窗组件为Popup组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VbSBAxRZRluRU9ulZ7JJ9g/zh-cn_image_0000002658918133.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEB291651D3B54D4D8A0CA58A8015F02F0A48B44186C3FAAB1F5C5B2DC3D8541 "点击放大")
+1. 使用DevEco Testing查看问题页面，该弹窗组件为Popup组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VbSBAxRZRluRU9ulZ7JJ9g/zh-cn_image_0000002658918133.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED1335E9437B6347FF6C4896380823C8C34F1F900BB72BB71E7EAA59378150A2 "点击放大")
 
 2. 查看该Popup组件的设置，shadow参数设置不合理，阴影半径radius过大，且阴影颜色color为纯黑色。
 
@@ -120,5 +120,5 @@ struct PopupDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/E_iVo4p1R2iSIlsqJ76KlA/zh-cn_image_0000002628398910.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=48370D4DA1684C27B8453E6A990636CA6C7FF5F47C53180C92CF4B4E839932B2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/E_iVo4p1R2iSIlsqJ76KlA/zh-cn_image_0000002628398910.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=78559D3642A5757A9D3E2AE2B9EDA9476EA43ACF4E4A79AD11BC5361823E343D "点击放大")
 

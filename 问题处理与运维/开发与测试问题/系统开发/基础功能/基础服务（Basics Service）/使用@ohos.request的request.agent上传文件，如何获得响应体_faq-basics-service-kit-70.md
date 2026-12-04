@@ -28,7 +28,7 @@
 
 既然onResponse的入参[HttpResponse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request#requestagenthttpresponse12)不含Body，查找文档确认在[onComplete](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request#oncompleted10)的回调入参[Progress](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request#requestagentprogress10)中是否有响应体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/9y_QdbzWSGe0aMaUNR6ySA/zh-cn_image_0000002628774288.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=88723AFF4A5552532F15C09877D4A9D779A319905DB0354BAA47A6BDFB03FD34 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/9y_QdbzWSGe0aMaUNR6ySA/zh-cn_image_0000002628774288.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=499B331B5F93BAA28A722148D47E494AEB0CF72CE97444C881892B72E68A478C "点击放大")
 
 确认Progress中有响应体。
 

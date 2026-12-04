@@ -152,7 +152,7 @@
 
    效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/j7tNPwJlQjaPB6wDOUhABA/zh-cn_image_0000002764286444.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=458AF51F821779943380CE0D76BF82C081D35A546516B6C5AA5DA5F142AD6083 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/j7tNPwJlQjaPB6wDOUhABA/zh-cn_image_0000002764286444.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFADFCFE39A83DBDB436623778385CA1C32CC5E8AC725CB6DC1935F4DB13F1F "点击放大")
 
 方案二：使用全局时间戳手动检测
 

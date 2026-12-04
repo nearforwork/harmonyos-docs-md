@@ -4,7 +4,7 @@
 
 构建HAP工程时，编译工具报错："error: unknown type name '_Bool'"，找不到_Bool类型错误，如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Y0g_I0rbRjm1rg2oDVq6LQ/zh-cn_image_0000002624475910.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=B98222391C008A6B303BF66859E996E08E03F7B2D8F3B707D5538D0E215D183A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Y0g_I0rbRjm1rg2oDVq6LQ/zh-cn_image_0000002624475910.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=43078160D974E228110AB020F331A4384BF83755A75186D199DA0F2F34FC930B "点击放大")
 
 **可能原因**
 

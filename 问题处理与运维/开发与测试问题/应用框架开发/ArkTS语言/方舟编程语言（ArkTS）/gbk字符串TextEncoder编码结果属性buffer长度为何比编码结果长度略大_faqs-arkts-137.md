@@ -6,7 +6,7 @@ TextEncoder编码字符串"你好abc"，格式是gbk，分别获取编码结果�
 
 TextEncoder编码结果属性buffer的长度比编码结果的长度略大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/a-mbqZjkSCmHAjYUoZgA1g/zh-cn_image_0000002654835193.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C29BE51A643FAC8E29AE4664849039591AF63AD4F88DF0A3F64F1CC583C4484 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/a-mbqZjkSCmHAjYUoZgA1g/zh-cn_image_0000002654835193.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=6775EF2A259ED5DBC4971D1D40F5796665C5AE5786ED859E6EC597D3248AB65B "点击放大")
 
 **原因解释**
 

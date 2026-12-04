@@ -56,7 +56,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/9EMjrq8iSD6DXV1AaF4Cxw/zh-cn_image_0000002698150521.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=311C88C221EEF8B2F74666066123411E1BFCA2A20AADE8BB2F3ED8594241E767 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/9EMjrq8iSD6DXV1AaF4Cxw/zh-cn_image_0000002698150521.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=66AEAADB472FA67A5654340FD6550B92EEAC867425383F15EEED2B41E8600ECE "点击放大")
 * 方案二：通过display.isCaptured方法主动获取屏幕状态，具体实现如下：
 
   ```ts
@@ -94,7 +94,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/2L48DrVwRmKaMDQIhzo5-A/zh-cn_image_0000002698150609.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFCA421DBBF8ECFA2BC210EE2D3F7F3587756E231FDE020F6C5A1CD6D3379525 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/2L48DrVwRmKaMDQIhzo5-A/zh-cn_image_0000002698150609.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=22EDF9083EF75C2043A5FA2CD76D405D675279E90B69FE4E6760AD57E18E0E78 "点击放大")
 * 方案三：在代码中同时添加window.on('screenshot')和录屏display.on('captureStatusChange')的监听，观察到截屏事件的执行总是发生在录屏事件之前，事件的触发顺序提供了一种方式来区分应用程序中的截屏与录屏动作。
   1. 在EntryAbility中通过window.on('screenshot')监听用户的截屏操作，并保存在AppStorage中，具体实现如下：
 
@@ -199,7 +199,7 @@
 
      效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/kh8hkA2yQpKM__MKZbr2Fg/zh-cn_image_0000002698230865.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DFA5B4D502122E18DAFF2F24275ECB268AA1517928194F4A352D8950222E5F "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/kh8hkA2yQpKM__MKZbr2Fg/zh-cn_image_0000002698230865.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F84912FF6D9479764E81CAF7C83F197FC46D95BC7970673E1CB8C10B2C390E9 "点击放大")
 
 ## 常见FAQ
 

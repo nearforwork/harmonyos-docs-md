@@ -11,7 +11,7 @@
 
 ## 问题定位
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/SMpz75hDTdiZO6DgTSwmbw/zh-cn_image_0000002658853203.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94575154407FB156B9E76FAECDEDFFD74469B54DE4E03E16C3C034CA4563E62 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/SMpz75hDTdiZO6DgTSwmbw/zh-cn_image_0000002658853203.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=454F5AEC150EDB60225335F0F5EE419A7C606A45FB35210E6C01CA68EE9899A2 "点击放大")
 
 日志显示THREAD_BLOCK_6S卡死由主线程调用getDataSync时锁阻塞引起，同时子线程在剪贴板服务阻塞4s，导致主线程无法响应。
 

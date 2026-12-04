@@ -8,7 +8,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/x_92uGjBSh2Xod-JUTwv7g/zh-cn_image_0000002793380211.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=49E7CBEEDB9C37071AB531CB18289E5AB90A11DB920EB2E40B4A321DA3BD086B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/x_92uGjBSh2Xod-JUTwv7g/zh-cn_image_0000002793380211.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD677804CA5B4E0E9731FBCEA0C08973EFB198C03E9DB250A37E510B0B63D16B "点击放大")
 
 问题代码示例参考如下：
 
@@ -236,5 +236,5 @@ struct tabTopScroll {
 
 解决后效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qibzkmbcRZmhu6RWRqLDHQ/zh-cn_image_0000002764141826.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC3536B77F1E182D41D3A498D5D72CC9C22012BBD0EE933E345D88C5996A5BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qibzkmbcRZmhu6RWRqLDHQ/zh-cn_image_0000002764141826.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C32468F9EC7E53E7FFF51EAEFB89084EF0593AE84D5FB4CF10DCF598489C60 "点击放大")
 

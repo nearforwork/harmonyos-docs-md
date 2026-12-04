@@ -28,7 +28,6 @@
 * **[编译构建CPU与内存占用过高问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0026)**   
 * **[build-profile.json5配置编译报错问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0027)**   
 * **[编译内存不足报错排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0028)**   
-* **[流水线搭建sdkmgr下载报错问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0029)**   
 * **[项目工程Native版本配置常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0030)**   
 * **[Native工程长度限制编译报错和告警问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0031)**   
 * **[HAP/HAR/HSP包编译常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0032)**   

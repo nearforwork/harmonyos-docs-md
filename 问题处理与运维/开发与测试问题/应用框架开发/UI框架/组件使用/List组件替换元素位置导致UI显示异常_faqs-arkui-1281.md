@@ -61,13 +61,13 @@ struct Index {
 
 实现类似于歌曲置顶操作，点击元素后，该元素从原位置消失但未正确显示在顶部，异常效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/UsDdpYgEQ6yMTXDruytE0Q/zh-cn_image_0000002658837239.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8E6F06047E11CA7EA7B5CC06C4EAB393EDE68ABA7D056B09A34D93CAEDE4029 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/UsDdpYgEQ6yMTXDruytE0Q/zh-cn_image_0000002658837239.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=B082B71A7F656E3EC133A43E3D8304AD14D5BEB5EDE4A82D82FE39A4957DD032 "点击放大")
 
 ## 效果预览
 
 实现效果，点击任意非首位元素，该元素即可实现置顶，其余元素顺次往下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1ZCAeqS6Rp-5yg7PwyXfbQ/zh-cn_image_0000002628597974.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4042DB637E924E6C857939805B17CA7914E29BCC6B88CCA2211F4D64BA4FA0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1ZCAeqS6Rp-5yg7PwyXfbQ/zh-cn_image_0000002628597974.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=085A612789FBAD6C3491CAA7742F6A868370BA90ACF7DBE0732278E63A91D3BF "点击放大")
 
 ## 背景知识
 

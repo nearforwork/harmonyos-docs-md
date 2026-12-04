@@ -4,7 +4,7 @@
 
 调整字体到最大尺寸后，文本两侧留白不一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/JSh_QqoHS8eyN7QRfplUsw/zh-cn_image_0000002658834709.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F8500FEC5B5A98D1747A3BDD3EE3077C4E36F90E43BA977B833BB1BB51F70F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/JSh_QqoHS8eyN7QRfplUsw/zh-cn_image_0000002658834709.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=41501005607D7E4A2FABCBE57EDD178E96FE5D37FDF4ACF9B2D66590D7CE376F "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，调整字体大小的组件为Slider组件，文本组件为Text组件，且组件内部因字体过大，文字右侧剩余空间不足以容纳文字，导致一侧留白。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/nCWsXnc3Se-LparqMqaEbQ/zh-cn_image_0000002628595454.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A19FD5C1EF71F37A285125867D2E42BB52F95414BA71BC25A46F1D37806CA8 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/UQv3yDw3REqSytSoXQrgMg/zh-cn_image_0000002628755350.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF833B67F10939D43786C3051DCF9E6BE48A9CE10FF7FA055F054F2F9017407 "点击放大")
+1. 使用DevEco Testing查看问题组件，调整字体大小的组件为Slider组件，文本组件为Text组件，且组件内部因字体过大，文字右侧剩余空间不足以容纳文字，导致一侧留白。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/nCWsXnc3Se-LparqMqaEbQ/zh-cn_image_0000002628595454.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=76827C6766E9AF0625D39AC84D99ED2A40E995FB0053561116C4368F30446C58 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/UQv3yDw3REqSytSoXQrgMg/zh-cn_image_0000002628755350.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=E30671F127E499A77C763B8BCA43D26A30D0E69DF0C0290E05314416C1DE8AB1 "点击放大")
 2. 查看Slider组件和Text组件的相关设置，Slider组件的字体尺寸最大值设置不合理，且Text组件未设置textAlign属性，文本内容默认左侧对齐。
 
    ```screen
@@ -238,7 +238,7 @@ Slider组件的字体尺寸最大值设置不合理，且Text组件未设置text
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/f2IKzb_TQZmj8EjopvQfBw/zh-cn_image_0000002658954671.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=499621256FFC80222B18179268610FA9F056C7F136F9AC34E9865A9F407DFF63 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/f2IKzb_TQZmj8EjopvQfBw/zh-cn_image_0000002658954671.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8257E4A3E692CC2748689481A6F7DE10A1D4413F83813E4823B264F7EDE3DDA "点击放大")
 * 方案二：设置文本内容两端对齐。
 
   ```screen
@@ -360,5 +360,5 @@ Slider组件的字体尺寸最大值设置不合理，且Text组件未设置text
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/GCMEp-TfTA-vVURqBUG68g/zh-cn_image_0000002658834713.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=20B4DBB1DD7605DAA0472A4E5C3BA1E63BED17E2FA7A170801B6A9A370430C8D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/GCMEp-TfTA-vVURqBUG68g/zh-cn_image_0000002658834713.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D848003F7DB118CFE2A1754F4512377C193268AC8EB29B60BEAD99825FAFF53 "点击放大")
 

@@ -49,7 +49,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/xvUH6DkCSxeFCVuGj7z85w/zh-cn_image_0000002628765242.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E1A4E78C90FC45728D733C29190F275A3F874DA1AA00197DB4EEF02C523EF4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/xvUH6DkCSxeFCVuGj7z85w/zh-cn_image_0000002628765242.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=64BF64CB70600CDDE6CAF35A4C6734405D10B90EA799DE1239D2447660F24357 "点击放大")
 * **方案二** ：使用stack层叠布局，最下层初始页面设置弹窗按钮，中层和上层设置visibility属性，控制组件的显隐。点击按钮，显示中层的蒙层和上层的弹窗页面，实现弹窗不避让软键盘。
 
   ```ts
@@ -172,5 +172,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TJR6N1iAQH2z3s6R7Xc2Sg/zh-cn_image_0000002658964563.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0ACC51258A96E8D305AEFAF2F5BA355F25228CD5651F3174AFC8869374C79BF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TJR6N1iAQH2z3s6R7Xc2Sg/zh-cn_image_0000002658964563.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=F81614F06DAEB1640D3C4035DB1772483DD17879183182E85CA5FDBBECB70EDA "点击放大")
 

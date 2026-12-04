@@ -8,7 +8,7 @@
 
 **A**：配置模拟器内存为4GB并使用一段时间后，在活动监视器中可能发现模拟器进程占用的内存超过6GB（如下图所示）。请注意，图中的6.49GB不代表模拟器进程实际使用的物理内存（即Dirty内存），而是指其占用的phys_footprint内存。在Mac系统中，针对虚拟化平台（如模拟器），phys_footprint内存通常远高于Dirty内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/pIa3DnlKT0CxXdfkCwr8kg/zh-cn_image_0000002799528877.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=48CCEF2526AE7B2AF0F33F6CDC3BF2C1F61E124E8CCA7E51DF198A71A8F4C1DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/pIa3DnlKT0CxXdfkCwr8kg/zh-cn_image_0000002799528877.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D2748EF882B1045FAEDE45879FFD48126024D526448171981035FFC5912F4C4 "点击放大")
 
 想要查看模拟器的Dirty内存，首先打开活动监视器，查看Emulator的进程号（PID）。然后通过 footprint -vmObjectDirty 进程号 命令可以查看Dirty内存大小。
 
@@ -17,16 +17,16 @@
 **A**：解决措施如下：
 
 1. 请确保模拟器的[使用环境](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-requirements)符合要求。
-2. 如果CPU支持虚拟化，打开控制面板 > 程序 > 程序与功能 > 启动或关闭Windows功能（对于Windows 11系统，需打开系统 > 可选功能，在相关设置中点击更多Windows功能），找到并勾选"Hyper-V"、"Windows虚拟机监控程序平台"和"虚拟机平台"，点击确定并重启电脑。若勾选后启动模拟器仍提示错误，需以管理员权限打开命令行窗口，执行 `bcdedit /set hypervisorlaunchtype auto`，然后重启电脑。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/N8axTWehTlWLkzsLcMahJg/zh-cn_image_0000002799409869.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CDE229E704780B7FBF2F4A586690893D795404301E8915FF6AA4CFFC7644F21)
+2. 如果CPU支持虚拟化，打开控制面板 > 程序 > 程序与功能 > 启动或关闭Windows功能（对于Windows 11系统，需打开系统 > 可选功能，在相关设置中点击更多Windows功能），找到并勾选"Hyper-V"、"Windows虚拟机监控程序平台"和"虚拟机平台"，点击确定并重启电脑。若勾选后启动模拟器仍提示错误，需以管理员权限打开命令行窗口，执行 `bcdedit /set hypervisorlaunchtype auto`，然后重启电脑。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/N8axTWehTlWLkzsLcMahJg/zh-cn_image_0000002799409869.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE4DA493EC919B75B524F8D674C8EFC4659458C3E73A7D0E163B2000F7D5F2CB)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pqeXjCYlSySwpbUynI78kw/zh-cn_image_0000002770128980.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=255F6865D9EE17DE4FEA4A70D63C9979A1F185AEFD5DBFCCC2D85D757555C604)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pqeXjCYlSySwpbUynI78kw/zh-cn_image_0000002770128980.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=71969B8F11E6F8BDDBFA353F90A32F300B03198DD7A8FF79138E742394F34AC6)
 3. 若勾选后启动模拟器仍然提示该错误，需要以管理员权限打开命令行窗口执行以下命令，并重启电脑。
 
    ```screen
    bcdedit /set hypervisorlaunchtype auto
    ```
 
-4. 如果上述步骤无法解决问题，打开任务管理器，切换到"性能"选项卡。如果显示虚拟化已禁用或未开启，说明BIOS中虚拟化功能未开启。请根据计算机主板型号，进入 BIOS 设置界面，开启虚拟化功能。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/8lqeGbiwSym9OwlcMidVpg/zh-cn_image_0000002799529851.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC79C4E864BD7FB95F32DD365CE09B3F4BB8E20E080F09ADAC11D9D6D317C7F2 "点击放大")
+4. 如果上述步骤无法解决问题，打开任务管理器，切换到"性能"选项卡。如果显示虚拟化已禁用或未开启，说明BIOS中虚拟化功能未开启。请根据计算机主板型号，进入 BIOS 设置界面，开启虚拟化功能。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/8lqeGbiwSym9OwlcMidVpg/zh-cn_image_0000002799529851.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=422D2A4651FDBE5C0F8112AB00D74C2DD84677A2F025BA9AB458F0110A8B04F6 "点击放大")
 
 如果安装和开启Hyper-V的过程遇到其他问题，请根据系统版本查阅相关文档。更多关于Hyper-V安装请参考[安装 Hyper-V](https://learn.microsoft.com/zh-cn/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v?f=255&MSPPError=-2147217396)，[Windows 和 Windows Server 上的 Hyper-V 的系统要求](https://learn.microsoft.com/zh-cn/virtualization/hyper-v-on-windows/reference/hyper-v-requirements)。
 
@@ -34,7 +34,7 @@
 
 **A**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/cjipQ_BuTrqHmJ_TA252RQ/zh-cn_image_0000002770128998.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=945B6301F10DCAC60FDA992FFB5F96F4635DD7AB2C0FFABFBF404A0BB3A32AA4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/cjipQ_BuTrqHmJ_TA252RQ/zh-cn_image_0000002770128998.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=402C7FF261A799ADF55674C07BE2AABC0AAC8EBF7FD45207DD852F04A9B14F72 "点击放大")
 
 请通过以下两种方式解决：
 
@@ -48,5 +48,5 @@
 请尝试以下两种方法解决。
 
 * 方式一：及时删除本地模拟器中不再使用的文件。可以通过hdc shell [COMMAND]命令删除相关文件，更多关于hdc命令使用指导请参考[hdc](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdc)。
-* 方式二：删除本地模拟器，然后重新创建。如果使用本地模拟器推送大文件或应用，建议在创建时适当增加模拟器的内部存储空间。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/whJhI-DEQESVXOvPt2D5jg/zh-cn_image_0000002770289946.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D8E5B019964AC76BF3007B3EC035D5BDF44E26CA06ED9CD43CAD1C6E5A4687A "点击放大")
+* 方式二：删除本地模拟器，然后重新创建。如果使用本地模拟器推送大文件或应用，建议在创建时适当增加模拟器的内部存储空间。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/whJhI-DEQESVXOvPt2D5jg/zh-cn_image_0000002770289946.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1290AADA9D7E361F44B8EC733B1215DBE179B2DDB332FC49212ED76FC6A63849 "点击放大")
 

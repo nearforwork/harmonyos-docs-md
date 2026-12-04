@@ -89,7 +89,7 @@
 
 2. 将生成的.so文件（相对路径：build/default/intermediates/cmake/default/obj）移动到libs目录。 移动完成后，目录结构如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/_f58GW3_SHGbRs6f2hUVKg/zh-cn_image_0000002802119557.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F7985453D41751B83FA968A20D0FF23E0D3ABA337B0E2DC7D335CF2EDEDF4AA "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/_f58GW3_SHGbRs6f2hUVKg/zh-cn_image_0000002802119557.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E199E2849B75C7FE599DF5D22C11A026CE7555DA36EC19FFE5C603BEC6E5F3 "点击放大")
 3. 修改CMakeLists.txt文件，将编译生成的.so文件引入到工程中。
 
    ```cmake

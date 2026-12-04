@@ -61,7 +61,7 @@ TextInput组件的[showUnit](https://developer.huawei.com/consumer/cn/doc/harmon
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/G7z3yFtjRR6qN0ENgd7qug/zh-cn_image_0000002628602038.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DBE348DD2F4C130112F2C096EB3C1562825A5448F98EAD158183D74C158BED "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/G7z3yFtjRR6qN0ENgd7qug/zh-cn_image_0000002628602038.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA72E90A7ECE0B0D9F8EE11AB6A9102C9066B9968B3D8A46ED8282D296F2766 "点击放大")
 * **方案二** ：组合使用Stack组件和margin属性自定义实现，示例代码：
 
   ```screen
@@ -132,5 +132,5 @@ TextInput组件的[showUnit](https://developer.huawei.com/consumer/cn/doc/harmon
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6fMn-o-hTW2RpmP2ZDbl6Q/zh-cn_image_0000002628761924.png?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B42FB4F4FA12BFECF0A1BC9FC1A7402FC560B10A2E16CEEB35D6A8B965EBBA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6fMn-o-hTW2RpmP2ZDbl6Q/zh-cn_image_0000002628761924.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=432BEF5755A10D47E91E8AADA7BA04335D97CDAD91CE36B8B294F4BDC64CD5EA "点击放大")
 

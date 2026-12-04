@@ -6,7 +6,7 @@ RichEditor组件使用控制器方法RichEditorStyledStringController.setStyledS
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/bnuWDYpYRH6Ghc1PTinRog/zh-cn_image_0000002628561580.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=0825609665924BC560E5132DB1E63505DBC988EB3EF85125EBF3257718370487 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/bnuWDYpYRH6Ghc1PTinRog/zh-cn_image_0000002628561580.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A33441D6CE8079B83BC8A13575A0ADBF4B2540F36EE68361D68278DD23FA68 "点击放大")
 
 ## 背景知识
 

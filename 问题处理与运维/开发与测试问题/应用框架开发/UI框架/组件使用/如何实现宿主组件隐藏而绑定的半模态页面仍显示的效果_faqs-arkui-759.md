@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/b5ixSiV0TnqnVA7QxDxF8w/zh-cn_image_0000002628395792.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93E7C65D5E51379491D4AFD84966A75A78AFE96F726E5CA83A54F680268AC43 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/b5ixSiV0TnqnVA7QxDxF8w/zh-cn_image_0000002628395792.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B848D929C713B3DE0E120CAF3908DB1B83703FA3C44F4352B1B5805D635C61 "点击放大")
 
 问题代码示例参考如下：
 
@@ -52,7 +52,7 @@ struct Index {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Q59PRAubQ42YHO5Dl-K4KQ/zh-cn_image_0000002658795059.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9E39ABFF1D593A0BA50B6691CD728F0F55EEE3EF1776E8FEAB935D6C9F7D869 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Q59PRAubQ42YHO5Dl-K4KQ/zh-cn_image_0000002658795059.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=540FD77511B1EEC63A0E5382D5FFBABB4CA83F25F9EFF14A04B3E6A26503E561 "点击放大")
 
 ## 背景知识
 

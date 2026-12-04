@@ -98,7 +98,7 @@ struct TextExample {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/us-9_BOeRBGJTORLlXBFvA/zh-cn_image_0000002628407342.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FEB7829EF5E6791FE341327BC4410A7EE5B7A30EF1B14974EA7A0450C7EDDE1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/us-9_BOeRBGJTORLlXBFvA/zh-cn_image_0000002628407342.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F3F3B3BB36AAD90AD4359C12FA51255ECE83B071843CD7FA72139A33336EFB "点击放大")
 
 ## 常见FAQ
 

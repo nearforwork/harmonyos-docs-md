@@ -2,7 +2,7 @@
 
 **Q：如何在HarmonyOS中实现面包屑导航的效果，具体演示如下：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/3LfwWFndRwm-GjVrwOK3SA/zh-cn_image_0000002772839722.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B0AEF304F4DF1A68FFDF604C9A999864F75D447FC91849A61E686186D1D4DE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/3LfwWFndRwm-GjVrwOK3SA/zh-cn_image_0000002772839722.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE0A743CE0CD6AB7705008878DD1B84203443BE419F205A70EBBB4AF17E83CC "点击放大")
 
 **A**：实现面包屑导航效果的步骤如下：
 
@@ -302,5 +302,5 @@ struct BreadcrumbTab {
 
 运行效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nP1w2jYCTUiuCsj5DIOPBA/zh-cn_image_0000002772679748.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C38CC15C21E8D082295755CD5BD17F34C8DFACE88B5B6E21953C07CFDD4465 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nP1w2jYCTUiuCsj5DIOPBA/zh-cn_image_0000002772679748.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DB6C07B52E1F5313BF2C2A542D4A3E1A550045B68BA6CC261910BB01A93A7A "点击放大")
 

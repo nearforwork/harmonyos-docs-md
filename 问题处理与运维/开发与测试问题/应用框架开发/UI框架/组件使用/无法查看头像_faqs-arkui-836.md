@@ -13,7 +13,7 @@
 
 通过DevEco Testing工具的实用工具下的UIViewer，获取页面的DOM树，找到图片所在节点，排查clickable属性是否为true。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Xxp2ozPxRKqw96CQJ16mQw/zh-cn_image_0000002658917671.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D686C1200356E605DCE27D9CDAE710D11378E5C4072F954E00318AEA1995E9B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Xxp2ozPxRKqw96CQJ16mQw/zh-cn_image_0000002658917671.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B5FE93C44469BCF84939721BF678F83ED79B29DF5DF535035CEA0B8080FFB03 "点击放大")
 
 ## 分析结论
 

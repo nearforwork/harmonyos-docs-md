@@ -20,7 +20,7 @@
   2. 再向输入法分发，输入法会消费按键用作输入。
   3. 再次将事件发给ArkUI框架，用于响应系统默认Key事件（例如走焦）以及获焦组件绑定的[onKeyEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeyevent)回调。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/djITGA1XSuG9JvlJc8l2ew/zh-cn_image_0000002628820890.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3431CC919D23177C871A7827C872EE26EC8ABFF852325E83477D99ACB6111C91 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/djITGA1XSuG9JvlJc8l2ew/zh-cn_image_0000002628820890.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1104910AFE19018941FE231A7508F6B72B6FA9553853FCF3FC9E82D4865F0B89 "点击放大")
 
 ## 问题定位
 

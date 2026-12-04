@@ -4,7 +4,7 @@
 
 用户侧滑退出应用后，此时应用进入到后台。当用户再次访问该应用时，系统会显示一个提示用户是否退出登录的对话框：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wUEtPZS-S86NcIUYRI9etQ/zh-cn_image_0000002658797927.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7C32156E4CB8F6BF0599CDC8A4EC381F9D74FF80D6BA319876FD23BC6243140 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wUEtPZS-S86NcIUYRI9etQ/zh-cn_image_0000002658797927.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=207C7407F7E49835555C01716A803B41B85044C2CE5572C3C8D6FE8B1FFDFBF0 "点击放大")
 
 ## 背景知识
 

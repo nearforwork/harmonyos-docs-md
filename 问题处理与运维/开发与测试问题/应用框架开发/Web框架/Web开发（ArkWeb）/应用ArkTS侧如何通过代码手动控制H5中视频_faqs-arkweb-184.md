@@ -95,7 +95,7 @@ H5网页集成到应用中，需要通过ArkTS控制H5中video视频播放暂停
 
 Q：ArkTS侧如何设置H5中视频的播放控件不显示？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/IqnQh9wfQ6ui1vgf-W6Kqg/zh-cn_image_0000002628899170.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7950A3BF9C72C463481574E77BBB3B85C8FF0E611E7FA9E8B24C75969C70784)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/IqnQh9wfQ6ui1vgf-W6Kqg/zh-cn_image_0000002628899170.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C37DF7AA1C719F276B32AE9C5A31426061BDCE0B095DF2F0CCDFA1EEBAC427F)
 
 A：video的播放控件由controls属性进行控制，网页加载完成后，设置controls属性为false，播放控件就不会显示。示例代码：
 

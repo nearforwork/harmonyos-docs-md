@@ -4,11 +4,11 @@
 
 场景一：全屏显示图片时，未放大图片也可拖动图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/2GuYNKQdQhOLUsgt6pHTjQ/zh-cn_image_0000002628609858.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79334FE5AE6A6F5AA43F4B81657BFC9B9B07143BED97A9BA7C3EBA1D59C3839 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/2GuYNKQdQhOLUsgt6pHTjQ/zh-cn_image_0000002628609858.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F5B7DF656584AC7D86474835360FBE07BEB26BE3DA7564E79FE053930CAF9A1 "点击放大")
 
 场景二：图片全屏显示后拖动图片到其他位置，停止拖动后图片无法回到原来位置，页面布局异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JoJC9zu2TY6fv-o2n5NN1w/zh-cn_image_0000002628769752.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A26D93078DFA037AC16D2DAD96B3EE0427A4552BA484330D6C8802D8877F07A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JoJC9zu2TY6fv-o2n5NN1w/zh-cn_image_0000002628769752.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A61481644BC142D23778996DD626CA149CA8BE7ED5A779F6A7F0741A3904B8 "点击放大")
 
 ## 背景知识
 
@@ -22,7 +22,7 @@
 
 场景一：
 
-1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/aVu4H_z3RhO01Xh2G4Miww/zh-cn_image_0000002658969073.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4E7694CC0C90A1524AE92DF7E8219D12475470678D957C1B8CE062F42B0D36 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/aVu4H_z3RhO01Xh2G4Miww/zh-cn_image_0000002658969073.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBC11B6E268F2B4575EA4B668884FB581B880A5C1FB7755B1C0DA0A70210B093 "点击放大")
 
 2. 查看Image组件的设置，该组件绑定了PinchGesture和PanGesture，实现图片放大缩小和图片移动功能，且没有对图片未放大时的交互做限制，未放大时也能移动。正常情况下应用能够放大图片并移动图片查看细节。
 
@@ -68,7 +68,7 @@
 
 场景二：
 
-1. 使用DevEco Testing查看问题组件，该问题组件为Image组件。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rdNa6mlATfu4oxrHJLzJiA/zh-cn_image_0000002658849121.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94AEBA14494E642397410090A61C26531020B44498388A1CD09B62CABA3D579 "点击放大")
+1. 使用DevEco Testing查看问题组件，该问题组件为Image组件。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rdNa6mlATfu4oxrHJLzJiA/zh-cn_image_0000002658849121.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=81CE28BA873EF64F5A74631E4D2C5A70BEC756BCF126D570CD20A3C0CA7C8240 "点击放大")
 2. 查看该Image组件的设置，Image组件通过PanGesture响应滑动手势事件，并通过translate实现平移功能。然而组件在onActionEnd中设置了滑动结束后更新图片位置，导致图片后无法回到原来位置。
 
    ```typescript
@@ -331,7 +331,7 @@ export struct SituationOne_PageMain {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/zbd0nIQJQnmqw1uYfSLyBg/zh-cn_image_0000002628609860.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=39257CAA32FF987D1271757B481B1D7A6D3316FC4236D7BA03441D36DA0B3270 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/zbd0nIQJQnmqw1uYfSLyBg/zh-cn_image_0000002628609860.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2534513B499C268F9061760478C0D26A1DDB94B8FB3558DFFF32F37510115236 "点击放大")
 
 * 场景二： 在onActionEnd中设置滑动结束后回到原来位置。
 
@@ -542,7 +542,7 @@ export struct SituationTwo_PageMain {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/OhrGQM76TTeNSWERmES6Aw/zh-cn_image_0000002628769756.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8970A737E9620B7288C136E9F9AE1338F612EB9494DBBC03E0AD0664F701C1D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/OhrGQM76TTeNSWERmES6Aw/zh-cn_image_0000002628769756.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2498C5DE827464A83F6856F839EA9C5320C024BEC4108149A3E2FC944AECA0 "点击放大")
 
 * src/main/module.json5文件中需添加"routerMap": "$profile:router_map"，且需添加如下所示的src/main/resources/base/profile/router_map.json文件。SituationOne_PageMain和SituationOne_Dialog为场景一的内容，SituationTwo_PageMain和SituationTwo_Dialog为场景二的内容。
 

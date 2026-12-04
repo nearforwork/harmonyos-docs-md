@@ -7,10 +7,10 @@
 * 方式一：通过hdc命令安装到测试机。
   1. 下载[Command Line Tools](https://developer.huawei.com/consumer/cn/download/command-line-tools-for-hmos)。该命令行工具集合了HarmonyOS应用开发所用到的系列工具，包括代码检查codelinter、三方库的包管理Ohpm、命令行解析hstack、编译构建hvigorw。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/biRKT-YeSUCX3tzoIei7Iw/zh-cn_image_0000002765752034.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2DD42394F7FD66CC5D5F30DF12D609D59F182B8311F70FF3D021AE72CAB53E0 "点击放大")
-  2. 配置环境变量：下载后的压缩包放到D盘，解压后获得文件夹D:\CommandLine-Tools-windows-x64-5.1.0.828SP1\Command-Line-Tools\SDK\default\OpenHarmony\toolchains，右击此电脑-属性-高级系统设置，把该路径添加到环境变量里，cmd窗口输入where hdc检查是否配置成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/r_4ZeWm6Qwe7-O4kycgNeg/zh-cn_image_0000002765592114.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=A93105F35B726A0EC03BE014A2951E43F0CF17EBF40500F61FED7BEEE683BC5E "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/YvPJodpvT5yDfYbJS6gWCg/zh-cn_image_0000002765592116.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A14044F3889189FC5313A37E7B96663F4CC5D11BE3BDEFE91BE3F0BD4484D7 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/biRKT-YeSUCX3tzoIei7Iw/zh-cn_image_0000002765752034.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D6AEBA2DFCE66ECEE30EBB64817645B73EB2F02FB35A2986D9FCBF177717AF6 "点击放大")
+  2. 配置环境变量：下载后的压缩包放到D盘，解压后获得文件夹D:\CommandLine-Tools-windows-x64-5.1.0.828SP1\Command-Line-Tools\SDK\default\OpenHarmony\toolchains，右击此电脑-属性-高级系统设置，把该路径添加到环境变量里，cmd窗口输入where hdc检查是否配置成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/r_4ZeWm6Qwe7-O4kycgNeg/zh-cn_image_0000002765592114.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=04979F5DBF92690C98B39150A5AE714124B18769BF2ACBBA5F4EF08F3AE50712 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/YvPJodpvT5yDfYbJS6gWCg/zh-cn_image_0000002765592116.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE0A2503D2A9A92A76B2DFE21C19E900589A2EAE8940BCDD958408BDE0E2EC7 "点击放大")
 
-  3. 使用hdc命令安装测试包：测试机进入手机系统设置菜单-关于手机，多次点击版本号启用开发者模式，然后进入系统设置菜单-系统-开发者选项，打开USB调试模式，并通过USB将手机连接到电脑，通过cmd使用命令hdc install <测试包路径>来安装hap包。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WB6pAEArRE2Zv-hGlXbnvw/zh-cn_image_0000002795030821.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=2230197C45F3D904E69DF09C5731DA830963C6E6B5F0BD1347D2598AD7D6C44A "点击放大")
+  3. 使用hdc命令安装测试包：测试机进入手机系统设置菜单-关于手机，多次点击版本号启用开发者模式，然后进入系统设置菜单-系统-开发者选项，打开USB调试模式，并通过USB将手机连接到电脑，通过cmd使用命令hdc install <测试包路径>来安装hap包。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WB6pAEArRE2Zv-hGlXbnvw/zh-cn_image_0000002795030821.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=078D8CA6E3474CDF4DEAEC6710E517D02564C106E0A70BFA963FDF3382D1E988 "点击放大")
 
 
 * 方式二：通过IDE安装到测试机。
@@ -18,20 +18,20 @@
   2. 测试机开启开发者模式，采用[USB连接方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-device#section171436512424)或者[使用无线调试连接方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-device#section9315596477)。
   3. 在DevEco Studio中选择真机，Project Structure（项目结构）-Signing Configs（签名配置）-勾选Automatically generate signature(自动签名)-点击OK完成自动签名，点击"Run"或"Debug"按钮，DevEco Studio自动将hap文件安装到测试机上。具体请参考[使用本地真机运行应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-device)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2dDEjDbpRVulTYM9QaRxiw/zh-cn_image_0000002765752352.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDC5EA769DC9F28C93667DE6388AA72FCA13EE13E77519881FA79BC2C00794BB "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2dDEjDbpRVulTYM9QaRxiw/zh-cn_image_0000002765752352.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=04E4220CCEA298A76F26D7AA44870B04C5F680293A8A60733A07FE4D94CF9299 "点击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/N92tdPdDT0aUebEvqmqS6g/zh-cn_image_0000002795150911.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E5BFAB10EF81D321C7D0F7FC361A02E4253B3A0FAD5095A142C06D3A5C10997 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/TnQjCJyyQiGHeWa4lhgQ2w/zh-cn_image_0000002795150915.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=106907BBF1C33976A051087E8E5E5B6252DB900661E937A2D83217DF19A33285 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/N92tdPdDT0aUebEvqmqS6g/zh-cn_image_0000002795150911.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A44F2B16AFCCD2CF92D5A4E941921BF7278303258407FFAC3E01CF4C624AF2 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/TnQjCJyyQiGHeWa4lhgQ2w/zh-cn_image_0000002795150915.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ABEE49C59DA67E9EC3BD0D79AA1469E51B64595CABE0AE042462E94CACFB956 "点击放大")
 
 
 * 方式三：通过[DevEco Testing](https://developer.huawei.com/consumer/cn/download/deveco-testing)工具安装到测试机。
 
   测试机开启开发者模式，打开USB调试模式，并通过USB将手机连接到电脑，点击DevEco Testing工具左侧实用工具-设备投屏-开始投屏，点击安装应用，选择安装包路径，点击确定按钮进行安装，安装后可通过执行日志查看安装信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/GPWIiNy_QoO_ECs9RTSYXQ/zh-cn_image_0000002765753226.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5EB554D4793BF5D0B32A53E9A05E005479A498D5BC3A487DC83638D39E8D9B9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/GPWIiNy_QoO_ECs9RTSYXQ/zh-cn_image_0000002765753226.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C192A4D9022F16E256AB9F451A0F71747BD3899875F24A3662FC9077ED2C65A "点击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/f2Tq5c-3RXOvx6XbtvVRrQ/zh-cn_image_0000002765753228.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=A981BE6F7359773640DA3697C6046CCB4B91CD6C861E2A1DA27F16EFC56F95EC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/f2Tq5c-3RXOvx6XbtvVRrQ/zh-cn_image_0000002765753228.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD8422912DE4D5F5251E2DE79C0AD207215AD0082E6784326B0442B1EA24872 "点击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/FPtAKCc4TEKLsYVf7cAF5Q/zh-cn_image_0000002795151789.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=330743AAAE565487F10A843FE215A9138C293067E04735207C8B6BD6F7053A2B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/FPtAKCc4TEKLsYVf7cAF5Q/zh-cn_image_0000002795151789.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=852A663D3BB111A51BF561C0DB35E2A6B63DFA6B152630A5E6123AA71A2075D0 "点击放大")
 * 方式四：通过[邀请测试和公开测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-harmonyos-testapp-0000001873653977)安装到测试机。
 
   通过HarmonyOS 开发者中心，在应用正式版本发布之前，可以挑选特定的用户群组来测试HarmonyOS应用/元服务，或向AppGallery用户公开发布测试版本。
@@ -46,16 +46,16 @@ Wearable设备调试：
 
 1. 将Wearable设备和PC连接到同一WLAN网络。 在设置>系统>开发者选项中，打开"无线调试"或"通过WLAN调试"（Wearable设备）开关，并获取设备端的IP地址和端口号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/2RjFhS8wSSSZtRQ_YQMe9Q/zh-cn_image_0000002795155791.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A47736724962D1A288DBE314E3DDAED279D858E4970EA46C0ABFBF783B8B41D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/2RjFhS8wSSSZtRQ_YQMe9Q/zh-cn_image_0000002795155791.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DBC9C58A5178F2FECBDD08283981764E74CC91B3CA99B19278027D086C59053 "点击放大")
 2. 连接设备，有两种方式。 2.1 在DevEco Studio菜单栏中，单击Tools > IP Connection，输入连接设备的IP地址和端口号，单击，连接正常后，设备状态为online。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/rxny1l4LRAWvKlQZfJ67lA/zh-cn_image_0000002765597306.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C0F92CC4383B5D40DB8BE4B9B3543825F26DCC371D68D86EE7ECB09B3D2805 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/rxny1l4LRAWvKlQZfJ67lA/zh-cn_image_0000002765597306.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=768F8C98906773DB59E40AB759ECF408CACD3CADEB35E64CF8862872DF0C18C6 "点击放大")
 
    2.2 执行hdc命令，关于hdc工具的使用指导请参考[hdc](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdc)。
 
    hdc tconn设备IP地址:端口号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/fyDJgCuUQca4ADc-lMQPgQ/zh-cn_image_0000002795036011.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9FB7D6A478529B95BE66B1E6C1F4FF9097FF53E3D887EDA3D1BEB65F205C59)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/fyDJgCuUQca4ADc-lMQPgQ/zh-cn_image_0000002795036011.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9268A6C5365E65DBA279A104AC8F1CDB32BD027BBF4C92E62145EFF029C4FF68)
 
    在菜单栏中，单击Run>Run'模块名称'或使用默认快捷键Shift+F10（macOS为Control+R）运行应用/元服务。
 3. DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
@@ -71,19 +71,19 @@ Lite wearable设备调试：
 具体步骤：
 
 1. 使用USB连接线将手机和电脑进行连接，确保连接状态是正常的。
-2. 手机与电脑使用USB连接时，在手机上选择传输文件连接方式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/MX73Rf-ETieOrmuwoC3doA/zh-cn_image_0000002765757618.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=96FBF9D7810D8AB0663F940C03166B35A218B5615715BB5867CF0BFE9BCBBBE1 "点击放大")
+2. 手机与电脑使用USB连接时，在手机上选择传输文件连接方式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/MX73Rf-ETieOrmuwoC3doA/zh-cn_image_0000002765757618.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E382403BAD578CF66A59296B73ABB4BB286E845C64F5D38529EA294CA2A9717 "点击放大")
 
-3. 在工程目录中的Build > outputs >hap中选择生成的HAP，通过手工拷贝的方式将HAP拷贝至手机中的"/sdcard/haps/"目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/nvVc858oT5ad3Bk3734HHA/zh-cn_image_0000002765597716.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=C20B418A926451818FFFAC99ED93AC5190A18A65700E71B2805145071D73C68B)
+3. 在工程目录中的Build > outputs >hap中选择生成的HAP，通过手工拷贝的方式将HAP拷贝至手机中的"/sdcard/haps/"目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/nvVc858oT5ad3Bk3734HHA/zh-cn_image_0000002765597716.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4998C2D22A430DA91DC6A08724D7FB17AE0EC05AA3A4B0344C666C5CA8DDC62)
 
 4. 将Lite Wearable通过蓝牙与华为手机进行连接。 4.1 进入运动健康APP，在设备页签中，单击添加设备按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Ku3eh9YlRjSoPj6Rt9thew/zh-cn_image_0000002795036407.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE208628EABD3994B6C6C1F2C623175707966AFA2554F21FC9E642FDAB2ED05 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Ku3eh9YlRjSoPj6Rt9thew/zh-cn_image_0000002795036407.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=295CC6FF048B71D571129C59F0FFE8C0A85E877CC1924A3931C7AAA5676BA830 "点击放大")
 
    4.2 进入手表列表中，选择对应的Lite Wearable型号。
 
    4.3 单击开始配对，按照界面指引完成Lite Wearable与华为手机之间的连接。
 5. 打开应用调测助手APP，界面会显示已经与华为手机连接的Lite Wearable。
-6. 单击应用调测助手APP界面中的应用管理按钮，选择需要安装的HarmonyOS安装包进行安装。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/_gnUjfMrT9S3aC1syMZKaQ/zh-cn_image_0000002765757622.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=5331F8588B54649AA03A331285629ABAFFEC07646C77C57026FD9AE1837B4186 "点击放大")
+6. 单击应用调测助手APP界面中的应用管理按钮，选择需要安装的HarmonyOS安装包进行安装。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/_gnUjfMrT9S3aC1syMZKaQ/zh-cn_image_0000002765757622.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=3162B1F30B70B0D6DB5CF359AD48BA20D5B9C3841A749E63282EB85E0B50816A "点击放大")
 
 7. 安装完成后，单击Lite Wearable中的应用图标，运行HarmonyOS应用。
 

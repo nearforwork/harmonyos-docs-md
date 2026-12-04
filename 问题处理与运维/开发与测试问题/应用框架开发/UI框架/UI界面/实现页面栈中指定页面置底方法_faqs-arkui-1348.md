@@ -6,7 +6,7 @@ HarmonyOS官方只提供了将指定的NavDestination页面移到栈顶的moveIn
 
 如下图所示，在页面跳转到PageE后，此时页面栈的顺序为ABCDE，此时要求将页面C置底，即将页面栈顺序改为CABDE，并依次返回。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/e0BAPNjxTHWKi8Fdu8h3uA/zh-cn_image_0000002628601518.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E069B3450992371594F7BB41ADA988175E5AAA90837B946FD871FA0A91017E8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/e0BAPNjxTHWKi8Fdu8h3uA/zh-cn_image_0000002628601518.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=B001ECEECC3C7A6F3AEDC2F6B1567206D990BBA0553F8189B25CF0945818F191 "点击放大")
 
 ## 背景知识
 

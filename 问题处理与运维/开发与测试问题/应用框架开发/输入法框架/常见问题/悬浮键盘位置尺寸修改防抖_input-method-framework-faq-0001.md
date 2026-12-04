@@ -2,7 +2,7 @@
 
 **Q：同时调用moveTo()和resize()接口来实现悬浮键盘缩放时，键盘会出现抖动现象，如何解决？问题现象如图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/IoqFMo_iSfSqHwLVVEYALA/zh-cn_image_0000002772679752.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23344F0DC1F602DF9B85C3C4FD6A00E51D1F3996F31A6A6D5BC2BF36FBA3870 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/IoqFMo_iSfSqHwLVVEYALA/zh-cn_image_0000002772679752.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4D870F9615407157147A382689E091189ED6198E255D2F51AFEFE8B1C1BAC2 "点击放大")
 
 **A**：moveTo()方法用于移动输入法面板的位置，而resize()方法用于调整面板的大小。这两种操作都会导致系统的UI层进行重新计算和绘制，特别是在移动和缩放操作快速执行时，可能会导致视觉上的抖动效果。同时修改悬浮面板的位置和尺寸建议用adjustPanelRect()方法。
 
@@ -392,5 +392,5 @@
 
 示例效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/JChjwRlXTtiKdjhZVym_AA/zh-cn_image_0000002802119581.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1155CF19485EB01402CEAB55808BC90B5977F5FF6F3E933260776BF23994ECE4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/JChjwRlXTtiKdjhZVym_AA/zh-cn_image_0000002802119581.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F70ACA99C08927923430C1ED222B3B50F93DAFD79750F34A81008F95ACC4F00B "点击放大")
 

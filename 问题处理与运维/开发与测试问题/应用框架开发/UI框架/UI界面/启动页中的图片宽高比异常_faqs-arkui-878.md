@@ -4,7 +4,7 @@
 
 应用启动时，启动页显示的图片显示异常，图片中的字体存在明显的拉伸痕迹，文字整体被压扁了。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/_CQMjPBuQT-5zLGt2fKVPg/zh-cn_image_0000002658918839.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6DE745A895B4EC0C1BF33A5A0E55C62741F5468E8713AD50FD12BF1616E734 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/_CQMjPBuQT-5zLGt2fKVPg/zh-cn_image_0000002658918839.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=46EEBCE71BBB07FA1C19D01D797D074521F80D5B6511BE323C35FDB9EB83ABDE "点击放大")
 
 ## 背景知识
 
@@ -16,7 +16,7 @@
 ## 问题定位
 
 1. 观察应用竖屏冷启动过程，启动页短暂竖屏展示（其中的文字显示异常）后切换为横屏展示（文字显示正常）之后再进入应用首页。
-2. 使用DevEcoTesting的UIViewer工具检查UI结构，启动页中使用了Image组件展示图片。查找原始图片资源，确认其宽高是1920*1080，适合横屏展示，但此时是竖屏显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/FnrwFTZYT22g5WBh-eIF7w/zh-cn_image_0000002628399624.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E1DD1DDD97A90D1C0AC6324513BE57D31D678D9F8C92CA48297EB41EA4F3DB "点击放大")
+2. 使用DevEcoTesting的UIViewer工具检查UI结构，启动页中使用了Image组件展示图片。查找原始图片资源，确认其宽高是1920*1080，适合横屏展示，但此时是竖屏显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/FnrwFTZYT22g5WBh-eIF7w/zh-cn_image_0000002628399624.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1310E738FF88936E35ED623B8573121A3CB89A84C19FAFA3FBB815C97613B09 "点击放大")
 
 3. 检查Image组件采用的填充效果。是ImageFit.Fill。
 
@@ -57,7 +57,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/NqI7i4kLT7Ge7GvfmA3DoA/zh-cn_image_0000002658798891.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB3CCE8C5C545F5BCBE723BFEFFBC86B9EF952FF39C30E29E8A2ABACF6E4CE1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/NqI7i4kLT7Ge7GvfmA3DoA/zh-cn_image_0000002658798891.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE3513BE3C8B8EB5274D5670B574D4D283AF032DDCC1117AA23E6392C9D3021 "点击放大")
 * 横屏应用可以配置应用仅支持横屏。在module.json5文件中，该文件的路径是src>main>module.json5，abilities标签下的当前UIAbility（默认是EntryAbility）中，添加orientation配置项，值为auto_rotation_landscape_restricted，可以根据实际需要调整。
 
   ```screen
@@ -103,7 +103,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Tmx0bn42T0SHRdo-hi6i4g/zh-cn_image_0000002628559536.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=32456B0BF9835C235F61AA5A45E1897557CFC03210A29DFA1ADFC519BCE78599 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Tmx0bn42T0SHRdo-hi6i4g/zh-cn_image_0000002628559536.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C20B06572FAC02AF71723CC57DDABE733DBE70B248FE7A1B74F73337641F5D "点击放大")
 * 将Image组件的填充效果改为保持宽高比缩放，但该方案可能会导致竖屏显示时图片中的文字缩小/放大。
 
   ```screen
@@ -124,5 +124,5 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/BVjV3AfuRgyuLBSo0Qv_LQ/zh-cn_image_0000002658918847.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE89DFCD5F15BF08DE6D1E682920B8DC774989F273523D2E9DAFC0CC2139D96 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/BVjV3AfuRgyuLBSo0Qv_LQ/zh-cn_image_0000002658918847.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF258983825E41F837C77AAC84CDF3F6FFD96B61FAFD0C68B80F2F77C849D3A "点击放大")
 

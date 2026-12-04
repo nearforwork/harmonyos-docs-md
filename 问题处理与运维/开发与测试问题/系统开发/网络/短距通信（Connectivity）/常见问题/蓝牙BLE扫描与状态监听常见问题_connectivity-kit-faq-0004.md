@@ -482,7 +482,7 @@
 
 * 方案二： [ble.startBLEScan](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#blestartblescan)发起BLE扫描流程时，可以选择SCAN_MODE_LOW_LATENCY扫描模式，减少蓝牙扫描的时间，提高扫描发现效率。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/3BzSg3xSRMyzVHeEuCTb-A/zh-cn_image_0000002803061457.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=D750A279039186CB307D9E63D321E7C1AAF621E7336EC2D1D8353B5066C38DB5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/3BzSg3xSRMyzVHeEuCTb-A/zh-cn_image_0000002803061457.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB37067982642861CE401851F113BCD85359904F479B6F8AEAEACA3417ED2DD0 "点击放大")
 * 方案三： 服务发现与特征值匹配优化。扫描到目标设备后，通过[GattClientDevice](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#gattclientdevice)订阅服务并匹配特征值的过程可能耗时较长，可以通过以下方式优化：
 
   1. 持久化设备信息，避免重复服务发现。首次成功连接并完成服务发现后，将目标设备的服务UUID和特征值UUID等关键信息缓存到本地。下次连接同一设备时，无需再次调用getServices()遍历所有服务，直接使用已存储的UUID进行特征值操作。

@@ -4,7 +4,7 @@
 
 下载文件已成功，但下载进度条达到百分百后，存在回退现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/nYy0fls9TcWCDrs-lmUhpw/zh-cn_image_0000002658965031.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=80228FC8EE737DF564DE839EB011C3AA0414275539816FCF2AAD31A97E6C79C3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/nYy0fls9TcWCDrs-lmUhpw/zh-cn_image_0000002658965031.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AC0450605902665F35E9D6C7D92F9EE33ABF52B391FA37C6BA083AC9505496 "点击放大")
 
 ## 背景知识
 
@@ -80,5 +80,5 @@ struct ProgressTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/a9CbaGUMQ9yCZ_VKXEfX3g/zh-cn_image_0000002628605826.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=279E45BD468B2F7375F22041C4AD8594FDDD1C4ECDAD79374AA02EB139C581B7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/a9CbaGUMQ9yCZ_VKXEfX3g/zh-cn_image_0000002628605826.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=7105ED56E0AD56F82247C207399669C80CEBAA85977C69C3D58ED34FE3580884 "点击放大")
 

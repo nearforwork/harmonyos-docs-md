@@ -99,7 +99,7 @@ struct ListScreenshot {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dbLTyPy4TG60kcMzd0MRFQ/zh-cn_image_0000002628552408.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=62640A053EF0DA88669793EDA9AF5FB80A27C1A5962AEA36978472D9C73D2EBE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dbLTyPy4TG60kcMzd0MRFQ/zh-cn_image_0000002628552408.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF64E38EC8A9572C0A54B2A13118391BA5E1ED878B6354E882005B72C01AEDB4 "点击放大")
 
 ## 背景知识
 

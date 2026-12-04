@@ -67,7 +67,7 @@ Canvas动态绘制时，如何实现内容实时刷新与防止绘制丢失是�
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/GefxCfeaRES5YXZ1889Yeg/zh-cn_image_0000002628565454.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A7B3C72DC17852E737BCABDEF0CF8CFF59D63D104A15703E5A8A80E98A828A0 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/GefxCfeaRES5YXZ1889Yeg/zh-cn_image_0000002628565454.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC76531D88A3175DCBEB1C80651851C9F90A5A24C35637C5F0ECCD09497F839 "点击放大")
   * **方式二** ：利用[reset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#reset12)方法重置画布状态，清空绘制路径，代码示例如下：
 
     ```ts
@@ -117,7 +117,7 @@ Canvas动态绘制时，如何实现内容实时刷新与防止绘制丢失是�
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/S7HQsuxvQIiDdj51SaUSgw/zh-cn_image_0000002658924761.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=D34471231DEB4616CAB03E6E8263A0F591C36F13AE355BB494A76D0CE678A159 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/S7HQsuxvQIiDdj51SaUSgw/zh-cn_image_0000002658924761.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9AECAB8FF45056575EB213ECA66E6C5CD440B8222EACACEB8A24DE8CEA03B38 "点击放大")
   * **方式三** ：利用[@Watch](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch)装饰器监听状态变量，当数据刷新时，触发重新绘制逻辑，示例参考：[Canvas绘制内容如何动态更新](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-225)。
   * **方式四** ：利用@Monitor装饰器监听嵌套Class对象属性的变化，代码示例如下：
 
@@ -176,7 +176,7 @@ Canvas动态绘制时，如何实现内容实时刷新与防止绘制丢失是�
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/puXE9Su7T_eiQcHrlrfA9A/zh-cn_image_0000002628405556.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B9F0B8B639A8D0DF36F532FA735FFEF42346A2D7058D3C8F7EB2D603A56E54 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/puXE9Su7T_eiQcHrlrfA9A/zh-cn_image_0000002628405556.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8400F14B5E1A6CCD57A515A783D0A22CF95A3F84C97C8E16F75B0C62C693423 "点击放大")
 * **场景二** ：Canvas绘制防止丢失。
 
   Canvas的onReady方法在Canvas组件初始化完成或者发生大小变化时会触发。比如折叠屏展开场景、横竖屏切换场景以及动态扩展Canvas组件宽高场景，可能会触发onReady方法，这时在onReady方法之外绘制的内容就会丢失，需要恢复绘制，共有2种实现方式，对比如下：
@@ -232,7 +232,7 @@ Canvas动态绘制时，如何实现内容实时刷新与防止绘制丢失是�
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/pKyPIEgFTDiuxRuKT9EUXw/zh-cn_image_0000002658804829.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=D314C0A1B1817175D778AB94287C5384F6AEFDD55A636F653AF1F562670FA06B "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/pKyPIEgFTDiuxRuKT9EUXw/zh-cn_image_0000002658804829.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2CD4EA1F65AC44C444BC165B69ECBDF9E8110873DD0236F00BA00952E1E4057 "点击放大")
 
 ## 常见FAQ
 

@@ -84,7 +84,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/YCugtR02TKmUCI_HtNornA/zh-cn_image_0000002658966227.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B8A29BF331FD206351F3A84AA6E03CC08B6EACDF13E173FF5D6AE555D39B59 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/YCugtR02TKmUCI_HtNornA/zh-cn_image_0000002658966227.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3F0999408406AB44E0C2D79ACCD8C3BAD1AF567CBB68EEA9690F3EB07BADA8 "点击放大")
 * 场景二：通过点击显示删除按钮，具体实现如下：
   1. 使用swipeStatus数组记录每个列表项的滑动偏移量，0表示未滑动，-200表示完全滑出（显示操作按钮）。
   2. 由于onClick事件与swipeAction无法实现联动，可通过PanGesture实现手动滑动功能，滑动结束后系统将根据滑动距离自动决定展开或收起操作。
@@ -232,5 +232,5 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/cYhwENZ9QkelZURZE2cgCQ/zh-cn_image_0000002628607004.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15DE1CE01652FE9EDC2D5A65A4050252EFABC7AD8EE3DFE062E417706C777CE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/cYhwENZ9QkelZURZE2cgCQ/zh-cn_image_0000002628607004.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D961A4939507FBEEA59B3CBF725AF71F11D2F01A56C520422D664A509EF8BED "点击放大")
 

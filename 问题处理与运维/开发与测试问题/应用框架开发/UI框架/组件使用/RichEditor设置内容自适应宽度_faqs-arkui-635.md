@@ -6,11 +6,11 @@ RichEditor与Text组件不同，无法根据内容自适应自身宽度，组件
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/aw1_Tg6OTTWy7mHmr3HdDQ/zh-cn_image_0000002658793547.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=53787963655D2AE14A9613D9B9FFF4523538AF26F6ED1373F11230F137BAA52F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/aw1_Tg6OTTWy7mHmr3HdDQ/zh-cn_image_0000002658793547.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=43DF4AE2DDA0B9433610CDA43345AA054EDD840F3476A76A92C3BE764A88CC01 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-09pCWUKTvui-6m_foOb5Q/zh-cn_image_0000002628554180.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85C4879E905DFE4F02A112A092E26D5E37911E2FE83C204207103094FD4CECC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-09pCWUKTvui-6m_foOb5Q/zh-cn_image_0000002628554180.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A32522D7FC9950F772A8E3E3ED58EBCD20F322FE958BC4CD011C9A5E5F6F801 "点击放大")
 
 ## 背景知识
 

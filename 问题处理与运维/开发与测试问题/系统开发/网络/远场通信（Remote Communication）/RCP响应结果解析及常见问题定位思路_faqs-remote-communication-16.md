@@ -14,7 +14,7 @@ Rcp {"code":errCode,"data":"errInfo xxx","extendInfo":{"httpPhase":"111100","dns
 
    一次完整的HTTPS请求过程如下图所示，包括构造网络请求、DNS解析、TCP握手、TLS握手、发送HTTP请求、服务器处理并生成响应、客户端接收响应数据、TCP四次挥手。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/C86OWO1zQQu0BYQrdO7Fkg/zh-cn_image_0000002661541099.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=234B32C3A75F3D3735F87FA433371CB2B541023165DEFE0214BE88E658A8D2AC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/C86OWO1zQQu0BYQrdO7Fkg/zh-cn_image_0000002661541099.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC6EB9FD7F016FC4CD382639B2CA9B346927061DC658D6DA69366E3102232AF "点击放大")
    1. **构造网络请求**
 
       RCP模块中[Request](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-rcp#request)的参数包含请求地址、请求方法、请求头、请求内容、请求cookie等，通过请求参数的设置来构造网络请求。

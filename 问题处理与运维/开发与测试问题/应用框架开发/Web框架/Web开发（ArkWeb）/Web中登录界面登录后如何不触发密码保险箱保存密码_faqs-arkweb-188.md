@@ -4,7 +4,7 @@
 
 Web中登录界面，登录成功后，会触发弹出密码保险箱，提示保存密码，如何设置可以让密码保险箱不弹出？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/MxwokmbQT9-usFVR3sEcAw/zh-cn_image_0000002659258401.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F2E615A0D3D875BCDC204FC7920CC36BEF0945306A501356CEE346E1FB77B8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/MxwokmbQT9-usFVR3sEcAw/zh-cn_image_0000002659258401.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=C16A6DCC39269467CE023AB7FB6709A8E726CF8FDBA3E961B8A0A5EB6D373E49 "点击放大")
 
 ## 背景知识
 

@@ -10,7 +10,7 @@
      Add [id:9][tag:Column] to [id:11][tag:NodeContainer] with previous parent [id:8][tag:NodeContainer]
      ```
 
-  2. ArkUI Inspector工具可视化确认： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kxDi8-wQQsytkHeGymY2Rw/zh-cn_image_0000002688056748.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D77555EC02BE6BE9FC87E1DB7FA16B8A9AC144381A5D98C10C2493899EF6721F)
+  2. ArkUI Inspector工具可视化确认： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kxDi8-wQQsytkHeGymY2Rw/zh-cn_image_0000002688056748.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=00602906E5FB23CF17852BE11DCAA7F2A12FE113E6C5A4F45BC6050D078756E5)
 
      如图所示，通过工具可直观看到Column(9)同时被挂载NodeContainer(8)和NodeContainer(11)，形成节点的双挂现象。
 * 场景二：NodeController节点迁移调用reuse()导致卡顿。 在使用NodeController对Web组件等复杂节点进行上下树操作时，如果节点迁移过程中调用了reuse()方法，会触发自定义组件的aboutToReuse回调，导致不必要的重建和更新，从而出现卡顿现象。典型的问题伪代码如下：

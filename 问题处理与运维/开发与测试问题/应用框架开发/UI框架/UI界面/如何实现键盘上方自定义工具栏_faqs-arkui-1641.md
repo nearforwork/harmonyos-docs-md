@@ -75,7 +75,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vJrAkRRKS9-h9xfrl0PXwA/zh-cn_image_0000002659060593.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=848AE20ACCDD0E816C33D4FA3A54B281016FFAF43BDC04F37DB61380FB0CA0C2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vJrAkRRKS9-h9xfrl0PXwA/zh-cn_image_0000002659060593.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=8862CDCF3BF266300A15F866324581FC4691CFCFB53F112FCE0634DFAC78EF1A "点击放大")
 * 方案二：自定义工具栏组件，借助堆叠容器Stack进行页面布局，将组件设置为底部横向居中。定义状态变量isVisible以控制自定义工具栏的显示与隐藏：在TextInput组件聚焦时显示，失焦时隐藏。同时，通过on('keyboardHeightChange')方法监听软键盘高度变化，依据键盘高度动态调整自定义工具栏的位置，使其紧贴于键盘上方。
 
   ```ts
@@ -197,7 +197,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/rZ-gTTbgTjGhGdqkd_jZ9w/zh-cn_image_0000002628821236.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D67FAAFD4780BF378531AAD0A865A757E6437E46A1A2210638920D1D2FD75A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/rZ-gTTbgTjGhGdqkd_jZ9w/zh-cn_image_0000002628821236.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E0F5A4172223394CF224891BF073C6E8EA9D9E7C08774268967D705AD162DB "点击放大")
 
 ## 常见FAQ
 

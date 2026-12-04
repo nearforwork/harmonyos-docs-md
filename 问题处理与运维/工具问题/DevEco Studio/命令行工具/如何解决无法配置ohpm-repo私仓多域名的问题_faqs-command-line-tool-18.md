@@ -6,7 +6,7 @@
 
 网络拓扑图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1jGgCjFrRKKxoAQ0ZMoFng/zh-cn_image_0000002658928945.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=963EA0BEF73C2D0F5A4B71182C95F2614694DF54BF8DFE747C340E870103D013 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1jGgCjFrRKKxoAQ0ZMoFng/zh-cn_image_0000002658928945.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=0958000F779E680A2D2D2ECD96BC8777E37C5D2F34A11BF458459044066C7E12 "点击放大")
 
 **问题描述**：多台开发机和ohpm-repo服务分别在不同网段，有网络隔离，无法直接通过IP访问，只能通过不同域名进行访问。此时应如何配置服务和开发环境才能正常访问私仓服务。
 

@@ -6,13 +6,13 @@ Tabs组件的tabBar导航页签栏中第一个页签使用if/else条件渲染，
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/uE3IPZHiQiq1puYsOUbv0A/zh-cn_image_0000002628602042.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=76FFE0988F2A6A056DEB930068DF770E50693CED005CA0CD27EBD688EA60019F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/uE3IPZHiQiq1puYsOUbv0A/zh-cn_image_0000002628602042.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=13DF3AD57FB1D5B89690FACDA3267621ABB76DF5AEBA6228773A2ABC6792A09A "点击放大")
 
 ## 效果预览
 
 tabBar导航页签栏切换到其他页签之后再次切回第一个页签，动画效果仍存在：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/L6mndzvqRrusPtfPfRFmxQ/zh-cn_image_0000002628761928.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2E2481E2B89EEFE17BA4D2DFA9212034C30A60E5E43A7A05814ADD09DBE239D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/L6mndzvqRrusPtfPfRFmxQ/zh-cn_image_0000002628761928.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=280584A433E2076C7115D46C1FB355D85595B5C8C212BC818943E5A0CEC35EB5 "点击放大")
 
 ## 背景知识
 

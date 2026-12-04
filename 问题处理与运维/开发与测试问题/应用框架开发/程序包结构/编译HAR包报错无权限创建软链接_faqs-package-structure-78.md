@@ -20,7 +20,7 @@ HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资�
 
 注：正常HAR包在工程目录中生成库模块及相关文件，如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/n4lCBUWeRAWUQN7vzlk_ng/zh-cn_image_0000002628788122.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7A6DAD248449EE6DC1CBCDEBE518620A37FA21CD6CF7D2FEF75C1A8DED7DB7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/n4lCBUWeRAWUQN7vzlk_ng/zh-cn_image_0000002628788122.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=F31239247AA59528AAFE1E1C0B0CEE2A92CB6E85C28B21483C00A02A03C2421C)
 
 ## 分析结论
 

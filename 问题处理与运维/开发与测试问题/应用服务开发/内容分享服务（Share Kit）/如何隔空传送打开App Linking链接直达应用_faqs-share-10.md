@@ -12,7 +12,7 @@
 
 ## 解决方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/rckIo0xqSUW_7iVywzGL6A/zh-cn_image_0000002643336236.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CE9DC8A9387F1F82EFC9DFC551983F176CB248C5A996CE6F7078D163790D370 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/rckIo0xqSUW_7iVywzGL6A/zh-cn_image_0000002643336236.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4E1B53462A3CB0721D1BD9826058550925C1DFC06F53B732453F87CF13D0628 "点击放大")
 
 实现跨设备链接隔空传送分享流程如上，其中A设备应用为宿主应用，B设备应用为目标应用。需要分别实现目标方和宿主方应用配置。
 

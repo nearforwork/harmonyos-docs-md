@@ -4,7 +4,7 @@
 
 网络连接正常，但下载HarmonyOS SDK时提示网络连接错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/inNTn09oRD-h5hJw6ZgTEw/zh-cn_image_0000002654797765.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F4BEADDB5AA917515663EB449ED10DC27D87E093C5F941D36BD73A0E3EE97C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/inNTn09oRD-h5hJw6ZgTEw/zh-cn_image_0000002654797765.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BDCBC32DF088FC24805A87B2CF7D119175EAB330FA7A33AD449023B4325314E)
 
 **解决措施**
 

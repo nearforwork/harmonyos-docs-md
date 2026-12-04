@@ -264,7 +264,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/otHyZdbXSya2P5SaKs2fJA/zh-cn_image_0000002718888667.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DFEA3A478C142D0DDACDC1CB77C70332E552C547EA84CD2292D8EF6358D3AA3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/otHyZdbXSya2P5SaKs2fJA/zh-cn_image_0000002718888667.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=F105D9C7F8C21F236D42335791C0E9E56786F11512BC3896E87690A465F53F9E "点击放大")
 * 场景二： 如果想在半模态页面关闭后触发aboutToDisappear()生命周期函数，可以在[closeBindSheet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#closebindsheet12)的异步回调里，调用ComponentContent的[dispose()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentcontent#dispose)方法立即释放当前ComponentContent实例，解除节点之间的绑定关系即可触发aboutToDisappear()生命周期函数。若需再次打开半模态页面，还需重新创建ComponentContent实例。
 
   修改后代码如下：

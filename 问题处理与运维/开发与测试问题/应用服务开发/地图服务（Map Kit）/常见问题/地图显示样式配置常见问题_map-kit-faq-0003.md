@@ -2,7 +2,7 @@
 
 **Q：如何实现在地图上去掉地铁路线的显示？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Qk8jwVcrSFexGRndccWBjA/zh-cn_image_0000002773149730.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=A18B48A36BFB56D02C69D95BA3AE2C65F5AFEBC949CE948FF6884ADA6203F386 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Qk8jwVcrSFexGRndccWBjA/zh-cn_image_0000002773149730.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A024B8F018FEAC9F21378021212FDF2A4DA32BFA813BB0AC4F3C9DF70C62D0A "点击放大")
 
 **A**：地铁路线使用transit.metro-line属性控制，配置如下：
 
@@ -80,7 +80,7 @@ struct CustomMapStyleDemo {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/968jH_x8RYO_LhlFFTeo5w/zh-cn_image_0000002802350339.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C15163D216343C3DA6791D2F8246A1013AD1FB952605F605793C14308F5011 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/968jH_x8RYO_LhlFFTeo5w/zh-cn_image_0000002802350339.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B21E4CF85EF3CB895D75C9D043A87228D9184C3D1687F4406DE29ED7FC24BD "点击放大")
 
 **Q：地图缩放到全国的场景下，如何实现不显示各省份名称？**
 
@@ -139,5 +139,5 @@ struct Index {
 
 实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/uA_jqFZxRE6y07xCiwY5Cg/zh-cn_image_0000002772990922.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA1403B3D470A183838A4A1DDADD4396DA9A953320858087D6DD79070690AFB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/uA_jqFZxRE6y07xCiwY5Cg/zh-cn_image_0000002772990922.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0798DA2DE015560EBF461121EB788BD3A40CFE8B7BC8BCFBBD456D8293585EE "点击放大")
 

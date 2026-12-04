@@ -16,7 +16,7 @@
 
 * **场景一：内网环境，项目构建失败：**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4gxz1Q3BRwCl3QRbr912rQ/zh-cn_image_0000002692927757.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0ECAD9CA20840F958425D498B93844ABA0F90DF4B449EC673FFA8D37381C827 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4gxz1Q3BRwCl3QRbr912rQ/zh-cn_image_0000002692927757.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A644527A40224649708E314E49A48FBF746317625FF10DDDCDDDF7E9707F21 "点击放大")
 * **场景二：内网开发中模拟器不能下载：**
 
   在内网开发发现模拟器不能下载，需要提供模拟器下载使用相关的域名。

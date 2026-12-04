@@ -54,7 +54,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/d4OluwbaSV6xrZQ4BNSv9A/zh-cn_image_0000002628558792.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9BB3E0005642D69522CE49FC9DB97861F646EC5224C5CDDB847DBCDC8238EA9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/d4OluwbaSV6xrZQ4BNSv9A/zh-cn_image_0000002628558792.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B5BECF6A1F294226FE30FD8DB67C655D32C7ED28629552DC39132E39781C54 "点击放大")
 
 
 * 方案二：使用createSubWindow和setUIContent实现护眼模式。
@@ -86,7 +86,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/bBzM0UuSRxi1eJw4dwqQtA/zh-cn_image_0000002658918109.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE50FAAE48826604DC022621F294A1587109022E58CAD631F7F122F72162561 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/bBzM0UuSRxi1eJw4dwqQtA/zh-cn_image_0000002658918109.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CDC32555CD9B5888395C42EFCC2800BF07D5E49E2BEC2B22F9507B8A9490C12 "点击放大")
 
 完整示例：
 

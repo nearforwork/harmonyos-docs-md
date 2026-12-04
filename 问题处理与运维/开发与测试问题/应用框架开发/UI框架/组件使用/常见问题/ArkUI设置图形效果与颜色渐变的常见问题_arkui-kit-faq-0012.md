@@ -73,7 +73,7 @@ struct Page1 {
 
   如下图示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/qEapPSzRTvCsWFqvHlPpZQ/zh-cn_image_0000002795434133.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=70F906E023088235418392FFA667C22DE228853A5740FA20BD2039AF7C2BC52A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/qEapPSzRTvCsWFqvHlPpZQ/zh-cn_image_0000002795434133.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A64A6E6F9D68B9604DED678C0F03DA776EC2D9BD4B8F46AACC8A222CECC7D99 "点击放大")
 
 **Q：linearGradient如何设置渐变方向和多颜色配置？**
 

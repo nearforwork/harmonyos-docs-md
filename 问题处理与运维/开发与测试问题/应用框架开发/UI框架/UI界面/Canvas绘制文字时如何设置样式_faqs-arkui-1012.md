@@ -66,7 +66,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wQS6GzAgTgqed9bNJMNzpQ/zh-cn_image_0000002658804045.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99501BD8A31B90302FA63C235508C8AC0731C2DE3FDF6E3D3366E0B861988D8 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wQS6GzAgTgqed9bNJMNzpQ/zh-cn_image_0000002658804045.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C3421CC2777F951FBCC02977652E922F0DFB059F9D76C8C2C7A418628A92D76 "点击放大")
 
 
 * **场景三** ：绘制渐变色字体。
@@ -116,7 +116,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ULMhrQ2PSsWQiXVgcgZ8Qw/zh-cn_image_0000002628404776.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=4298A363ABF35953ECD04334B0D78E9762494CDFC723AB9DB90F0CDC7DDFE367 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ULMhrQ2PSsWQiXVgcgZ8Qw/zh-cn_image_0000002628404776.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DBF198016A3D49E0022D482E6DC6EDD81D59ADF7DA67B87A6D381E743BD5163 "点击放大")
 
 
 * **场景四** ：设置字体阴影。
@@ -153,7 +153,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YCsO47nvQGS3ejQtgbF0wA/zh-cn_image_0000002628564682.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F75EA8A94F018A89D22E770E05CB4BFCE7C04D49F5FBFD16BD82157EBD72E36B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YCsO47nvQGS3ejQtgbF0wA/zh-cn_image_0000002628564682.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F9CD0F556FF3A7B16607A38DE082BBA15800D78BE6D4ABF8B2CB65616E6220A "点击放大")
 
 ## 总结
 

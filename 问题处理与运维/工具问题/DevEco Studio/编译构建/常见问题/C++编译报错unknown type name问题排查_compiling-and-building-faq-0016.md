@@ -70,7 +70,7 @@
    message(STATUS "Include directories: ${CMAKE_INCLUDE_PATH}")
    ```
 
-7. 如果报错接口是系统API，查询该接口在当前版本是否可用。例如OH_AudioWorkgroup_AddCurrentThread从API 20开始支持。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/YV-IgeUZSoi-GJSACTLxWg/zh-cn_image_0000002772287400.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=35895FD3DBD7347B2C80A2E65FE2C812F17E6401FC2F9B678865BDAD57781EFB "点击放大")
+7. 如果报错接口是系统API，查询该接口在当前版本是否可用。例如OH_AudioWorkgroup_AddCurrentThread从API 20开始支持。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/YV-IgeUZSoi-GJSACTLxWg/zh-cn_image_0000002772287400.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=C635EFF55DC0BF22D0AA5BFE8758632BC5B3DC3A3C7D98E4F6C95738D34536B2 "点击放大")
 
    结论：
 

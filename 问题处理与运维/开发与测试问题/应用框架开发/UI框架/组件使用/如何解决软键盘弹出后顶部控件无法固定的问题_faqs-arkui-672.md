@@ -8,7 +8,7 @@
 
 |没弹出软键盘的场景|弹出软键盘的场景|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Z4lhFJqKSbSbOfCQItXjOw/zh-cn_image_0000002658913889.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8ED852E57CFE3FAB7A8DE0BF93387F31E4D82F9F972B70000968CBD8CA7C283 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Y72Xztd-Taq-J2OhSk8bqg/zh-cn_image_0000002658793945.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5904E108D3EC464E59AA44BD5ABEEF075C5E26C8677EBC27A140E947FC60EB "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Z4lhFJqKSbSbOfCQItXjOw/zh-cn_image_0000002658913889.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AAE4C274BB55BF21539182B8D3BF907F5B71DA34A6E706C798EB9FD1DCF7E07 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Y72Xztd-Taq-J2OhSk8bqg/zh-cn_image_0000002658793945.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2BE30AA1A28E9D0EFC5329EDCB5F25AF309E465404AFEBA79E83F91F9A7B82B "点击放大")|
 
 问题代码示例参考如下：
 
@@ -46,7 +46,7 @@ struct Index {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Vem6R0_yRGuX4a-m20ZaQw/zh-cn_image_0000002628394680.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE097F0C606CF340F693B305A354347781075BE532CD02515FDA757AB86EB00 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Vem6R0_yRGuX4a-m20ZaQw/zh-cn_image_0000002628394680.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=91AA5B72E0415A2CF022C34CDC563AD10299D9AA4CE6A14BB23201D9D8F15CDC "点击放大")
 
 ## 背景知识
 

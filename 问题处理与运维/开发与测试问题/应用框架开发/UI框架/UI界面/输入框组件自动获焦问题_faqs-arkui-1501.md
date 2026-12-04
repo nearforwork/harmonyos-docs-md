@@ -81,7 +81,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/yvQnC_hbSoOcDjJBlnAuBA/zh-cn_image_0000002628766424.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C616F1ADCA5BEAD6BB32915D0F0228817A1F0B6DE3262DF4A80CEC9E232BDCF1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/yvQnC_hbSoOcDjJBlnAuBA/zh-cn_image_0000002628766424.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE6B2EB94E82500BA562EDB085808529DC13AF4D16DECDB5898D2B7A7DB4F8F "点击放大")
 * 场景二：当输入框通过动态渲染的方式出现在当前弹窗或者页面中时，无法通过设置defaultFocus使成默认焦点，这时可以通过调用requestFocus方法将焦点转移至输入框上。例如，在当前页面中通过visibility属性使输入框出现时，需要通过requestFocus方法使输入框组件获焦。
 
   ```screen
@@ -176,10 +176,10 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/khhA2EsJQC-tfn5p4yiJ0g/zh-cn_image_0000002658965759.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A70640B413DD7EA4DFAC0F1A55D389B073F3ABA05A95FD0059B16971B9BCCC58 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/khhA2EsJQC-tfn5p4yiJ0g/zh-cn_image_0000002658965759.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=25769F0C6C50D6CF5D17A21B43DD979029E79817367664ECC966FB0AB9CDC81B "点击放大")
 * 场景三：为防止自动获焦导致打断用户体验，可以通过clearFocus方法清除焦点。例如：在页面中的TextInput获焦时打开一个弹窗，此时焦点会转移到弹窗上，弹窗关闭时，焦点会尝试转移到上一个获取焦点的组件（即TextInput），导致软键盘再次弹出。为避免这种跳焦效果，可以在点击弹窗按钮时调用clearFocus方法清除焦点。 关闭弹窗后的跳焦现象：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TufzkRx0TOW8j0U2Nw_UFA/zh-cn_image_0000002628606548.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80A7CDBAE198EFBDC6243ECF64DBB0651160C747A91866AE27F1CF534596BB1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TufzkRx0TOW8j0U2Nw_UFA/zh-cn_image_0000002628606548.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DDED8A6BD9457CF9C0BFC1206A8EC3809971B4A0A89880F513B8D7263383C3 "点击放大")
 
   ```screen
   @Entry
@@ -271,5 +271,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fewaw4c4RYypPKROL25EyQ/zh-cn_image_0000002658845797.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E03091C9BED418A312D97B2890C2CF869C4A6245E17BE5535F572DCB36265D7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fewaw4c4RYypPKROL25EyQ/zh-cn_image_0000002658845797.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CDEFA69ED8A4FB993BC5BD1B90B7F9F962E5758BA38151FABA1C8EC2F06DC5B "点击放大")
 

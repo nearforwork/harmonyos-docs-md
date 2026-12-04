@@ -4,9 +4,9 @@
 
 cmd命令行可以连接到设备，UiViewer也可以连接设备。但是执行用例出现如下报错信息：
 
-* 提示"Test source required 1 devices, actually 0 devices were found [Suggestions]测试用例的设备条件不满足"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/F6nVW-YRQXqdwVEcGwYE0A/zh-cn_image_0000002628409554.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FB96F003999FE1B232A99812FD7A50EC0DC0C7434656896563A16B3AF27EFE "点击放大")
+* 提示"Test source required 1 devices, actually 0 devices were found [Suggestions]测试用例的设备条件不满足"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/F6nVW-YRQXqdwVEcGwYE0A/zh-cn_image_0000002628409554.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=47558E4446D0476B134386CB79A51AD1A41D144D4AA177E2635136122C4F2B7C "点击放大")
 
-* 提示"required device does not exist"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/qHgyU4x-QoKD_daXNEjj5Q/zh-cn_image_0000002628569452.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB025EA90D961FAE79C41014FED9F7F7971AA3C77B736208E0161C43BC89DD5 "点击放大")
+* 提示"required device does not exist"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/qHgyU4x-QoKD_daXNEjj5Q/zh-cn_image_0000002628569452.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=220E55B9A8C5A96E1CBA6CB4FBE8BE23F842E505413CC61C6DDDB20E8A611517 "点击放大")
 
 ## 背景知识
 
@@ -31,14 +31,14 @@ cmd命令行可以连接到设备，UiViewer也可以连接设备。但是执行
 ## 修改建议
 
 * 将OHOS_HDC_SERVER_PORT环境变量删除后重启PyCharm。
-* user_config.xml文件sn不设置或者修改为当前设备sn，type类型和label类型按实际使用设备配置正确。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/3I5-Yu2VS9C-Sw76kgzczw/zh-cn_image_0000002658928769.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F51CDC8338924E493A99F24B2A964FC81825234119B5A5B7A019EED02F28CDF "点击放大")
+* user_config.xml文件sn不设置或者修改为当前设备sn，type类型和label类型按实际使用设备配置正确。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/3I5-Yu2VS9C-Sw76kgzczw/zh-cn_image_0000002658928769.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E19AD0AF66E8314FB1C9967379729836615D158D98FBF644D169E706E1E9221D "点击放大")
 
 * 用例的json文件type类型配置正确。 如下图所示，该用例请求了两个设备，一个为HarmonyOS设备，一个为其他平台设备。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zNCw7STvS9qY9YwcbouUoA/zh-cn_image_0000002658808823.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5820CE8B81FEEA239A1F19C84AC23F9F2CDF2AE6619C8C41D55C0E6CC5AD2C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zNCw7STvS9qY9YwcbouUoA/zh-cn_image_0000002658808823.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2827BD6AABA6AEA2855EA4055EC3E0ED6C646967AA3B02D4960CEC0AADCBEB1F "点击放大")
 * 用例的json文件设备label类型配置每个设备对应的设备类型。如果用例可以在任何设备上运行，label字段不需要填。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NF5vTMAEQPyRcVrFvvOSjQ/zh-cn_image_0000002628409556.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A7C1FAA391D6C09751F121D07A7F8CE251FDC438516B733B92769643691A989 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NF5vTMAEQPyRcVrFvvOSjQ/zh-cn_image_0000002628409556.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=28995EAB6CCB5AC19E031B7F81F5C6B5000D6D68D7C0834E5896106EA7D972BA "点击放大")
 
   |label类型|设备|
   |:------|:-|

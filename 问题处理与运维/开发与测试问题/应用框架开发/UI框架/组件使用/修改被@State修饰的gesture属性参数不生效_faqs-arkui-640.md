@@ -64,7 +64,7 @@ struct PinchGesturePage {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/-A6F1oYiT5Ojwx61zJGgmw/zh-cn_image_0000002628554400.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=140A8E6DF8814FADCD7902797D0EC2E62459C731C49C9318BD4D4EF983452FB0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/-A6F1oYiT5Ojwx61zJGgmw/zh-cn_image_0000002628554400.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A75A93563EFFEF64382B3F0B429E44F62C7018DE540307A4D4FC8D7BDB777CF "点击放大")
 
 ## 背景知识
 

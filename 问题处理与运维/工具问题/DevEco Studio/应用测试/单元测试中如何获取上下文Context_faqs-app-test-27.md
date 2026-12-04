@@ -61,7 +61,7 @@ export default function OhosGetContext() {
 >
 > Context本身是一个对象，无法直接打印，但可以按需打印字段，如console.info('deviceTypes：', cont.context.abilityInfo.deviceTypes)可打印测试设备的设备类型。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/2jsatyotQPqRkkdrCp0zvQ/zh-cn_image_0000002628409560.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48C61E4DB4C7B033CD90D7F95158EF26DD3E4D16D87628BD7EBC989833E1474 "点击放大")
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/2jsatyotQPqRkkdrCp0zvQ/zh-cn_image_0000002628409560.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=089DD582B71BE7019E07BF3CD855CD4E0C49C19E3B4A04240ABF178E49F76919 "点击放大")
 
 ## 常见FAQ
 
@@ -73,5 +73,5 @@ Q：Instrument Test测试文件的超时时间如何设置？
 
 A：在工具栏主菜单单击Run > Edit Configurations进入Run/Debug Configurations界面，选择左边下拉菜单Instrument Test里的测试文件（如Ability.test.ets），在Parameters中设置Time Out参数，并点击OK即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/uDCHoQUDS42kKtIFi8ZZ1A/zh-cn_image_0000002628569458.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=E415D9B8CBE7DEB293A5155ACB401D15180310F237966E5C236F8961C387DBA0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/uDCHoQUDS42kKtIFi8ZZ1A/zh-cn_image_0000002628569458.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=10AE3489D721FBAB431073D52A52AC82FDB7FE1C14866A430FB7368A2F3140B3 "点击放大")
 

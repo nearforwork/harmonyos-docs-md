@@ -5,7 +5,7 @@
 对页面可滚动区域进行上拉操作时，顶部固定区域从透明色平滑渐变为白色，但下拉回弹操作时，顶部区域有概率出现以下异常：
 
 * 颜色卡在半透明色，视觉上颜色断层。
-* 渐变延迟（约1秒后才恢复）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SpERDnOeS96GF2VdgyPUcw/zh-cn_image_0000002658918851.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=19ADFD8D4B92A13A4A50AF8900D96DB242AED83C8FBCB94C012DD8CC11DA12A6 "点击放大")
+* 渐变延迟（约1秒后才恢复）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SpERDnOeS96GF2VdgyPUcw/zh-cn_image_0000002658918851.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=0108CD723F9FAB5D8A8C93C97C1695E43AF6A9202F5E29BB877017B280D01778 "点击放大")
 
 ## 背景知识
 
@@ -15,7 +15,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing-实用工具-UIViewer查看布局实现，确认滚动页面基于Scroll组件实现。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/bljVEvPZRS6jTw4eTMBn0g/zh-cn_image_0000002628399636.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=178C6BD13BEE35C014005A504819D042F3EBEEC015C59B9E9897DA37A7E7DD97 "点击放大")
+1. 使用DevEco Testing-实用工具-UIViewer查看布局实现，确认滚动页面基于Scroll组件实现。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/bljVEvPZRS6jTw4eTMBn0g/zh-cn_image_0000002628399636.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=9238837B87CD57280071EBF872846DFD28F43D89706D99BE849C40C0561C1A60 "点击放大")
 
 2. 排查代码中关于顶部固定区域透明度变化的相关事件是否在onWillScroll回调函数中执行。
 
@@ -255,5 +255,5 @@ export function StackDemoBuilder() {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/smM0_hWOSresjdk9S4oNmg/zh-cn_image_0000002658798903.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=279C806F78DF8E7D0746D91B222A645B68CB4091EDB450E552989C9F5A96A17D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/smM0_hWOSresjdk9S4oNmg/zh-cn_image_0000002658798903.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B6988FFD3F41D7A0954CF5A485C839660C41051C356A6D59E1F27BAF142AF2 "点击放大")
 

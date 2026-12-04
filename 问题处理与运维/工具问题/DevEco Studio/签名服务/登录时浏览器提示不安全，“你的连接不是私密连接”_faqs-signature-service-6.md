@@ -8,7 +8,7 @@
 
 DevEco Studio云端服务平台使用的是ACTALIS颁发的商业证书。主流浏览器通常预置了ACTALIS公司的根证书。如果遇到上述问题，可以通过以下措施解决：
 
-1. 检查是否已安装ACTALIS公司的根证书（不同浏览器的查看方法请自行查阅）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/1LQBALsMS_6XXXIpPfxitQ/zh-cn_image_0000002624478734.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB0873EBEC18CD326A75E6312C305686CA3E60C716FA77AF03A3ECE083980EC1 "点击放大")
+1. 检查是否已安装ACTALIS公司的根证书（不同浏览器的查看方法请自行查阅）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/1LQBALsMS_6XXXIpPfxitQ/zh-cn_image_0000002624478734.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=191B0774AEA28A8F3AC0AF33EDF4AB6E1C39F52606D5A97EDB8EEA1C37589160 "点击放大")
 
    * 已安装：检查Actalis证书是否被禁用。
    * 未安装：请前往[https://www.actalis.it/area-download#](https://www.actalis.it/area-download)下载和安装"Actalis Authentication Root CA"，安装完成后重启浏览器即可。
@@ -16,5 +16,5 @@ DevEco Studio云端服务平台使用的是ACTALIS颁发的商业证书。主流
 3. 在**受信任的根证书颁发机构 > 证书**中，找到 Actalis Authentication Root CA，右键点击并选择"属性"。
 4. 选择"启用此证书的所有目的(E)"，点击**确定** ，然后重启浏览器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/AuPkLSr7RJ2WhdpCbxW4GQ/zh-cn_image_0000002654798095.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA04BE48EB589BD8DBD47164A4B6BB21851B8606566395CF0C93275A5FED33A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/AuPkLSr7RJ2WhdpCbxW4GQ/zh-cn_image_0000002654798095.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=12BBD446DD3818DC75D546CD560A84F99F0307B58BC49498E46FA463FE3C52D9)
 

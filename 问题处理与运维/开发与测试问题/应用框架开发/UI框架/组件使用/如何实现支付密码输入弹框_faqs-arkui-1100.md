@@ -107,7 +107,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Kvd0-gAERImMdK1i5QO0NQ/zh-cn_image_0000002628407448.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3E26F7AD5B59F8CB5FCC1EBACD6547795FC4E6D0D0BCB19636B68CE2305985 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Kvd0-gAERImMdK1i5QO0NQ/zh-cn_image_0000002628407448.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F3285837A52B2E77FE5ADAC82BCDB758B3C9BB763F19888092613E9BC77C834 "点击放大")
 * **方案二** ：通过自定义弹窗实现密码输入弹窗的主体页面，并通过输入法框架提供的attach方法给自定义密码输入框绑定软键盘。
   1. 创建@CustomDialog组件，用来承载密码输入弹窗的主体页面。
 
@@ -507,5 +507,5 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/FXczSr_jT1S2GOvGmuUcPw/zh-cn_image_0000002628567344.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=5276C78B0FF44E051D56D12EBBFB073A8D42483C671C5ECD548C5C99C9795B97 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/FXczSr_jT1S2GOvGmuUcPw/zh-cn_image_0000002628567344.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=0989044B6CCC3035C26195BE9158545BE026F30E60B3945C4FCC2652F522372A "点击放大")
 

@@ -13,7 +13,7 @@
 
 1. 检查PersistentStorage存储的Token信息是否持久化在本地。检查"/data/app/el2/100/base/包名/haps/entry/files/persistent_storage"文件，发现Token信息已经持久化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Y2XDYn6MQPyXGgFGgZdt5w/zh-cn_image_0000002659138355.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16B55458B0A50E401B5F94A114650327BECA802E0A842E4DEEC1A507F1DF601 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Y2XDYn6MQPyXGgFGgZdt5w/zh-cn_image_0000002659138355.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=71364817A70DD79DA9EDCD1BDDB5CA2AFD416B7EE5B6603FE1B5AA377D0A42A3 "点击放大")
 2. 检查EntryAbility中获取Token信息是否有值。经过断点调试，发现该值为空。
 
 ## 分析结论

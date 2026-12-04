@@ -4,7 +4,7 @@
 
 进入Web页面后，页面内容先上移后下移，造成视觉上页面内容抖动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/vVMiyr74RaGst5ZvO8cx0g/zh-cn_image_0000002629059044.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD9167691BE6268101742BABA5AEFC948D299F1E252F709DF0D7B29DFFB50D56 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/vVMiyr74RaGst5ZvO8cx0g/zh-cn_image_0000002629059044.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D072035202CF69C163BE26E19459DFE2041BBC0E8622104395355DCC8172A2 "点击放大")
 
 ## 背景知识
 
@@ -138,7 +138,7 @@ H5页面设置了在数据为空时不显示该组件，且数据获取的等待
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/EskykdyBRC6_Q1Md7hXeBA/zh-cn_image_0000002659258347.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1491D56455D28DC54E6F81301EDEB7B422C0EFCFAE36EA1B88C53916C7D1C5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/EskykdyBRC6_Q1Md7hXeBA/zh-cn_image_0000002659258347.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=76DAE433153E0880367B2089321E3BB70123F32E9756B98986DCAB62B1E3D7E1 "点击放大")
 * 方案二：延长数据获取的等待时间。
 
   ```screen
@@ -217,5 +217,5 @@ H5页面设置了在数据为空时不显示该组件，且数据获取的等待
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/G39R0tZtT3mCXjnC_2e_aQ/zh-cn_image_0000002628899128.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C51903C5DCAE87E43FBFD918E4C3660217D92FEF102668860D2DDF6DFBA6D435 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/G39R0tZtT3mCXjnC_2e_aQ/zh-cn_image_0000002628899128.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=42C0F94E73598620C31570454156881283A07428595DF4C5CF6B09B8562F94CF "点击放大")
 

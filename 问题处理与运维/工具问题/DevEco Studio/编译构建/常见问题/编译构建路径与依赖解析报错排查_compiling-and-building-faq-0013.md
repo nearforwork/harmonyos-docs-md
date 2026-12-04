@@ -2,7 +2,7 @@
 
 **Q：构建报错："hvigor ERROR: Error: EINVAL: invalid argument, mkdir 'D:xxx\yyy\zzz\D:'"，如何解决？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/8BQeLmS0QNCuR0elWZt9eA/zh-cn_image_0000002799412069.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B1A416C3E0BC1533460A1E246BB93329E876BC76C8BEA7F21D99C992E8BC2A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/8BQeLmS0QNCuR0elWZt9eA/zh-cn_image_0000002799412069.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=852E3DC173D5C5947C320A9E065B9BC6E8C4B36A70FB1BD55E40A23A95DDAA2F "点击放大")
 
 常见错误场景：工程A通过引用外部模块的方式使用了工程B中的har模块，在工程B中执行ohpm后，在工程A中没有重新执行ohpm install直接编译（或者调试），导致编译报错。
 
@@ -10,19 +10,19 @@
 
 **A**：解决措施如下：
 
-1. 在问题工程中重新执行ohpm install，或者sync。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/mvLODgYqS_anzRcZrvwmag/zh-cn_image_0000002799532117.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=51CF062820CFD62726A044346B816119278ECFD2E28B73AC1E51B581BE1B1D4D "点击放大")
+1. 在问题工程中重新执行ohpm install，或者sync。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/mvLODgYqS_anzRcZrvwmag/zh-cn_image_0000002799532117.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8C92F9F9A8B4566476192E34968207A3D7E7FA6A1874534B4602B5985629427 "点击放大")
 
-2. 使用build菜单先进行构建，再调试运行。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8mSqLO70RWKVayEfuDCjhQ/zh-cn_image_0000002770132280.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1DA7FD1370853A473CA033FE9C7F9A39E864E95BC66F85BD82F673EB4D5016F "点击放大")
+2. 使用build菜单先进行构建，再调试运行。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8mSqLO70RWKVayEfuDCjhQ/zh-cn_image_0000002770132280.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9AA1E3B09E82A189E40A309897FAED6354B1A26F67EF56267B47332D8C0B088 "点击放大")
 
 **Q：编译报错"Local dependency in parameterFile does not exist"如何解决？**
 
 **A**：错误描述：parameterFile 中的本地依赖项不存在。可能原因：parameterFile中定义的值不存在。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/mOUsUf15TXmADP-LEK9acA/zh-cn_image_0000002770292288.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=E23201663D8A59318BE94D47CE9CF0BED8050340F3FBAF061458C15570A18135 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/mOUsUf15TXmADP-LEK9acA/zh-cn_image_0000002770292288.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=297371CDA19BFFD1E931DD8B9448A6E511459898A4C89766D271447904E7E4F9 "点击放大")
 
 解决措施：检查本地依赖路径是否存在，以及是否区分大小写。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/-plocQgYSNa5zyZZNi4QrQ/zh-cn_image_0000002799532217.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABEBA2AE91B756818379513AE18AFFE5F4A990C21A5527108FF076D16C531402 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/-plocQgYSNa5zyZZNi4QrQ/zh-cn_image_0000002799532217.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAB35A24AE9B305C7CB09D4D653A7B5D15717937E2E3239F2277B00D69ABBED "点击放大")
 
 **Q：DevEco Studio编译时出现错误，提示"no such file or directory, realpath 'xxx'"错误信息。**
 
@@ -38,7 +38,7 @@
 
 可能原因：导入文件时，大小写不一致会导致问题（导入到单个文件夹时，默认寻址小写 "index.ets"文件，但该文件夹下仅存在大写"index.ets"文件）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/g3Mo8EPXTum0z445bUB3og/zh-cn_image_0000002770292346.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04FE2AFCAB411BBCA95CDA510E96DDFE98DCD09D47F90B0853159910842720E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/g3Mo8EPXTum0z445bUB3og/zh-cn_image_0000002770292346.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6232F1DECD9D04AE8714168A94CE4E9A887DFD3E29D1ED87D648D2CD59F60FC "点击放大")
 
 解决措施：检查import文件的大小写。
 

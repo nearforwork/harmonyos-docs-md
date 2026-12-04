@@ -4,7 +4,7 @@
 
 如下图所示，需求是现在有A、B两个组，A、B两组中的元素可以拖动，并且A组中的元素可以拖动到B组，B组的元素同样可以拖动到A组，请问如何实现这种多组之间相互拖拽的效果？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/gnojElTOSk6YN3aM_Sl_MQ/zh-cn_image_0000002628599868.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE3F9ABF4E49B779F69B30A77B6EB209992A2DC1B752E03F42678A580E64FFF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/gnojElTOSk6YN3aM_Sl_MQ/zh-cn_image_0000002628599868.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4DEEE8B75B6BD2BF4355D8CD536F50E2894B432D3056CA979193544A8D6F43 "点击放大")
 
 ## 背景知识
 
@@ -311,5 +311,5 @@ struct GridDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ZHdBeYnJSlmwu5VHHCVXhw/zh-cn_image_0000002628759786.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D7825AC57A2650112EA5EFC8A3BF1989A2C11BB7CA35DABAB88EEBF66BE292B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ZHdBeYnJSlmwu5VHHCVXhw/zh-cn_image_0000002628759786.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=D158D919D709BB14DF3722533FD52D9EB19A810059EFBDB2240C7D92BB50E245 "点击放大")
 

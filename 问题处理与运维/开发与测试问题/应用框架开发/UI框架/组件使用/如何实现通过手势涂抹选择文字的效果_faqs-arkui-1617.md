@@ -10,7 +10,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/xp-NPcT7Q-6W5syvm30HBA/zh-cn_image_0000002658852647.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9C94D0E4BBF6D73C9799F58ECC20B5B309C35530CEC573ACDA85E6A7C96C600 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/xp-NPcT7Q-6W5syvm30HBA/zh-cn_image_0000002658852647.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D168EF1792BBDD305F47E718E407E1019E841EE3E4D5ACAEA3A0E04B33C11A7F "点击放大")
 
 ## 背景知识
 
@@ -151,5 +151,5 @@
      > 说明
      >
      > 要提取出选中的文本数据进行后续处理，只需遍历一遍文本选中状态数组selectedStatus即可。
-* 效果预览：单独点击文本项选取和取消文本；长按之后滑动文本；对于已选取的文本，再次滑过则会取消选取状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/P-4KW3vmSx6EUdvOpoCa5Q/zh-cn_image_0000002628773284.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DDA6D841B2EB931F1182576CB4FAE5999B6C8A8D6154CB47D8A56789496467 "点击放大")
+* 效果预览：单独点击文本项选取和取消文本；长按之后滑动文本；对于已选取的文本，再次滑过则会取消选取状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/P-4KW3vmSx6EUdvOpoCa5Q/zh-cn_image_0000002628773284.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=545B5A3DC5296E6CF8AA960ED8F5DAB6906D48B3E1FD8B307E27AD75F4AA4DC8 "点击放大")
 

@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/LUWXkPrWSm-B5RdJD5gq6g/zh-cn_image_0000002628409364.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=92C043DF2EBF095FFD140E40317FDC47E3799AC5FAC1D4E918E1719195216CD2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/LUWXkPrWSm-B5RdJD5gq6g/zh-cn_image_0000002628409364.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=99491AA03BB4F53056C1A0546256348B8B3CCC29D0AE90A0028E70314A9B40DE "点击放大")
 
 * [ets_frontend组件](https://gitcode.com/openharmony/arkcompiler_ets_frontend)是方舟运行时子系统的前端工具，结合[ace-ets2bundle组件](https://gitcode.com/openharmony/developtools_ace_ets2bundle/tree/master)，支持将ets文件转换为方舟字节码文件。使用ets_frontend组件下的es2abc可执行文件将JavaScript文件转换为方舟字节码文件。
 

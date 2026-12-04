@@ -94,7 +94,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/-7ID-ciCQZerpGT60rnxTQ/zh-cn_image_0000002658955329.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=F64771B76DDAAAAC4DEE08F9CAE758AFCFC6AF007EC50C29FC0D52E9DF88895A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/-7ID-ciCQZerpGT60rnxTQ/zh-cn_image_0000002658955329.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B94E7F30271753DDC656CB67CEF877DC21F5F8F55A8B16578078CB848B019D "点击放大")
 * CheckboxGroup还可以和List组件组合使用，点击"全选"后实现全部选中，参考示例代码如下：
 
   ```screen
@@ -182,5 +182,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/VB4u2C2YRCefY9kH8QnGRw/zh-cn_image_0000002628596112.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073114Z&HW-CC-Expire=31536000000&HW-CC-Sign=03710534A3E8F5D7B94C771ECDE7291C71CC5E218574577422F5F9BD2B2F7C2C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/VB4u2C2YRCefY9kH8QnGRw/zh-cn_image_0000002628596112.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62882A612332E0DE6E9E83D4FD3D6CC35AFF191DF44AEC7A4D888E86BE81B11 "点击放大")
 

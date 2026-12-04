@@ -60,7 +60,7 @@ struct Parent {
 
 当首次点击Button时，Button中文本"初始值"变更为"变更值"，UI刷新成功，但弹窗showToast和输出日志的"from Child callback Prop"的值仍为"初始值"，只有再次点击后，弹窗showToast和输出日志的"from Child callback Prop"的值才会变更为"变更值"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/pJF3qPOvRpe7EKoMRbFX7g/zh-cn_image_0000002628777478.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=677A1202328D8100D4573169A9FC96829246A3DD24AFFC34BBD35971B7681196 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/pJF3qPOvRpe7EKoMRbFX7g/zh-cn_image_0000002628777478.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=747BA9C0917A3DBE64509C6C3A2D1FD0BE268A2DD4A10A7CE845A3965064CB98 "点击放大")
 
 ```log
 12-22 15:41:50.041   13492-13492   A03d00/JSAPP                    com.examp...42649434  I     from Parent State 变更值
@@ -154,7 +154,7 @@ struct Parent {
 
 第一次点击Button后，弹窗显示内容为"变更值"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Z8y1DltKSdi005XsKiTOhg/zh-cn_image_0000002658976793.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A61D7EE9EE1A10CE30251AE1116F0595035DCBC65851B19856C85BCFB8FAB1E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Z8y1DltKSdi005XsKiTOhg/zh-cn_image_0000002658976793.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BE4F5931AFA858B29C99698438A480C1A384390E40B6FD9012605A074C10339 "点击放大")
 
 打印日志如下：
 
@@ -239,7 +239,7 @@ struct Parent {
 
 点击Button时，弹窗显示"变更值"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zJy_8uZCRPS3_u9FCkTXkA/zh-cn_image_0000002658856853.png?HW-CC-KV=V1&HW-CC-Date=20261201T073112Z&HW-CC-Expire=31536000000&HW-CC-Sign=831564801268664A0C00E1A9FC6A5F1C12E9E519ED9C618AAAD0FE3F28B8747D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zJy_8uZCRPS3_u9FCkTXkA/zh-cn_image_0000002658856853.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=94FDEC6723C70BCBF5B399ADA8D92358675EAC512F1C894C9F50D47854FF04AC "点击放大")
 
 日志输出如下：
 

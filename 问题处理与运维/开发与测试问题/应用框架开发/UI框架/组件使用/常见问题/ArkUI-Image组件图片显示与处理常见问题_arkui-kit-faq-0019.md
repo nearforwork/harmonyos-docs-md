@@ -216,15 +216,15 @@ struct ChatBubbleStretchDemo {
 
 正常大小
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/9CK2h_YjQPiJiQwrQfk_uQ/zh-cn_image_0000002797250681.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3EBD52CAFEA640F2892B9D7BD8933C8131C584308CF5E952ADA05C4D9F20CB4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/9CK2h_YjQPiJiQwrQfk_uQ/zh-cn_image_0000002797250681.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=253AB24F2A1935131B37F2002B8A09A6D0461F3729B99567DD49C3DDC9049BCE "点击放大")
 
 左右拉伸操作
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JzIc0v85Tqa-cYQA_lvMmg/zh-cn_image_0000002767970732.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=24FA13A15B125B0C0DF67719E4AC4DEE59239C5D9EC63B364137DFA66AE8933A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JzIc0v85Tqa-cYQA_lvMmg/zh-cn_image_0000002767970732.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=889681A4DFECC9A520E4C684B79B7E2BF5951B996E693ED26E01B423BB27803D)
 
 支持多行上下左右拉伸
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/JUza2639Q3q7uwhoG0oA0g/zh-cn_image_0000002797250683.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E62BA3BA5D663F007B8401E07F263B1A6CCCE16E01950304B3884DC5D9287D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/JUza2639Q3q7uwhoG0oA0g/zh-cn_image_0000002797250683.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6219DA24EAA30BD6E8567D735B3123FDDE69A6501871FEA3C509B70CBAA53DEF)
 
 上述示例实现的是图片拉伸中间，四周保持不变。还有另一种拉伸方式，实现图片拉伸四周，中间保持不变，示例如下。
 
@@ -301,7 +301,7 @@ struct DrawingLatticeResizeDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/cAi69LyFQia0XMtPLTBNdA/zh-cn_image_0000002797370663.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=92CE0119ACB76928C6673A2DB72FAFE0A58D2BC8DDD0907C074D33249AB11F3A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/cAi69LyFQia0XMtPLTBNdA/zh-cn_image_0000002797370663.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF2F209628545F373A6B4A1FD22760F1FCCACE3D18EF92DDE95535B0B81A712 "点击放大")
 
 **A**：要缓解图片放大时的锯齿问题，可将Image组件的interpolation属性设置为ImageInterpolation.High，以启用高质量的插值算法。
 
@@ -333,7 +333,7 @@ struct ImageScalingDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/aaC6iEULRoW8qH4o5rkjqg/zh-cn_image_0000002797250685.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C59A3B0FAD3D98879B068662283C56E2808ED771411EA3AC1B2A0C36F009444 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/aaC6iEULRoW8qH4o5rkjqg/zh-cn_image_0000002797250685.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C162140384E723B006ACC842C53271D049568BABBCBED14C172F6409BFF42F0 "点击放大")
 
 **Q：如何实现图片自适应不失真？**
 

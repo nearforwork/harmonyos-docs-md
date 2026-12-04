@@ -4,7 +4,7 @@
 
 正常情况下Web组件通过url加载视频时，默认会提供一个下载按钮：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/n3fSJ6a0RCmMl-NtRaY5Ag/zh-cn_image_0000002629059054.png?HW-CC-KV=V1&HW-CC-Date=20261201T073111Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2FC530CB478A82E9A1E42C17F48A6BF2910CC4B7607BD04259AA567E149BD2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/n3fSJ6a0RCmMl-NtRaY5Ag/zh-cn_image_0000002629059054.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADFEBC51D74FF4EF3A64E199B3333D98E09098F98997AE2DE7CDC915969B4E6 "点击放大")
 
 如上图所示。但是有些场景下并不希望视频被下载，如何实现隐藏下载按钮？
 

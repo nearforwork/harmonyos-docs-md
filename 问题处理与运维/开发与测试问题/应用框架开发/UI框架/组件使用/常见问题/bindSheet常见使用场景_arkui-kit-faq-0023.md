@@ -305,7 +305,7 @@ struct SheetBuilder2 {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_SfW1ajZRgKb_wc6u_ykwQ/zh-cn_image_0000002798605250.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C56FE48F8BBE1757893B3AAFBCC3AE713B65E302D3C9E84E009CDFE2A797619 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_SfW1ajZRgKb_wc6u_ykwQ/zh-cn_image_0000002798605250.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=677439199CB0B85FA5C466E75CAB9EB71236CA920B675B3F4B9B1BBC166EF9E9 "点击放大")
 
 **Q：通过windowStage.createSubWindow创建应用子窗口，在该子窗口中给组件绑定bindSheet，点击该组件主窗口没有显示半模态窗口。如何在子窗口为主窗口打开半模态弹窗？**
 

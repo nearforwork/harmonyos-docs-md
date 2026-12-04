@@ -2,5 +2,5 @@
 
 进入**设置 > 应用和元服务**，点击对应应用，管理应用权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CFICRd1WRIy5IWFgeNsPag/zh-cn_image_0000002654798129.png?HW-CC-KV=V1&HW-CC-Date=20261201T073121Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E603F25B4DAAA333AF84CBCF941EB6A126733CCF2EC08571B75F43AA7221D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CFICRd1WRIy5IWFgeNsPag/zh-cn_image_0000002654798129.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B6DAB5AA6A268C719E4EA44AD67D2CDBCBA53CACEF956E4361A2939CE163A1)
 

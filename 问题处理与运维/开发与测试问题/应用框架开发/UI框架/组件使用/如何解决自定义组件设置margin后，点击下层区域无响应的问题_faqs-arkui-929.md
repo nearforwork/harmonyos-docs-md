@@ -4,7 +4,7 @@
 
 在如下图所示的Stack组件中，有个Row组件A，以及堆叠顺序在A上方的自定义组件IconView（设置了IconView的zIndex(1)），IconView的组件区域为Row组件B，C区域是通过margin形成的布局边界。点击C区域，不会响应A组件的点击事件。如何使得布局边界C也能响应A组件的点击事件？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/PJkdCZnoSoC1S-9zIdpTzw/zh-cn_image_0000002658919545.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0DF463AAD1A6E0ECE43CF51A573C18730B06072F9AB84783094D3C6DEE742C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/PJkdCZnoSoC1S-9zIdpTzw/zh-cn_image_0000002658919545.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E36359C54823D7DBF65500C98F422D5DAFAF80A6F0C21B8E475DB5B62FFEAEE "点击放大")
 
 示例代码如下：
 

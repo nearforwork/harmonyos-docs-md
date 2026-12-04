@@ -4,7 +4,7 @@
 
 打开上传软件包界面后，提示"No app with the specified package name is found under the team."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kgEjXNFkRtyusFJ8BKvNlg/zh-cn_image_0000002654798193.png?HW-CC-KV=V1&HW-CC-Date=20261201T073120Z&HW-CC-Expire=31536000000&HW-CC-Sign=21BC793D0C1F650D479E5BDF0A49D0FAC32EF2569905D8EBDF6765EEE3380EE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kgEjXNFkRtyusFJ8BKvNlg/zh-cn_image_0000002654798193.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1473AED2D6D1F1FC77DD23B8F4C377F63096C27F7B557A29B1D0435B88EAB998)
 
 **解决措施**
 

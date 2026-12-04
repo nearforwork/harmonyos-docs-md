@@ -38,7 +38,7 @@ struct GIFBackgroundDemo {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Le6r1txUS22vYf4fFYejjQ/zh-cn_image_0000002762450782.gif?HW-CC-KV=V1&HW-CC-Date=20261125T081905Z&HW-CC-Expire=31536000000&HW-CC-Sign=28E2E89D95AEE7EF162FDEEDB4034A982284D78BEA8C31FCC1B39440383469FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Le6r1txUS22vYf4fFYejjQ/zh-cn_image_0000002762450782.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0D2642747F9DC524396A21BAC4EC49402134E6AA972A9CFAB46BE0AF404D92 "点击放大")
 
 **Q：元服务开发中可以加入GIF格式的动图并且正常循环播放吗？**
 

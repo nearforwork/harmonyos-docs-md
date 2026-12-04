@@ -4,7 +4,7 @@
 
 **A**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1OUfJHxCRoK48PkQVci00g/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=48143A901894FF46410ECFA4C7E50AEC6A304C62F82DCA608AD4785C0566C735 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1OUfJHxCRoK48PkQVci00g/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0F2F3AD49EE9FF5EA1D13E7B986F90D768A9ACC7182C36EB21914635B631923 "点击放大")
 
 ohpm registry access不通过可能有以下几种情况：
 
@@ -39,13 +39,13 @@ ohpm registry access不通过可能有以下几种情况：
 
      执行结果如下图所示，则说明代理设置成功。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EXb1Uf57T3aRMaMJH_ogDg/zh-cn_image_0000002772863250.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=74CEABB753C0C5F46573D15A499584F51C76E3F8DCF0EC114CD8DED442BA1379 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EXb1Uf57T3aRMaMJH_ogDg/zh-cn_image_0000002772863250.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A7FBD77FF42ABEA87F448B3C6EC288AA8D5CE179440C030B67F0D1D0607240 "点击放大")
 
 **Q：环境检查时显示ohpm registry access不通过，registry证书地址校验不通过，详细信息提示"UNABLE_TO_VERIFY_LEAF_SIGNATURE"时如何处理？**
 
 A：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FuvZ8Su8SvS6-vsFJC13zA/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=A079736CBD3EE57AFEDAEB24835145D77D90421E6139FF962EFCD0E494454CF6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FuvZ8Su8SvS6-vsFJC13zA/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5768D421FF815D6714EAF3E2AECEC5085522484D81DCC2DE4F8F5FC95EC5BB "点击放大")
 
 该问题可能是校验registry证书时出现问题。
 

@@ -37,7 +37,7 @@ ACL权限即允许普通应用使用ACL方式跨级别申请的system_basic权�
    > * 在草稿态，您可以编辑或删除草稿。
    > * 在审核驳回状态，您可以查看驳回原因或重新申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nrIWWfDoQDurAv8ErJ9XpQ/zh-cn_image_0000002789637180.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AF9B139A62024F0F064D7DDAD6BEA01CF8078B4D622624ECB0A5F9BAC35EE9F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nrIWWfDoQDurAv8ErJ9XpQ/zh-cn_image_0000002789637180.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0FC2D164A9DEEC846E966CAD6E23B6811E619FD7475B4A81C4CF9C509449F30 "点击放大")
 4. 点击"ACL权限申请"，进入"ACL权限申请"页，仔细阅读注意事项后勾选"我已知晓"，选择需申请的权限，然后点击"批量申请"。
 
    一次最多可勾选申请30条权限。如果一次申请多个权限，这些权限的审核结果需等到所有权限审核完毕才返回。
@@ -47,39 +47,39 @@ ACL权限即允许普通应用使用ACL方式跨级别申请的system_basic权�
    > * 选择权限时，请注意各权限支持的设备类型，确保软件包声明的设备类型范围不超出申请的权限支持的设备类型范围，否则将导致应用/元服务安装失败。
    > * 如果应用/元服务使用的受限开放权限超出申请范围，或申请权限后使用的功能和场景超出可使用的范围，将影响应用/元服务调试或上架。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/RgQxGnkbTT6fhcvdLD6kTA/zh-cn_image_0000002818836559.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0BF9BF2610D95C0242289AE2357780AC1F4CEA4D8E9244EA3F1C26A5D520C1 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/RgQxGnkbTT6fhcvdLD6kTA/zh-cn_image_0000002818836559.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4979BAD6EBB32ABFCEDA8256DD7088DCFB3A4E489FF8A29E74C72572B2C68A "点击放大")
 5. 在"新建业务申请"窗口填写申请信息，然后点击"提交"。 说明
    > * 申请界面和使用场景因ACL权限的不同而存在差异，请以实际展示为准。
    * 部分ACL权限要求提交申请原因及附件。
      * 申请原因：必填，不超过256个字符。部分权限的申请原因需按模板填写或有特定要求，请严格按界面提示填写。
      * 上传附件：选填，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Epupdu0fQZm6-gmN6-rKkA/zh-cn_image_0000002789637150.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1C01A17D4FFC19B4FCAF6A0251E7C55A4023823160DBE495AC81AF2A125FE5)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/iEBOpIGNQvSL0p0OPGkVXw/zh-cn_image_0000002789637164.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DEB368C21C38E4D983F4DA631CBC0C22D9650C6AC7F1CB6B23F329012B3069E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Jg1albXPQRyZexCnKyGT-w/zh-cn_image_0000002818836565.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A5329E62F6BE8A79E7DC54B3CC2D94D42C5B2E16028207BC60274386EEF5D3)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bIiyUR1JTtWtXmVSoo5oPw/zh-cn_image_0000002818836553.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0E4E86D0B7337A65B6EB0F668B5A32CE11C435FAEEEBBDB0F0FA680A0E36E44 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Epupdu0fQZm6-gmN6-rKkA/zh-cn_image_0000002789637150.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4576D80F7028282A21D3F1F6B05DFB799DEED9882317B6AE901D986ACB22BF11)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/iEBOpIGNQvSL0p0OPGkVXw/zh-cn_image_0000002789637164.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB8255CD9C867DF0A81E7A77240E365484A7C42CC154D34B688D937B5F142CD)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Jg1albXPQRyZexCnKyGT-w/zh-cn_image_0000002818836565.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BFD3558BD488E09484DBF8B0DD0D6D13B02D54DAF0838A4C5AF179A628D56F9)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bIiyUR1JTtWtXmVSoo5oPw/zh-cn_image_0000002818836553.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C219AC0AFF7770C72678278A72294AAC15F249D3633A5C12BB0840D04A55E49D "点击放大")
    * 部分ACL权限要求提交使用场景说明及附件。
-     * 使用场景：必填。请选择符合实际的权限使用场景。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/iQXBgb5OTPyzmsSsy2mTfQ/zh-cn_image_0000002818836545.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA6855DBBAB5261D03669C3C0F17598C94B705AFEBA0E748FF5F700CE5368F4 "点击放大")
+     * 使用场景：必填。请选择符合实际的权限使用场景。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/iQXBgb5OTPyzmsSsy2mTfQ/zh-cn_image_0000002818836545.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=450B0DA9173C9FC8D214CF39EEDBA533EBD2DA85A6D5D90092270A5B5C470E8F "点击放大")
 
        若当前没有符合的使用场景可选，请选择"例外场景"，并在下方"申请原因"栏提供具体说明。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/A2Jc5Jr9RVCQzwANrSBIYA/zh-cn_image_0000002818956491.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8908D4055339C3AC309F57C1BAC0205EC62B6962D2D0600D0E2CD55D135413B5 "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/A2Jc5Jr9RVCQzwANrSBIYA/zh-cn_image_0000002818956491.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8434820FB58DDFA8E4810B012E258AC5A7991BD7DEF7C06E6B08F852C214AA "点击放大")
      * 上传附件：选填，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
-   * 若申请信息未填写完成，可点击"保存草稿"，提示您"草稿保存成功"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/3jI3Os8yQBKdpweXybb3lw/zh-cn_image_0000002822366961.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7BE4EC7D16EFA82D7B126F7DCC7C6098AF9B8D51CBE6B1C86D1B8B37476B16B "点击放大")
+   * 若申请信息未填写完成，可点击"保存草稿"，提示您"草稿保存成功"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/3jI3Os8yQBKdpweXybb3lw/zh-cn_image_0000002822366961.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=41AA4E9AC9FA001D908D7AF8BD313D2730C9DCE45E331521066D8901BCDC70F7 "点击放大")
 
      在"我的申请"界面，您可以编辑草稿或删除草稿。点击"编辑"进入上次未填写完成的申请界面，在此页面您可以继续保存草稿或提交申请。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/O4dqsCu2QGOz8rFvXQP7QA/zh-cn_image_0000002818956495.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A394FC517AA83EA0185C069EAB36FCE553BDFD47A6ED984441FBFE1F0A17C7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/O4dqsCu2QGOz8rFvXQP7QA/zh-cn_image_0000002818956495.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=700F9373F87D44C735FCB20A7687C66B67D0D7DFEA59E9EAB6BD57B9FAB00D2C)
 
 
 6. 弹出如下对话框，提示您可以创建试用调试Profile来提前试用申请的这些权限。 说明
    >
    > 如未弹出此对话框，请核实当前账号角色是否已[获取"访问调试类证书"权限](https://developer.huawei.com/consumer/cn/doc/app/hdc-team-account-guide-0000002752529227#ZH-CN_TOPIC_0000002789634982__li554810202712)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/P0HYnI_UT1eynjo_cQPglw/zh-cn_image_0000002789637158.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C31CB9FACCBE9AF2D77897FAEBCDCD3F8C99FB8195D0FCD04270ED5C3FE152C2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/P0HYnI_UT1eynjo_cQPglw/zh-cn_image_0000002789637158.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3EF72CCE9853A9A6B13E39FDA259B610C75BCD22C3BCF390CEF28340084E9FA)
    * 如需创建，点击"Profile页面"链接，打开创建试用调试Profile窗口，具体操作可参考[创建试用调试Profile](#ZH-CN_TOPIC_0000002789635188__section1443958124819)。
    * 如无需创建，点击"关闭"，进入互动中心页面，可看到申请已提交的消息。 注意
      >
      > 此入口为创建试用调试Profile的唯一途径，一旦关闭则无法恢复，只能等待ACL权限申请审批通过之后再正式使用权限，请您谨慎操作。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/91oju-lXSMCG3gv96-Bt9g/zh-cn_image_0000002789637186.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=181E813B33E1194F2E5DDC50240D87543938E184564252CC8DBA6FF1920B2B2D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/91oju-lXSMCG3gv96-Bt9g/zh-cn_image_0000002789637186.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7449163267777B7D7C5BBEE237820294F1B3F642E58CFA0D2D54E8E54B6D80F)
 
 7. 返回"ACL权限申请"页签，可看到权限申请状态变为"审核中"。权限申请将在限定的审核时长内处理，[步骤5](#ZH-CN_TOPIC_0000002789635188__li11369152061415)权限申请页面会展示每个权限的审核时长，您也可以查询[受限开放权限列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions)了解。审核结果将通过互动中心消息和邮件发送给您，请您耐心等待。
 
@@ -88,7 +88,7 @@ ACL权限即允许普通应用使用ACL方式跨级别申请的system_basic权�
    >
    > ACL权限信息需要添加到Profile中，建议您在创建Profile前先完成ACL权限申请。如果在创建Profile后ACL权限又有变化，需重新创建Profile。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/iZC-RlFIRGmgYMzTXwtTaw/zh-cn_image_0000002818836549.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA07B4499AA24F95F4F51B716E235555C9742CD81D9C810D645A91E8E47DBA24 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/iZC-RlFIRGmgYMzTXwtTaw/zh-cn_image_0000002818836549.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA635AF76A9D9B47B837F83FEDF90E60C38F353410AA57D27EDD0AE35F897C2 "点击放大")
 
 ## （可选）创建试用调试Profile
 
@@ -103,12 +103,12 @@ ACL权限审核等待期间，您还可以创建试用调试Profile来提前试�
    >
    > 如未弹出此对话框，请核实当前账号角色是否已[获取"访问调试类证书"权限](https://developer.huawei.com/consumer/cn/doc/app/hdc-team-account-guide-0000002752529227#ZH-CN_TOPIC_0000002789634982__li554810202712)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/CBxHlf7qQPGPd_2ETJzG_w/zh-cn_image_0000002789637160.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3EC229979BA7C3E09FCAE850618C1660D54B9F29DBDB02EC079A7F6177A52E5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/CBxHlf7qQPGPd_2ETJzG_w/zh-cn_image_0000002789637160.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=87772D8F616178F6B5136976B42D78398B6BAAF238F8B33C598CDFE8C1CD18EC)
 
    > 说明
    >
    > 提交ACL权限申请后，若界面提示当前应用/元服务的试用调试Profile数量已达到上限，您可先前往"证书、APP ID和Profile > Profile"页面删除部分试用调试Profile，下一次提交ACL权限申请时便可创建新的试用调试Profile。
-2. 进入"添加试用调试Profile"页面，配置Profile信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-6QtkKrAQoGEV9G4p_70TQ/zh-cn_image_0000002818956461.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=126E06B177B6017D6483C23F8579E00A557C175011439E2F16AA350E2ED1B822)
+2. 进入"添加试用调试Profile"页面，配置Profile信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-6QtkKrAQoGEV9G4p_70TQ/zh-cn_image_0000002818956461.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE8E301C7D32FBB84204191F3FC78F216EFEFB9D5CC6FEC854C7CBEC4973093)
 
    |参数|说明|
    |:--------|:---------------------------------------------------------------------------------------------------------------------------------|
@@ -124,11 +124,11 @@ ACL权限审核等待期间，您还可以创建试用调试Profile来提前试�
    >
    > Profile创建成功即为"生效"状态。若Profile状态变为"失效"，表示当前Profile已不可用，您需要重新创建Profile。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/S97NasNOQiO3fNuw1Laviw/zh-cn_image_0000002789797098.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C665F4F1D7589764E849E2316D902896C891E430D73966E0D81AB628EDC3B235)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/S97NasNOQiO3fNuw1Laviw/zh-cn_image_0000002789797098.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E922C9EE188FC558E46589F7D6C2118CFF35E677C05D2E0329089DFB97FBA9)
 
 4. （可选）"生效"状态的试用调试Profile还支持修改Profile绑定的调试设备。点击"编辑设备"，重新选择调试设备即可。 说明
    > * 修改调试设备后，会生成新的试用调试Profile，请在生效后重新下载试用调试Profile。
    > * 如后续需添加新的调试设备，请先参考[注册设备](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-device-0000002283189937)将新设备添加到设备列表，再点击"编辑设备"新增选择该设备，之后重新下载试用调试Profile即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/2csZW6v1T769dw3o5WWVUw/zh-cn_image_0000002789797106.png?HW-CC-KV=V1&HW-CC-Date=20261130T074230Z&HW-CC-Expire=31536000000&HW-CC-Sign=57858A6E1A752AB321D3D17D9D67E04FF0DED6E79B6EF4D404319233C3E17B96)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/2csZW6v1T769dw3o5WWVUw/zh-cn_image_0000002789797106.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A4581C110733FE9BC11C699043ED15F4DDED483A2EC64D8BA5861F1F32A6442)
 

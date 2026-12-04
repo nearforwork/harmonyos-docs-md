@@ -12,7 +12,7 @@
 
 ## 问题定位
 
-1. 确认应用是否进行获取用户头像和昵称的申请操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/lm6qqMivQEyBITuu5_SgLg/zh-cn_image_0000002658793675.png?HW-CC-KV=V1&HW-CC-Date=20261201T073119Z&HW-CC-Expire=31536000000&HW-CC-Sign=708C28FDF86367C976270DA091EB0AC8F87BECC0DE5D823A8C447AA810319A95 "点击放大")
+1. 确认应用是否进行获取用户头像和昵称的申请操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/lm6qqMivQEyBITuu5_SgLg/zh-cn_image_0000002658793675.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=62FC017D1DC3C0D634E7B15059BA5A3FA7CD0F606B162F4A9CF72CE77E12C69C "点击放大")
 
 2. 排查是否进行获取用户头像和昵称的相关代码开发。
    * 排查是否导入authentication模块及相关公共模块。

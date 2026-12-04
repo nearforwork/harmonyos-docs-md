@@ -32,7 +32,7 @@ struct Page {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gmWYxX6RRe6wNvov-zxMQQ/zh-cn_image_0000002792081947.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAF7110D708768A65CD9C089AA5703B45D0357AEFA246CEE998D118572E40FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gmWYxX6RRe6wNvov-zxMQQ/zh-cn_image_0000002792081947.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=05924093E7C663145220A73B074F2BF2219200FF191892A1885122494C310077 "点击放大")
 
 **A**：上述问题是因为子组件设置了宽度为100%，且同时设置了相同的左右margin值，即设置子元素与父元素左右保持相同的距离，但由于宽度为100%，左右设置了相同的margin导致左右边距相互抵消，实际的margin出现在了屏幕之外，想要实现子元素距离父元素左右有一定的距离可以通过下面两种方式进行处理。
 
@@ -100,5 +100,5 @@ struct Page {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ACSmA8IqQ1icD-XKSc-xQw/zh-cn_image_0000002762843308.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F1906608687240DB8F91B9CB7CAC57D679A686B7CD9F9DC24FE31579100E85 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ACSmA8IqQ1icD-XKSc-xQw/zh-cn_image_0000002762843308.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D015A539C4722E52760625EBE3D6A7FE93E87A0108A6E992EE3DF9C33EA3D3 "点击放大")
 

@@ -4,7 +4,7 @@
 
 如何实现光标跟随，同时四个角线同步跟随的效果？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/bA09jEkMQWykz84_VgDBMw/zh-cn_image_0000002658929093.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2C9469705282E9CABF0472D639A08D2A69CC4C7D53E0F8AA7F7C47FB437A20 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/bA09jEkMQWykz84_VgDBMw/zh-cn_image_0000002658929093.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D8AFAF7027CB74469C73FAAFDF7880431145B7BF8992F5F3A110146509870E "点击放大")
 
 ## 背景知识
 
@@ -403,5 +403,5 @@
 
 代码效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/FgmXhBfDRbuFo53jbqB__w/zh-cn_image_0000002658809145.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=0766F0A068E83A67D6404F311A2D0F1DB115902D558175D4C46B2959EE1F51C7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/FgmXhBfDRbuFo53jbqB__w/zh-cn_image_0000002658809145.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD97971DEEEBEE2173AE97830730B9B59F71D75BFBF787122AEC956ADD32FB0F "点击放大")
 

@@ -406,7 +406,7 @@ struct CorrectImplementationExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/AnB5CrMISVCFkAhoamtcsA/zh-cn_image_0000002658806605.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=729D9B89132545D9326761F7D17B866CF84B7CF68110F303498BB39B8BA667BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/AnB5CrMISVCFkAhoamtcsA/zh-cn_image_0000002658806605.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F100479E4FF4B3AB3C04D242B8C8770A98AE29422B0264120BDCD10BCC0A34F1 "点击放大")
 
 ## 常见FAQ
 

@@ -69,7 +69,7 @@ struct Index {
 
 问题效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/xVuvOzkvRAiPHBP0JjBuTg/zh-cn_image_0000002658914075.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E082215C299D5B5DAA134912C26B1EF26D652FB97D9A577D9DE82C0DA77414 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/xVuvOzkvRAiPHBP0JjBuTg/zh-cn_image_0000002658914075.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD1EE8900B75484959095D6E81F3576D13A99F2D5B6AD54588A769C4FDE6FDB "点击放大")
 
 ## 背景知识
 
@@ -150,5 +150,5 @@ struct AnimationOutOfSync {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ydM7XdnrSTKhTsrcvvbZUA/zh-cn_image_0000002658794123.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C015D10C2F20F49E0B1E9D197E509579C7886A1FDE68D61CF9DE21835DC7D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ydM7XdnrSTKhTsrcvvbZUA/zh-cn_image_0000002658794123.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F48110092C1019B08C6A09CAB99553A567B3F6AB90012F952493A8906820C685 "点击放大")
 

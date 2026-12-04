@@ -119,7 +119,7 @@ function reqNotification(context: common.UIAbilityContext) {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/XXm0pOtuSA-3srLZRMoNaQ/zh-cn_image_0000002776400561.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=0669156E67691E2AC9F8349D6ACA250056AB54E1D0F841889E7E7CEC39C49E70 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/XXm0pOtuSA-3srLZRMoNaQ/zh-cn_image_0000002776400561.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E0F5ABD89C16506628B462E8A9A6B5F39A451D89518068B54EC0556F0177CF "点击放大")
 
 Q：因为首次申请和二次申请权限调用方法不同，那么如何区分是否首次申请权限？
 

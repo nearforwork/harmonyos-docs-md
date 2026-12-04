@@ -71,7 +71,7 @@ struct demo {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/qRFA2HVvQrCZoQiMlghzag/zh-cn_image_0000002628398642.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=209F16D0D3B460AA2638B45F67FE3EEF3483AA89BD3A49A37EE997C880F0C436 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/qRFA2HVvQrCZoQiMlghzag/zh-cn_image_0000002628398642.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F1B8C17B85D44F543BFAA03E5402A88295A9BAC65867621AAE63E4D8020F49 "点击放大")
 
 ## 总结
 

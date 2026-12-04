@@ -7,7 +7,7 @@
 ## 解决方案
 
 1. 配置元服务链接：作为目标方提供App Linking跳转能力时，您的账号需要是[企业开发者](https://developer.huawei.com/consumer/cn/doc/start/edrna-0000001062678489)账号，且已开通了[App Linking服务](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-applinking-enable-0000001058870473)。具体配置步骤参考[创建元服务链接](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-applinking#section48651523147)。
-2. 将配置的元服务链接点击发布，使其处于"已生效"状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/pSjXAi8mRmWMZP8e6U7IHA/zh-cn_image_0000002628398484.png?HW-CC-KV=V1&HW-CC-Date=20261125T081905Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE7E4C21367DF81028BDAD808511FC01004EFCE357EDA9741EB6B01280F77A0 "点击放大")
+2. 将配置的元服务链接点击发布，使其处于"已生效"状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/pSjXAi8mRmWMZP8e6U7IHA/zh-cn_image_0000002628398484.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=209830E57C7D973EF8FEFB3DD43091375D091517EBD0C1761A5BA129BA3824ED "点击放大")
 
    > 说明
    >

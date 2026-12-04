@@ -223,5 +223,5 @@ struct SwiperArcPage {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/wa55NzeFTBiKbysZ6nBvCA/zh-cn_image_0000002658917859.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=645BBA2C5341EDB1EEC56E0591F4CC6A71C5182EE36F34B351C6995038C63F94 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/wa55NzeFTBiKbysZ6nBvCA/zh-cn_image_0000002658917859.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=5691739EF99155939D9D915B3AFDC44DDDD34A9CFB180D26E72248E39DC3C1B9 "点击放大")
 

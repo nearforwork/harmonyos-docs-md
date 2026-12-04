@@ -11,7 +11,7 @@
      * [触摸热区设置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-touch-target)和[触摸测试控制](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-hit-test-behavior)可以控制Touch事件的分发，从而可以影响到onTouch事件和手势的响应。而绑定手势方法属性可以控制手势的竞争从而影响手势的响应，但不能影响到onTouch事件。 说明
        >
        > 触摸测试流程从根节点开始遍历，默认按照UI的Z序由子节点开始收集事件响应链（决定组件的响应顺序），触摸事件（onTouch事件）是冒泡事件默认会向上一直传递下去，直到被消费或者丢弃，允许多个组件同时触发。
-     * 事件响应链：ArkUI事件响应链收集，根据右子树（按组件布局的先后层级）优先的后序遍历流程。响应链举例，按下图的组件树，hitTestBehavior属性均为默认，用户点按的动作如果发生在组件E上，则最终收集到的响应链，以及先后关系是E->D->A。因为组件D的hitTestBehavior属性为default，收集到事件后会阻塞兄弟节点，所以没有收集组件B的左子树，存在遮盖关系。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/RkZjEy4bTe28AcupKfmuVg/zh-cn_image_0000002658976791.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B6D08FE744CF1C153738D79ECAC7E77AED61D987CCE08E4F62A0BE0A6DED09)
+     * 事件响应链：ArkUI事件响应链收集，根据右子树（按组件布局的先后层级）优先的后序遍历流程。响应链举例，按下图的组件树，hitTestBehavior属性均为默认，用户点按的动作如果发生在组件E上，则最终收集到的响应链，以及先后关系是E->D->A。因为组件D的hitTestBehavior属性为default，收集到事件后会阻塞兄弟节点，所以没有收集组件B的左子树，存在遮盖关系。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/RkZjEy4bTe28AcupKfmuVg/zh-cn_image_0000002658976791.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAAAC8AB4FA88A88AFAC490D3F787EFED91F033BB16AADDDFA01A37210523CC5)
 
   2. [手势与事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture-events-multi-level-gesture#手势与事件)响应及优先级：除了触摸事件（onTouch事件）外的所有手势与事件，均是通过基础手势或者组合手势实现的。在默认情况下，这些手势为非冒泡事件，除非显式声明允许多个手势同时成功，同一时间只会有一个手势响应。 说明
      > * 系统手势：系统控件默认实现的手势（系统内置手势），调用某些通用事件内置的手势，比如拖拽，click，一些控件内包手势，比如[bindmenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-menu#bindmenu)内包点击，[bindcontextmenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-menu#bindcontextmenu8)内包长按。
@@ -20,7 +20,7 @@
      * 当一个组件同时绑定多个手势时，先达到手势触发条件的手势优先触发。
      * 同一组件绑定相同事件类型的隐式手势和显式手势时，隐式手势会优先响应。比如显式手势TapGesture和隐式手势onClick，只会响应onClick事件。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/s3rhV-CCR9CK4F5BohNdNA/zh-cn_image_0000002658856851.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FCFF552185778097E3761F0536F0B8C037A4740800E23CD582E9F2A9947BDB6)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/s3rhV-CCR9CK4F5BohNdNA/zh-cn_image_0000002658856851.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE94C263147148B20DA142CA9B061E9EAA7D3FA473959D80E76108F9F80BD069)
   3. [自定义控制的多层级手势事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture-events-multi-level-gesture#自定义控制的多层级手势事件)：可以通过设置属性，控制默认的多层级手势事件竞争流程，更好的实现手势事件。
 * [单一手势](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture-events-single-gesture)：包括点击手势（TapGesture）、长按手势（LongPressGesture）、拖动手势（PanGesture）、捏合手势（PinchGesture）、旋转手势（RotationGesture）和滑动手势（SwipeGesture）六种。
 * [组合手势](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture-events-combined-gestures)：组合手势由多种单一手势组合而成，通过在[GestureGroup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-combined-gestures#接口)中使用不同的[GestureMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-combined-gestures#gesturemode枚举说明)来声明该组合手势的类型，支持顺序识别、并行识别和互斥识别三种类型。

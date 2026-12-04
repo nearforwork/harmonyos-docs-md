@@ -87,7 +87,7 @@ struct ListTestPage {
 
 问题现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/F_IviufPSvaxbUTqCgst0Q/zh-cn_image_0000002628392724.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C665A0271D30ADCE2D15B66BC94323F78D08B56281AECBF87563F79ED06CDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/F_IviufPSvaxbUTqCgst0Q/zh-cn_image_0000002628392724.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CCB51911B612160C61659C94A8AC42256FF7E5A57E098709C06889DBC97D64 "点击放大")
 
 ## 背景知识
 
@@ -319,7 +319,7 @@ ForEach渲染对象数组，删除数据时，刷新异常的原因是：ForEach
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Paaaw12nR0ScSnSyS57wrw/zh-cn_image_0000002658791997.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B312A038FC4D7E2ADDD75118152A880554E08BFE5F9F8E06AD27A47E1D5FE7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Paaaw12nR0ScSnSyS57wrw/zh-cn_image_0000002658791997.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C070F6358F9A919770A005E73262A09DFC6075405A32B615F84A1D8F095CCA4 "点击放大")
 
 ## 总结
 

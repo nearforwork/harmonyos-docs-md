@@ -4,7 +4,7 @@
 
 如何在新闻等列表页面中实现可展开的缩略图？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8L7j7IjXQ_Gv_PcJ4eqtpw/zh-cn_image_0000002658911939.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BC5E68CE6BCC9A948ABB6C5BF6F8FA1F7DF6E6BBBB94C81D9C44A5CFD0D4FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8L7j7IjXQ_Gv_PcJ4eqtpw/zh-cn_image_0000002658911939.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D317B47761B896A930A94619E06AB650618E32D2A60504441F8F68AC595A4F1 "点击放大")
 
 ## 背景知识
 

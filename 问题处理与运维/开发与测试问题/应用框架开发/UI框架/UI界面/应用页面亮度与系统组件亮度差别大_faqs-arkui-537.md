@@ -4,7 +4,7 @@
 
 浏览页面时，页面的显示亮度远低于系统组件的亮度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/A4DwJanjRzGIpLbRXb5CbA/zh-cn_image_0000002658910831.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=93979411690000BC90F135A2DA765B527AAE3E0CD158D836385732DECB15AA6D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/A4DwJanjRzGIpLbRXb5CbA/zh-cn_image_0000002658910831.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=84267F8B152A5DCB1294DF435B655B65BA1CEE5D67614D53B7E2277F5C9DD9BE "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，问题组件为Stack组件的子组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/HioQkTpuT3yMJ3Ma0_x85A/zh-cn_image_0000002658790879.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D16E75362DDC7A29C9DA6A114789D06AB3AD40D0F8BCF67D2607C4AEFD2A380 "点击放大")
+1. 使用DevEco Testing查看问题组件，问题组件为Stack组件的子组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/HioQkTpuT3yMJ3Ma0_x85A/zh-cn_image_0000002658790879.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B6C476D8A9A88C8680735111099831C4E6D10FFE3630EC751B0A7868705BED "点击放大")
 
 2. 查看该页面的设置，该问题组件的上层组件使用backgroundBrightness进行背景亮度设置，降低了问题组件的显示亮度。
 
@@ -124,5 +124,5 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Eo14DXJQTwul_ELmAxfB8Q/zh-cn_image_0000002628551514.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E429C093AAD7D97BE4B7C6144C8A6039841F536B88E42616AD683C154886024C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Eo14DXJQTwul_ELmAxfB8Q/zh-cn_image_0000002628551514.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=5650C555BBC9EA659F25DDD4F0132BB0999E06118A2754A4D639239BF5617C57 "点击放大")
 

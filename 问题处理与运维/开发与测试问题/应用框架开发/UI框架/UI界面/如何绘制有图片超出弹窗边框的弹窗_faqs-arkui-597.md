@@ -4,7 +4,7 @@
 
 如何实现如下图所示这一类弹窗，使图片超出弹窗上边框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/uorLykDcQ7K7G4R6Z7gTrg/zh-cn_image_0000002658791975.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF2FA8E21E10C52AFCE6FD410810C6BBE3A6230A9327B870ECE12BCEBBDD0966 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/uorLykDcQ7K7G4R6Z7gTrg/zh-cn_image_0000002658791975.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B96D801C34B00281A155B0F4F62818E831B1AF4A4D79B5A96166FC226BE3332 "点击放大")
 
 ## 背景知识
 
@@ -114,7 +114,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kdEYffJESWqmTBmSP7bF1A/zh-cn_image_0000002628552600.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=C20B64A9D19450514CAC77185A83E16DB90A618A1BC1A5DCAE366371A2BE8102 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kdEYffJESWqmTBmSP7bF1A/zh-cn_image_0000002628552600.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=4011F2A460996BF4F5D050D56DE8B4BA00F2D9A30671E3655C3E033051D32070 "点击放大")
 
 
 * 场景二：bindSheet半模态弹窗使用zIndex+margin实现图片超出弹窗边框效果。
@@ -220,7 +220,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XGaokSDdTQikztP-FW5RPA/zh-cn_image_0000002658911915.png?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE6D631EC3B61C16E5A083C25B6B4062EDD01D381781F82591E7E8ADCB37B80 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XGaokSDdTQikztP-FW5RPA/zh-cn_image_0000002658911915.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3FA1C5803323E66CF6AC636814AAAC44424D313B31C2AF07BC56265A8986B0 "点击放大")
 
 两种场景的完整示例代码如下：
 

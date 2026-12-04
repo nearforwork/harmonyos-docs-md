@@ -89,7 +89,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Ig6hYOxnSoq6QY8aqcC0Ug/zh-cn_image_0000002628552386.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6B45FF907886FD746B03934D0F971C5CEB8635ADD5D572966CAD11FEB1F05B9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Ig6hYOxnSoq6QY8aqcC0Ug/zh-cn_image_0000002628552386.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3D3D2DD478BE70F489241849123AF8D56FB785469F8C059120D2C140EC92BDA "点击放大")
 * **场景二** ：要想获取ListItem的总高度，可以通过获取List中每一个ListItem组件的高度，然后将所有高度进行相加。
 
   ```ts
@@ -133,7 +133,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9uNuBKlcT0CpRjqsd6tB7w/zh-cn_image_0000002628392496.gif?HW-CC-KV=V1&HW-CC-Date=20261201T073108Z&HW-CC-Expire=31536000000&HW-CC-Sign=50EFF072080191E0331E99D1556A7CD3AA05AE9C06CBE0E13060C71B7632D4B5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9uNuBKlcT0CpRjqsd6tB7w/zh-cn_image_0000002628392496.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F0284DF44EFA12FCBDA88137CC1C2ED727615C80F0CD1889943E1A39D088C8B "点击放大")
 
   总共有12个组件，每个组件的高度是35，总和为420。
 

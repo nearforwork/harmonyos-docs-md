@@ -37,7 +37,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cg3DEdjuR9KSAC9D0SXVtQ/zh-cn_image_0000002793760225.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C496FDD7996B00FB84B3B17F04C71596D54DCE3C8429B7496E1CF40FE6E82E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cg3DEdjuR9KSAC9D0SXVtQ/zh-cn_image_0000002793760225.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3674782D544E70DB1CF475D38D33EDFE50FCE102FCF6AA614B366FDB4AE0E3E3 "点击放大")
 
 可以观察到，当第二个子组件为长文本时，后面的其他子组件都无法显示出来。
 
@@ -261,7 +261,7 @@ struct PageOne {
 
 问题效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/m4RR6BBeTK67khHOJk7Pjg/zh-cn_image_0000002793680765.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1812CC6FDEE8114772B1E66DB9AEAA3114975B662E64D652E021ADFBCA6422E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/m4RR6BBeTK67khHOJk7Pjg/zh-cn_image_0000002793680765.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=0028EAAB24A28252A9EEE2A739BFC8BA86FEFA4223648682BD62C877A86B4A1B "点击放大")
 
 **A**：针对padding属性未生效问题，给TextInput组件设置layoutWeight(1)属性即可。详情请参考如下示例代码：
 
@@ -293,5 +293,5 @@ struct PageTwo {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/EV49kK-zRqm1QSP4N0ElSQ/zh-cn_image_0000002764442424.png?HW-CC-KV=V1&HW-CC-Date=20261201T073115Z&HW-CC-Expire=31536000000&HW-CC-Sign=7294973E1555169CBA4A51952DAF2F258B88D337302BB2E52F2B552E14A2B672 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/EV49kK-zRqm1QSP4N0ElSQ/zh-cn_image_0000002764442424.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3590F3F4D7CD5E0D97D3A0791102AE9B818AD2697AA5C69DF3A907E63AB8BBA1 "点击放大")
 

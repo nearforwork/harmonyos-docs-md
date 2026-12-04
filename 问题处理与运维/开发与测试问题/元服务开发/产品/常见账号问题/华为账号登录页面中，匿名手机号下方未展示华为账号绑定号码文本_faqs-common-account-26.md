@@ -4,7 +4,7 @@
 
 在华为账号登录页面中使用华为账号登录时，匿名手机号下方理应展示"华为账号绑定号码"，但是未展示"华为账号绑定号码"，与预期不符。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/QpUYbJVoTzy2-ntkyHQ6RA/zh-cn_image_0000002658797705.png?HW-CC-KV=V1&HW-CC-Date=20261125T081905Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B382F5D40D83D97FB94337BC69B4F6FE1783B649A96B1F86BE6FF40D0D9DE06 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/QpUYbJVoTzy2-ntkyHQ6RA/zh-cn_image_0000002658797705.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C223FE1B1C56BAB145AC8C2B9BEACAEB89326C3F3BE03E4CDF9EB3C9FD7ECDA "点击放大")
 
 ## 背景知识
 
@@ -12,7 +12,7 @@
 
 * 用户匿名手机号：由开发者传入，从华为账号中获取的匿名化手机号。
 * "华为账号绑定号码"：由开发者传入，字串固定，不可更改。
-* 隐私与用户协议：必须展示《华为账号用户认证协议》，可选择展示其他协议，需支持用户查看详情。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/75s6vKW4Q36OYuLcTKnyaw/zh-cn_image_0000002628558340.png?HW-CC-KV=V1&HW-CC-Date=20261125T081905Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7E1D8CE0511F64F2E4AC29397DD9C7CAA8A2E9B83DF1CF329E1B5F17CC1D20)
+* 隐私与用户协议：必须展示《华为账号用户认证协议》，可选择展示其他协议，需支持用户查看详情。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/75s6vKW4Q36OYuLcTKnyaw/zh-cn_image_0000002628558340.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=094453ABB443986C7535644BB0C2B10480A36EA58C1B266B64AD761A525F7537)
 
 ## 问题定位
 

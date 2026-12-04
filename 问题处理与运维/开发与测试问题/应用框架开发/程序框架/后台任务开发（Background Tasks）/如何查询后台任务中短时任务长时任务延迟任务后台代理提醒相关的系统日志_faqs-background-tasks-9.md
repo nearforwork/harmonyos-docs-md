@@ -2,7 +2,7 @@
 
 以后台任务中短时任务为例。可以在日志中通过过滤关键字"C01711/TRANSIENT_TASK"来查询短时任务的状态情况，包括查询申请短时任务状态、查询对应短时任务的剩余时间和取消短时任务状态等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PgzDgY-LRieg-mxDECBvRg/zh-cn_image_0000002654795247.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA92D9DBC8C51DF1254E0387DEB699C94ED15BD785D9C4B2EA12E1774AA7D5C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PgzDgY-LRieg-mxDECBvRg/zh-cn_image_0000002654795247.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=15BD939CDEFFB2DF55302DE4A861E710ABB9D6BE66FCE9A700D5A36CF7BF58BB "点击放大")
 
 * "request suspend success ..."：表示短时任务申请成功。
 * "get remain time pkg ..."：表示对应短时任务的剩余时间。

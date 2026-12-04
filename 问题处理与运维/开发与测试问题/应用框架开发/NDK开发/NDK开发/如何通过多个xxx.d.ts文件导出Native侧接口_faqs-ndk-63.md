@@ -8,7 +8,7 @@
 
 在oh-package.json5中的types字段只能指定一个出口。如果需要封装多个.d.ts文件中的接口，可以使用重导出的方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Bf_pSfyJQgCL0vstEgfbyw/zh-cn_image_0000002654835215.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=326E3B1A0F8AF7AF2B423D60F48452520966542C593D8BFEDD8ACFEC46375B10 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Bf_pSfyJQgCL0vstEgfbyw/zh-cn_image_0000002654835215.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=595141D2D90358464C1A99C292C77C5B85FEFA5E1EFECF6A034F595D945173C8 "点击放大")
 
 实现方式：
 

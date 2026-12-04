@@ -49,7 +49,7 @@ Select按钮如何实现以下场景：
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/z_s3YcIWSeCjpU9ZUofuUA/zh-cn_image_0000002658926449.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7DAB1B16980266DB69E7FF81D48A73147F9B04C56C04688538F34E51C2F0534 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/z_s3YcIWSeCjpU9ZUofuUA/zh-cn_image_0000002658926449.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=C295F6C6DB9BA1360C7B5A9201EC9992EEF7777FD31F01EE42AAAB66C46F3272 "点击放大")
   2. 自定义Select内容区。通过将原本的Select按钮设置为纯透明，在Select组件之上添加Row组件设置相同的宽高（[onSizeChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-component-size-change-event#onsizechange)事件获取原Select宽高），对Row设置hitTestBehavior(HitTestMode.None)让事件可透传到Select（子组件也需添加）。自定义Row组件中的内容，实现Select组件按钮内容居中的效果。
 
      ```ts
@@ -114,7 +114,7 @@ Select按钮如何实现以下场景：
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6E3hKYV6RvyAm9o0mS3yDg/zh-cn_image_0000002628407238.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9680A755B2D19978A1B136E5FFD380339F9F5465BA4415EF125EA4977FFB8A "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6E3hKYV6RvyAm9o0mS3yDg/zh-cn_image_0000002628407238.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=950A97190FE4B6F9C019E1DAA5E587CA606E83969B4238F1295B03DA7CCBB61B "点击放大")
 * **场景三** ：API20以后也可以通过textModifier和arrowModifier自定义内容样式，把文本和下拉箭头改为透明。再通过Row自定义内容在原Select组件上层，参考场景二的第二种方式将Text改为TextArea。在输入框onChange事件中匹配内容对应的索引，并修改Select中的索引，让输入内容可以修改下拉框中的选项。实现既可输入内容也能在下拉菜单中选择。
 
   ```ts
@@ -195,7 +195,7 @@ Select按钮如何实现以下场景：
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/HOOrNgjaSOS-ZbMxmqabcg/zh-cn_image_0000002658806501.png?HW-CC-KV=V1&HW-CC-Date=20261201T073113Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B8EF2B52D82D0AD00AFAAB9F933AF4BD2E874BBE5BAF32520A30B8E2A190A99 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/HOOrNgjaSOS-ZbMxmqabcg/zh-cn_image_0000002658806501.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9A58292760780D933A69C8022E7659639B2AD2DCC66994D974E9B141A2FA9E0 "点击放大")
 
 ## 常见FAQ
 

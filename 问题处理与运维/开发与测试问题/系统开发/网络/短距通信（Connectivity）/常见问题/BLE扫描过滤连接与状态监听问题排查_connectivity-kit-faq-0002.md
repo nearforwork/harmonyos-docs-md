@@ -485,7 +485,7 @@ this.stopScan();
 
 [ble.startBLEScan](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#blestartblescan)发起BLE扫描流程时，可以选择SCAN_MODE_LOW_LATENCY扫描模式，减少蓝牙扫描的时间，提高扫描发现效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/znuD0YiGTKm7e16EUUQ1Bg/zh-cn_image_0000002765862042.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=D839E1D2C6F641FB61F1B936389CB513024B5598313666C287B6274CB25844EC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/znuD0YiGTKm7e16EUUQ1Bg/zh-cn_image_0000002765862042.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=406D22CD2AA36ED5944BFFD708420ECAEE42F339D9529784365AB8FBBDAB67EB "点击放大")
 
 方案三：
 

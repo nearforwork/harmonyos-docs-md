@@ -4,7 +4,7 @@
 
 系统设置-存储-应用大小页面如下，其中"应用"、"数据"、"缓存"这三个存储数据的值分别表示什么含义？开发者如何查询本应用的这三个存储数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/iFNMAMp9TWyAwllMNNBODQ/zh-cn_image_0000002629059028.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC54A48569C60039866000CE5051EC83DBDD9BCA9038C8F70DAC2FABB9674153 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/iFNMAMp9TWyAwllMNNBODQ/zh-cn_image_0000002629059028.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD7F45FDCF0F32909409560FE5C3B121BE61AA41E87848DE9DE83130D8E9368 "点击放大")
 
 ## 解决方案
 
@@ -63,6 +63,6 @@
 
    运行效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/5kUNq_N1S1aWZ0NRGttP4g/zh-cn_image_0000002659258331.png?HW-CC-KV=V1&HW-CC-Date=20261201T073106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F1EFBFE48FECB31D33B422B0E8B56C7D93ED9606F7F058F3D7EBAE29876009 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/5kUNq_N1S1aWZ0NRGttP4g/zh-cn_image_0000002659258331.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08532EF70FB276797C1DE34BBF22330B4F9A88F9EBAD40B869A591BF30F2BDF "点击放大")
 3. 如果需要继续查询对应存储空间下的文件信息，可以参考[获取文件大小和文件类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-local-file-manager-63)。
 

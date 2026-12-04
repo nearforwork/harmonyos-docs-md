@@ -4,7 +4,7 @@
 
 构建app报错："Could not open settings generic class cache for settings file"
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Yl4mCngTRdWWpFLAgzqQdA/zh-cn_image_0000002654798059.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B88B31B35E51FF21F7198C054D702F8F96C71A7BEB510CB17701B650F619807)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Yl4mCngTRdWWpFLAgzqQdA/zh-cn_image_0000002654798059.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=233C9FEC63212F14A9B6D244879147CA0A859E08CB43B261507B6B7467AF6787)
 
 **常见错误场景**
 
@@ -29,5 +29,5 @@ DevEco Studio 6.0.0 Beta1版本DevEco Studio内置的Java版本为21，当前Gra
 
   如果本地有JDK17，可以在Gradle.properties中通过org.gradle.java.home变量指定使用Java17。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TsLvxnY-SEm6dOeUb-pWnQ/zh-cn_image_0000002624638612.png?HW-CC-KV=V1&HW-CC-Date=20261201T073122Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C068D352DB9CFC4BC462AC972AA4DF6C02CA9E74D77B9D90679B4F785C579CA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TsLvxnY-SEm6dOeUb-pWnQ/zh-cn_image_0000002624638612.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8807CFF34221DEB069AC89E1E6169B407FE608591EB1E6B41079D95671E3C6)
 

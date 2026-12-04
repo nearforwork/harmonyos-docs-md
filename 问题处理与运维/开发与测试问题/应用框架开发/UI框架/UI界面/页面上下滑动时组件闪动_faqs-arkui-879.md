@@ -4,7 +4,7 @@
 
 页面上下滑动时，页面中闪过了其他页面的组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/RAagZPG9Qz25xjf--CETTw/zh-cn_image_0000002628399632.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=772633B337D8E2DEBBAC633DA8F55F92187E11BA15FD9F85890C3844A736EF33 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/RAagZPG9Qz25xjf--CETTw/zh-cn_image_0000002628399632.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=E598E6EAD79148122D543644E15107F22CFBA4F159AB568E944CA118689FABB4 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为Stack组件下的Column组件的子组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gtessqKQRt2QnsuxIpS1ig/zh-cn_image_0000002658798897.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A250EE64495F8A16E864AA67A95429E70296A612304CF46754FBC2B6D39204 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Stack组件下的Column组件的子组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gtessqKQRt2QnsuxIpS1ig/zh-cn_image_0000002658798897.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A4BF675A9E6B453BF4388ECA3F5C379C02AD5E96AD6B375A67996BDCAF12C4 "点击放大")
 
 2. 查看组件的相关设置，应用使用了PanGesture进行页面切换，且触发页面切换的偏移值设置不合理。查看底部页签和页面显示组件Column组件的设置，页签和页面由不同的指示器控制，两者变化不能同步。底部页签切换时页签对应的组件能够实时响应，页面无法实时响应，导致组件闪动。
 
@@ -182,5 +182,5 @@ struct TabsExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nQo_AvM-RUC3p4lyXCRhfQ/zh-cn_image_0000002628559538.png?HW-CC-KV=V1&HW-CC-Date=20261201T073107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC7166F4A64987163389D016D3698FD46AEE4CCF9424C14DEC61595A2D4075F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nQo_AvM-RUC3p4lyXCRhfQ/zh-cn_image_0000002628559538.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F89F5BEA3C7CF9AEE59E7F99289879F5A7B9C6847AD9C4DB5CF624A0A9A318B "点击放大")
 

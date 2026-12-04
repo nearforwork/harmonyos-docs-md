@@ -53,7 +53,7 @@ struct FlexMin {
 
 问题效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/prsTKbKVTLa5E93o1B8log/zh-cn_image_0000002628397736.png?HW-CC-KV=V1&HW-CC-Date=20261201T073109Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF608E97C3248397EB5B91327A8D7DBD70ACF877DDD0CB9597CBAA4DF53D7C25 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/prsTKbKVTLa5E93o1B8log/zh-cn_image_0000002628397736.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=03936F7BB1311FE89DE2B397FAB9F1C793D19072293E35DC07E38924DE660B49 "点击放大")
 
 ## 背景知识
 

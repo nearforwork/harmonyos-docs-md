@@ -19,7 +19,7 @@
 
   开发前确认软件目标设备是否具备该传感器，来进行功能规划：
   1. 连接设备，在IDE终端使用hdc shell命令；
-  2. 输入指令：hidumper -s 3601 -a -l可查看设备具备的所有传感器，根据设备具备的传感器进行开发。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Ry9s0u4KTaaTBLSnsjFYfQ/zh-cn_image_0000002658974323.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D65667566A2AC8350E443F377837B8BF343DC7E25A70302506E56643670B009 "点击放大")
+  2. 输入指令：hidumper -s 3601 -a -l可查看设备具备的所有传感器，根据设备具备的传感器进行开发。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Ry9s0u4KTaaTBLSnsjFYfQ/zh-cn_image_0000002658974323.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=92BB1F24D55554CBBDA9D753731797A7CD67D4F0F81B08FAA77A32680976FBE4 "点击放大")
 * **使用前查询**
 
   同一套代码可能涉及多种设备，开发中获取运行设备支持的传感器类型列表，根据SensorId判断是否具备某个传感器进行针对性开发：

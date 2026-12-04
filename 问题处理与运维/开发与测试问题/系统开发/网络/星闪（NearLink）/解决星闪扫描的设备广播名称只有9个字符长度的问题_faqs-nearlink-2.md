@@ -46,7 +46,7 @@
 
 ## 背景知识
 
-* 参考协议：星闪无线通信系统、基础服务层、设备发现与服务管理。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/1eyIgmCNTkux9_TlQr54rQ/zh-cn_image_0000002658972623.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=96767FE6AD55455B5410D12D0579FC627AA0160CB77B56F09E641AC553B9509E "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/fSuywJ7yQDWleHMcLbr0Hw/zh-cn_image_0000002628613414.png?HW-CC-KV=V1&HW-CC-Date=20261201T073116Z&HW-CC-Expire=31536000000&HW-CC-Sign=D112E1A7B313D4234A00D5D4CE66F44B1660577E2339C2A615C248D63F201596 "点击放大")
+* 参考协议：星闪无线通信系统、基础服务层、设备发现与服务管理。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/1eyIgmCNTkux9_TlQr54rQ/zh-cn_image_0000002658972623.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E95641592840A25AB3F48A3B5C79C60A53575AC0990330AC66962BE7B2B985B "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/fSuywJ7yQDWleHMcLbr0Hw/zh-cn_image_0000002628613414.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8697726D564E4DFFAB3B5CECD1FFE69C4C3E4075ADC617DC2F82099C4B9925E5 "点击放大")
 
 * 参考协议：星闪无线通信系统、基础应用层、设备信息管理。 0x0609设备信息管理服务中类型解析参照下表：
 

@@ -52,7 +52,7 @@ TextInput组件的placeholder文本较长时，默认会使用省略号来截断
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C4ri04YiSsGpn7LR_Npjzw/zh-cn_image_0000002658917661.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=54DE746D1CC93C98FEDF8853269875A9EA2BC9332263E4139403D7B8295EC853 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C4ri04YiSsGpn7LR_Npjzw/zh-cn_image_0000002658917661.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A7FB64FDC0A7B5B95C65A75FF260CD7F2AC004AB852D24C0B0838305C817C44 "点击放大")
 * **方案二** ：使用TextArea组件，组件不设置高度时，会自适应内容高度，从而实现placeholder多行显示。
 
   ```ts
@@ -87,7 +87,7 @@ TextInput组件的placeholder文本较长时，默认会使用省略号来截断
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Wq1CkjtRQrOiKf2NPwrooQ/zh-cn_image_0000002628398434.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C359E4B129E0773AC5CE8BD0B6C5F4701ECA8CAEA3AA9432E1B27D1456F547 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Wq1CkjtRQrOiKf2NPwrooQ/zh-cn_image_0000002628398434.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A7D43E222F81E42D8AB09FB5FDED1150AB67654BA2A3F8B77D891A2FCE0EEFE "点击放大")
 * **方案三** ：placeholder文本大小默认为16fp，可通过placeholderFont将placeholder文本大小设置小一点，如10fp。
 
   ```ts
@@ -122,7 +122,7 @@ TextInput组件的placeholder文本较长时，默认会使用省略号来截断
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/sj0uT02DSOKVVkM-6pxpsg/zh-cn_image_0000002658797717.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA925539E062A7BF793D72F31475271B47B07C073129C13895CBE03AE349770 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/sj0uT02DSOKVVkM-6pxpsg/zh-cn_image_0000002658797717.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6E0EA6A1091CE1EE4C912B6A0B0ED64D88FD7D52674899DBFE2C7D2605CED44 "点击放大")
 * **方案四** ：可设置TextInput的[style](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput#style9)为Inline，文本选中底板高度与输入框高度相同，在输入时可显示全部placeholder文本。
 
   ```ts
@@ -159,7 +159,7 @@ TextInput组件的placeholder文本较长时，默认会使用省略号来截断
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NTkAkkI1R3ymb2t4rjjf5A/zh-cn_image_0000002628558352.png?HW-CC-KV=V1&HW-CC-Date=20261201T073110Z&HW-CC-Expire=31536000000&HW-CC-Sign=2210842FD1C5F7497DDC768E3797F014A63E1A0CB08B37D50287CEC9EAB469B1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NTkAkkI1R3ymb2t4rjjf5A/zh-cn_image_0000002628558352.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FBCA6F8D9954FEFA160BF7A7284DD53F3ADDA6784682FEF091A58296E930A98 "点击放大")
 
 ## 总结
 

@@ -4,7 +4,7 @@
 
 应用未适配沉浸式显示，底部导航栏突兀。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oUXsM9tDTHi8Ix1rltrymQ/zh-cn_image_0000002675464354.png?HW-CC-KV=V1&HW-CC-Date=20261201T073105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7DCDBB1BBEA997E9D5784B1F18E9C19E79B1D877FF86045B5C7BE81E4E68DC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oUXsM9tDTHi8Ix1rltrymQ/zh-cn_image_0000002675464354.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=65E6CF1245C825FDA380DA058A6B79F616DBFB55DDA16C57E89E965EC12575DA)
 
 ## 背景知识
 
