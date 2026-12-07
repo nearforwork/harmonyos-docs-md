@@ -41,8 +41,8 @@
 
    建议开发者同步勾选"只看筛选内容"，查阅元服务API集。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/0K6cQWZESEiMQ1HhLgrwyQ/zh-cn_image_0000002723849166.gif?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA2D0E74BB8484C5F9E9637BF38BDD3E8F31E8C3CCE68045C94E1A8B43F6B3F)
-3. 页面内目录，支持元服务的接口正常显示，不支持元服务的节点置灰。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ysaFddUdQZm7vaP3s45Zpg/zh-cn_image_0000002723689246.png?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9ECC8E28F8373A62B94E55E10AF37DED8CECFA51824E5C8BC5D4124B599628C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XqTr9Ox9QFWHT29wyG0grw/zh-cn_image_0000002723849166.gif?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22510A3B3415B1FB2464D44825006F3AAF125120DE2D3BEC78552E8718E253F)
+3. 页面内目录，支持元服务的接口正常显示，不支持元服务的节点置灰。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/uCYiwp6nTbiXXBMGBfLrfw/zh-cn_image_0000002723689246.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A2B4A8CBF21E55B01752BD6DF1C0C4C9F5E5EC0F46B574DCA05FF10E03BCE36 "点击放大")
 
    同时，每个支持元服务的API，将会添加"元服务API"的标记，如：
 
@@ -50,7 +50,7 @@
 
    例如：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/SOkmafnoTImEJPC4xvYW4A/zh-cn_image_0000002753289021.png?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=871AB58A4D6E80C2FA9EC38D702A067511250298C246CA617C51376F7A3B5EAC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/a_Zprn5nQhCWMcNsK7RFyQ/zh-cn_image_0000002753289021.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AB39DD52415F5E4F0FAAA8FB1EF3C02FAB58C5B669A451BA2C7E4156413C432 "点击放大")
 
 ## 跳转查看API文档
 

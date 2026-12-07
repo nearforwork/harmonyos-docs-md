@@ -127,7 +127,7 @@
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/d1BUofAKTjqm-ByWP1rlZQ/zh-cn_image_0000002797058352.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82EBA9F63E5F8E8D3C314300F3B1E58A6E7D4A9515AF69DFAA1981F3700CF0D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ncvUy2iMTpOmTTUtwz575A/zh-cn_image_0000002801150446.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=31FF5CB8BEAC964C0DB76F60E026A0F966B48BB8699C6AAFF1679C925D9AFF06 "单击放大")
 
 当元服务开启未成年人模式后，建议元服务主页样式参考以上UX设计，保障用户体验的一致性。
 

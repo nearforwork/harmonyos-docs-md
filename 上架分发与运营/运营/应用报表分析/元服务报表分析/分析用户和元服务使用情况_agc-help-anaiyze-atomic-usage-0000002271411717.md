@@ -14,7 +14,7 @@
 
 "核心数据"模块支持按账号或设备维度展示统计数据，下图以"账号维度统计"且"按天"查询为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2x2yVqZhTp2dSM2MgYrgaw/zh-cn_image_0000002824894031.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F84666BF79CA6E8E65C85D868F8E83A395B6E893C1AB6C0F0A630372C8B8DDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2x2yVqZhTp2dSM2MgYrgaw/zh-cn_image_0000002824894031.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7619AF9CEA87210584361BFC10737FE7E1D1CA1E64530282A05C9919B6A2A443)
 
 * 选择"账号维度统计"，报表展示"新增用户数"、"活跃用户数"等指标概览、图表及详细数据。
 
@@ -65,7 +65,7 @@
 
 "新增留存"模块支持按账号或设备维度展示统计数据，下图以"设备维度统计"为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/DBZ9vaEoT0aNCRob3cUPBw/zh-cn_image_0000002796566670.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB9DD0B41E9FED792E832973C67338B4A31C498E4D10224670AEEDA5D29AE264)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/DBZ9vaEoT0aNCRob3cUPBw/zh-cn_image_0000002796566670.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E0DB7DDD1BDE9C834D5D02D518A7C85EA49E93A7B0CBFA2C687D521FFD9A51)
 
 * 选择"设备维度统计"，报表上方展示新增设备留存率的数据统计图；报表下方按日维度展示当天新增设备以及第1、2、3、4、5、6、7、14、30天新增留存明细，包括新增设备留存数和新增设备留存率。
 * 选择"账号维度统计"，报表上方展示新增用户留存率的数据统计图；报表下方按日维度展示当天新增用户以及第1、2、3、4、5、6、7、14、30天新增留存明细，包括新增用户留存数和新增用户留存率。
@@ -86,7 +86,7 @@
 
 "活跃留存"模块支持按账号或设备维度展示统计数据，下图以"设备维度统计"为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/lESF-8YHQiGz38L9EpFXFQ/zh-cn_image_0000002825047805.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87676C204D876D04E56E7BB5B73D1E00F5A8C39BB0C55FD90FA7009CDB41722)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/lESF-8YHQiGz38L9EpFXFQ/zh-cn_image_0000002825047805.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=21DFA5A94236421B3F19AA73B33C5B018F84B3FC2A8FA3BB39E47F1E6D720CBB)
 
 * 选择"设备维度统计"，报表上方展示活跃设备留存率的数据统计图；报表下方按日维度展示当天活跃设备以及第1、2、3、4、5、6、7、14、30天活跃留存明细，包括活跃设备留存数和活跃设备留存率。
 * 选择"账号维度统计"，报表上方展示活跃用户留存率的数据统计图；报表下方按日维度展示当天活跃用户以及第1、2、3、4、5、6、7、14、30天活跃留存明细，包括活跃用户留存数和活跃用户留存率。
@@ -114,7 +114,7 @@
    >
    > 该报表部分数据受用户体验计划的影响，只有当用户在设备上开启了用户体验计划功能，数据才会被采集。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/xN468OniRJmDTJoPTWegBA/zh-cn_image_0000002818837169.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A670ECD8DD0F875448DDD62A1CD0FACB336C6595B4662F3030D43E5B51C94A5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/xN468OniRJmDTJoPTWegBA/zh-cn_image_0000002818837169.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1D69780988A380D19EF11FCF884BC4E6A3B93CBCAEF326B62682875A0EB6F2)
    * 点击"展示依据"，选择"应用版本"、"机型"、"国家/地区"、"省份"、"城市"，下方列表将展示对应维度的详细报表数据。
    * 在"添加过滤器"中，选择一个或多个过滤条件后，点击"确定"即可刷新视图。
      * 点击"国家/地区"，可选择不同国家或地区查看对应的数据。 说明

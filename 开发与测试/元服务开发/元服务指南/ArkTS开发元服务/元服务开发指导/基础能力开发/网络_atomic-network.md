@@ -1,4 +1,4 @@
 # 网络
 
 * **[网络管理](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-network-development)**   
-* **[网络管理加速服务](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-network-boost-service)**   
+* **[网络加速服务](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-network-boost-service)**   

@@ -34,7 +34,7 @@
    >
    > 如果"修改"按钮置灰不可点击，表示已将此元服务授权给服务商，请联系授权的服务商操作。具体修改方法，请参考[服务商配置服务器域名](https://developer.huawei.com/consumer/cn/doc/SPPartnerCenter-develop-Guides/manage-platform-domain-0000002554247847#section58734371088)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/4b7ahpm-TaOuoOZXea-Ysw/zh-cn_image_0000002537380573.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=C81A531C893A72780B05BC99AA9E4E559E9F023437219151553AB3E1BBE120A4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/KXq0G_LLSmCVdefu51N8Lg/zh-cn_image_0000002537380573.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=852251BE827EAF0C036ECD3D63668730C6AF52F2545A6D51DD369AFA79BFD02A)
 5. 在"服务器域名配置"弹框中，根据您的服务器类型，在对应服务器域名输入框中输入要新增的域名。 域名仅支持英文大小写字母、数字以及符号"-""."，且单个域名长度不能超过128个字符，不同域名之间以英文";"分隔。
 
    > 注意
@@ -50,8 +50,8 @@
    |download合法域名|download服务器域名，以"https://"开头，支持两种配置方法： * 配置端口 例如域名配置为https://myserver.org:8080，后续只能向https://myserver.org:8080发起请求。如果向https://myserver.org、https://myserver.download:9091等URL发起请求则会失败。 * 不配置端口 例如域名配置为https://myserver.org，后续请求的URL中将不能包含端口，即使是向默认的443端口（https://myserver.org:443）发起请求也会失败。|
    |upload合法域名|upload服务器域名，以"https://"开头，支持两种配置方法： * 配置端口 例如域名配置为https://myserver.net:8080，后续只能向https://myserver.net:8080发起请求。如果向https://myserver.net、https://myserver.net:9091等URL发起请求则会失败。 * 不配置端口 例如域名配置为https://myserver.net，后续请求的URL中将不能包含端口，即使是向默认的443端口（https://myserver.net:443）发起请求也会失败。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/CRmt-dBjSGuLLt0n56bcsw/zh-cn_image_0000002252808873.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=46B99E26625639FAAE31D24C37A006AB30A6357C0BC6972B3B8BE01CC0B0F8E0)
-6. 配置域名过程中，若提示"输入内容包含非法域名"，可点击提示信息旁边的"查看详情"查看具体的错误信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hehoSqTaQ4iLOkwMFTW7Uw/zh-cn_image_0000002046421457.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAF81597B94767FB40E3AEE371D6BC2D48AC9A8E88AB1367E29CFDC4A53EF2BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dSE9RAm-Twmvd6TdZsSFJg/zh-cn_image_0000002252808873.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=320E334AB0651A8F25E861C472EBAB7669166D5AFFAE78C2F2146A68451F1BB4)
+6. 配置域名过程中，若提示"输入内容包含非法域名"，可点击提示信息旁边的"查看详情"查看具体的错误信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/paSiviFkS4uMrUFjzBsOng/zh-cn_image_0000002046421457.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F1D68C74B255FB8DD7A701876E5297BC63DDF01A299BDB4B67B0EDF5A137F6)
 
 7. 根据"服务器域名错误信息"弹框提示信息，对报错域名进行修改。 可能出现的域名配置错误有以下几种情况：
 
@@ -65,8 +65,8 @@
    |域名长度超过128|单个域名长度不超过128个字符。|
    |为保障安全不可使用此域名地址|配置的域名存在于域名禁止清单内，已被全局禁用，需替换为合法域名。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/DcKKrEOxRkqzW9mMLDEP5Q/zh-cn_image_0000002252814245.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=15240B4D9AA6BBDAF0C065E6897CD9EF1AF0693ED3FA1D0160548D1A8557DD18)
-8. 域名正确配置完成后，点击"提交"将新增域名提交审核。当弹出提示框显示"提交成功"时，表示新增域名成功，点击"确认"将返回服务器域名列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7xLMOQ2BSlSWS7s7DUKIhg/zh-cn_image_0000001929309610.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6D0F859B011F54B1702A0AC0A0E0CC71BDDC36AE3F7829E04478B35067F5C75)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Xq7LitZsQXqt0XcGA85gCA/zh-cn_image_0000002252814245.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB27998CDD8734A047CC5607EA89F7004FD50EA20783290AB3AF8E34F3660767)
+8. 域名正确配置完成后，点击"提交"将新增域名提交审核。当弹出提示框显示"提交成功"时，表示新增域名成功，点击"确认"将返回服务器域名列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/PqYpLz1FRwShV4dIiYsDdQ/zh-cn_image_0000001929309610.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE9940630F0DDC35B8A6C5D45E6583A5A81137DA09C8FCA3234A692A9F0E72E)
 
 9. 在服务器域名列表，您可看到不同服务器下已配置的域名、已配置的域名数量、可配置的域名总数量信息。 后续若您需要修改或删除已添加的域名，可点击"修改"进行刷新。
 
@@ -74,7 +74,7 @@
    >
    > 新增或更新的域名，将于24小时后生效。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/6L6NDzrHRQqz91T9LelBOg/zh-cn_image_0000002225192772.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=85F09FF9FFA7757CB10007582A2C1EB9A6E4ED256A580D2FB9E781A2420B1869)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/HO-FNPjgSZioqtXWKPJRdg/zh-cn_image_0000002225192772.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B1FB349262BB34EBEE6AD811D0087BD06BC49C79A7BA8ED8A622F07C865C70)
 
 ## 跳过域名校验
 

@@ -33,7 +33,7 @@ try {
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/w31Q3B84SlSRSgaaju27bg/zh-cn_image_0000002825418359.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T071532Z&HW-CC-Expire=31536000000&HW-CC-Sign=139B4EDD38633BDD0A450440A77CC0F923F45EDFDC6D5A9765304E51DF26E865)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Q3oQj9w8RW-ilfkwPND-og/zh-cn_image_0000002829710291.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=B978D7F3BC456DEF14A1D3AB64874579F8956FFC9C2E65686082FF42CC64A540)
 
 应用获取安全地理位置的优先级策略有两种，分别是精度优先和速度优先。如果选择精度优先策略，可信应用服务会优先返回GPS的结果，GPS获取超时后返回网络地理位置；而如果选择速度优先策略，可信应用服务会返回从二者中最先获取到的结果。
 

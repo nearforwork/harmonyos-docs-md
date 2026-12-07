@@ -9,5 +9,5 @@
    * 如果软件包中不包含人工智能生成合成内容，"AI生成合成服务"选择"不涉及"，配置结束。
    * 如果软件包中包含人工智能生成合成内容，"AI生成合成服务"选择"涉及"，继续配置，选择涉及的AI生成合成服务类型并前往"版权信息 > 授权书及其他材料"上传AI生成标识材料和相关资质文件，具体要求请参见[配置版权信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-copyright-0000002278981450)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/8lMSvf__QWaFdJMvQm9AjA/zh-cn_image_0000002748609885.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE5E6022614AEF7E73FA6F46EFB20AE59140B6EB7A62B1D32D207374CA3908FB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/8lMSvf__QWaFdJMvQm9AjA/zh-cn_image_0000002748609885.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE6DC8BB1E90C1DF5055A4A1502359CFB8B196A27DBDA986E36D27B051455C04)
 

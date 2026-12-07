@@ -12,21 +12,21 @@
 3. 左侧导航选择"元服务上架 > 分类标签和资质管理"。
 4. 在"应用分类"栏，参考华为应用市场[应用分类规则](https://developer.huawei.com/consumer/cn/doc/app/ability-0000002032931302)，选择元服务分类。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/SB2pO-vsS2C71OycfjfrMw/zh-cn_image_0000002765296457.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=42AB03B14D4E5813B3AB56443BC1A43626B2A9663D32CB6F2DA048CC32011215 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/SB2pO-vsS2C71OycfjfrMw/zh-cn_image_0000002765296457.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F858EBB9A43A3C1AD34459C9897FDEE31D84AFA91E4E4F31196FFAB029B0868D "点击放大")
 5. 在"应用标签"栏，点击"添加标签"选择元服务标签。 最多支持选择5个标签。选择标签时，可以根据二级分类进行筛选。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rgA0j0sKQ3qc7_yq2Fgvvw/zh-cn_image_0000002748609535.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7897976687FB88C528A628E1DBD5AB031049C6337DD29191D8B4C237B57EE84D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rgA0j0sKQ3qc7_yq2Fgvvw/zh-cn_image_0000002748609535.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AC794AF6AD52F806772AC7A828CBDD7C95B7C0FA461E4F717DD4DC7786E506)
 
-6. 选定分类、标签后，界面会列举出您需要上传的所有资质文件，资质文件与您选择的分类、标签相关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/DNi8EipuRESFtalzwO4McQ/zh-cn_image_0000002719089566.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=131D2C73D10F81B2CBD2D651A7BC5AC12B7E065B4C0F68B7281188335EED800E)
+6. 选定分类、标签后，界面会列举出您需要上传的所有资质文件，资质文件与您选择的分类、标签相关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/DNi8EipuRESFtalzwO4McQ/zh-cn_image_0000002719089566.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9316C715BEBB811A28307BB80FCE66D7D6F0ED778A2BA02D1B3059A47F4E4F60)
 
 7. 分别点击各个资质文件后的"上传"按钮，按界面提示的文件要求上传资质文件，并选择资质文件的有效期。 每种资质文件的格式与配置要求不同，请以实际界面要求为准。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FdZaU9spQ_CZjdura4NSLg/zh-cn_image_0000002748609543.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E577417334143C86FBC24DFAF3E2274BF8B30FD12299F8D8226E91B438428D8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FdZaU9spQ_CZjdura4NSLg/zh-cn_image_0000002748609543.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C5AFB39390BF09797818B4E3C367CC898778576ABB8AC77DB14C75B8A4D97B)
 
 8. 点击页面右上角"提交"，华为运营人员将在1-3个工作日内对您的资质文件进行审核。当资质文件审核通过后，标签才能生效。 等待审核期间，您可以点击"待审核"后的刷新按钮查看审核状态，也可以点击"操作"列"查看"按钮查看已上传的资质文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/E4bmdpdOSVm-Y2AXt5EByg/zh-cn_image_0000002765298235.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC9AF6AAFE0342959C3AF60A72449350FDA7B16E203A6689877FC091E16A6D67)
-9. 资质与标签审核通过后，点击"添加标签"，选择已生效的标签。选择多个标签时，需点击"设置主标签"，将其中一个标签设置为主标签，主标签需要和您选的应用分类有关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/HCubSZcqQyGFkZTHciBBvg/zh-cn_image_0000002735939060.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0FA57AB4BACBA695D8ED4E4759577B654B79FE3E12182293271EC55A73DB8B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/E4bmdpdOSVm-Y2AXt5EByg/zh-cn_image_0000002765298235.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97EBFEF1D914DB1D38A26C5674916629EB343631802001FB6C6FC4DB9DC4E58)
+9. 资质与标签审核通过后，点击"添加标签"，选择已生效的标签。选择多个标签时，需点击"设置主标签"，将其中一个标签设置为主标签，主标签需要和您选的应用分类有关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/HCubSZcqQyGFkZTHciBBvg/zh-cn_image_0000002735939060.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF942186A2D1423CADE2C3E389C1673AA6DA0906213FC76198A8E852C43AECE)
 
 > 说明
 >
@@ -47,7 +47,7 @@
 3. 左侧导航选择"元服务上架 > 应用信息"。
 4. 进入"应用分类标签"区域，参考华为应用市场[应用分类规则](https://developer.huawei.com/consumer/cn/doc/app/ability-0000002032931302)，选择元服务分类。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qRowoNMrTrSEQzRYjKhYpw/zh-cn_image_0000002748529465.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4B17676843693E43080AF3382CBD8CCFD88862875B1CB6B4057A22D82593170)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qRowoNMrTrSEQzRYjKhYpw/zh-cn_image_0000002748529465.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=888D889AFD175B810A97BCC25C7CE20A056EA6E8C21431918110B4CDD58316CD)
 
 5. 点击"管理标签"，选择元服务的标签。 最多可以选择5个标签，且必须设置其中一个为主标签，主标签必须与您设置的二级分类相关联。选择标签时，可以根据二级分类进行筛选。
 
@@ -55,7 +55,7 @@
    >
    > 运动手表设备只需设置分类，暂不支持设置标签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/8Zr8UpbiRtaYr6UJ0VLxQQ/zh-cn_image_0000002735476608.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2160E81E5559F661612104763BE5138293FCAC4C3C499E5E529F6C109C40CCA0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/8Zr8UpbiRtaYr6UJ0VLxQQ/zh-cn_image_0000002735476608.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25CA9A09DCF93E133F6270B1B9D5C2C3EE844950A641C2E19C3F93D7931D0B1)
 
 ### 配置版权信息
 
@@ -66,5 +66,5 @@
    * 电子版权证书：可选。仅支持PDF格式，大小不超过5MB。请勿上传非PDF格式的文件或是将非PDF格式的文件的扩展名改为PDF。
    * 应用版权证书或代理证书：可选。支持JPG、PNG、BMP格式的资质文件。默认展示五个图片上传框，您可点击虚线框内的"+"号继续添加。最多添加10张图片，每张图片不超过15MB。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/LTAtrHuUQpWUUW77UGFJ1A/zh-cn_image_0000002718929642.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9185DACCC95DA5EE9D31D806651ADBA847CACBF369E7EF4EE8A134ABDADF53)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/LTAtrHuUQpWUUW77UGFJ1A/zh-cn_image_0000002718929642.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=81FA98FFE9723C45BE0D75BF43C32493302DBBE98EF8247C81D906060430BFFE)
 

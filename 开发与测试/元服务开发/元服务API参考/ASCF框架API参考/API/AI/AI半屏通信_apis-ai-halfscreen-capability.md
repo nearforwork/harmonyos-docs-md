@@ -32,6 +32,8 @@ ModelContext实例。可通过[has.modelContext.getContext](#hasmodelcontextgetc
 
 * 当前该能力支持的AI宿主包括小艺和负一屏。
 
+* sendFollowUpMessage和reapplyApiCall发布的数据（UTF-8编码后）不能超过64KB，超出时报17200008错误。
+
 ### ModelContext.sendFollowUpMessage
 
 ModelContext.sendFollowUpMessage(Object object)
@@ -72,6 +74,7 @@ ModelContext.sendFollowUpMessage(Object object)
 |17200005|Failed to resolve publish bundle name.|
 |17200006|Failed to publish sendFollowUpMessage event.|
 |17200007|API version 20 required.|
+|17200008|input data size exceeds 64KB limit.|
 
 **示例：**
 
@@ -116,12 +119,13 @@ ModelContext.reapplyApiCall(Object object)
 
 **ReapplyApiCallArguments：**
 
-回传的原子接口信息。
+type ReapplyApiCallArguments = Record<string, Object>
 
-|参数|类型|必填|描述|
-|:--------|:-----|:-|:-----------|
-|name|string|是|原子接口名称，不能为空。|
-|arguments|Object|是|原子接口调用参数。|
+回传的原子接口信息，业务参数以平铺字段方式传入。详情见示例。
+
+|类型|说明|
+|:---------------------|:--------------------------------------------|
+|Record<string, Object>|name为必填的原子接口名称，不能为空；其余键为原子接口调用参数，键名由具体原子接口定义。|
 
 **错误码信息：**
 
@@ -133,6 +137,7 @@ ModelContext.reapplyApiCall(Object object)
 |17200005|Failed to resolve publish bundle name.|
 |17200006|Failed to publish reapplyApiCall event.|
 |17200007|API version 20 required.|
+|17200008|input data size exceeds 64KB limit.|
 
 **示例：**
 
@@ -141,7 +146,8 @@ const modelContext = has.modelContext.getContext();
 modelContext.reapplyApiCall({
   arguments: {
     name: 'confirmOrder',
-    arguments: { orderId: 'order_001', status: 'confirmed' }
+    orderId: 'order_001',
+    status: 'confirmed'
   },
   success: () => {
     console.info('reapplyApiCall success');

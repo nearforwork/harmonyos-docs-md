@@ -12,7 +12,7 @@
 
 一次性订阅消息弹窗样式请参考如下示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/hjachSM9TPm5cwgT-Q93TQ/zh-cn_image_0000002507373129.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6105BF050F12F53D4DBA7E38A3C4D4AC43F1F6349FA58F42EC5BA2DF572091B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/TShyCTLBT8S7A0j_DPggKQ/zh-cn_image_0000002507373129.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1115BFAB3A5F7F9CEAE8BB6BE0F4B29D6594E3B81257EE50BB29229923C9BFD "单击放大")
 
 一次性订阅消息弹窗中包含以下信息：
 
@@ -31,7 +31,7 @@
 
 长期订阅消息弹窗样式请参考如下示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/IDpwQc-sR--2O-s4YO49zg/zh-cn_image_0000002507493211.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6114E6DD840EDC17B5EA79EB20319856AF844E7BDF1A2653C25DB8FA2FD1A017 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/IP2Cw2ncR5eyuvv1cOiXQg/zh-cn_image_0000002507493211.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC809821BD0A3E37A382168A5E5AAA037880E8C5D394610611276F7BBDC67E33 "单击放大")
 
 长期订阅消息弹窗中包含以下信息：
 
@@ -73,7 +73,7 @@
          // entityIds请替换为待订阅的模板ID
          let entityIds: string[] = ['13B6000E24008000', '13B90C82D3802680'];
          let type: serviceNotification.SubscribeNotificationType =
-           serviceNotification.SubscribeNotificationType.SUBSCRIBE_WITH_OS_DISTRIBUTED_ACCOUNT;
+           serviceNotification.SubscribeNotificationType.SUBSCRIBE_WITH_HUAWEI_ID;
          const res: serviceNotification.RequestResult =
            await serviceNotification.requestSubscribeNotification(this.context, entityIds, type);
          hilog.info(0x0000, 'testTag', 'Succeeded in requesting serviceNotification: %{public}s',
@@ -100,7 +100,7 @@
    * entityIds：订阅模板的id，请使用在服务通知中领用的模板ID。单次可订阅模板最多不超过3个。 说明
      > * 一个订阅请求中不可以使用相同模板标题的模板ID。若一个订阅请求中包含多个相同模板标题的模板ID，订阅弹窗面板仅保留第一个模板ID，被过滤的模板ID订阅结果为FILTERED。
      > * 一次性订阅消息模板ID和长期订阅消息模板ID不可同时使用。若一个订阅请求中同时使用一次性订阅消息和长期订阅消息的模板ID，订阅弹窗面板不会弹出。
-   * type：订阅类型，元服务仅支持基于账号订阅，固定类型为SUBSCRIBE_WITH_OS_DISTRIBUTED_ACCOUNT。详情见[SubscribeNotificationType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-servicenotification#subscribenotificationtype)。
+   * type：订阅类型，元服务仅支持基于账号订阅，固定类型为SUBSCRIBE_WITH_HUAWEI_ID。详情见[SubscribeNotificationType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-servicenotification#subscribenotificationtype)。
    * res：订阅操作返回的结果。值包括'ACCEPTED'、'REJECTED'、'FILTERED'、'BANNED'、'UNKNOWN'。 'ACCEPTED'表示用户同意订阅该条模板ID对应的通知模板。
 
      'REJECTED'表示用户拒绝订阅该条模板ID对应的通知模板。

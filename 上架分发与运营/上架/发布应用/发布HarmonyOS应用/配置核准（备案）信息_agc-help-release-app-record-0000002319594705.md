@@ -4,5 +4,5 @@
 
 请参考[APP核准（APP备案）指引](https://developer.huawei.com/consumer/cn/doc/app/50130)，填写应用在工信部认证的核准（备案）信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KyC34S_ZRhuHX0BvA89Cxw/zh-cn_image_0000002718930278.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A1B72BC868E0218B752CCD9557C50000E3F644A36D561C044A7A32492FEAE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KyC34S_ZRhuHX0BvA89Cxw/zh-cn_image_0000002718930278.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A10D64EFE5B6F36936A5E3E4255C51F74AE22F3E716825B23396C26739E6CAC8)
 

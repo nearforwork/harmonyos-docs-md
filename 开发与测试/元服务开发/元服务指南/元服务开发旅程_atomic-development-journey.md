@@ -3,7 +3,7 @@
 元服务的开发旅程如下图所示。
 
 **图1**元服务开发旅程   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/6a8DkO-_RO-RLKdso-dHsw/zh-cn_image_0000002714364578.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7ADF44F16F643B8B1FEC15C74A04B6F71A249B36524C303994F17EB5C19D99 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7DjMXA7BSRerksHXfqjmlQ/zh-cn_image_0000002714364578.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1CCF3697587AA0991831080D745D4115385C6415D72ECAEA09259A211343762 "单击放大")
 
 元服务开发主要包括以下环节。
 

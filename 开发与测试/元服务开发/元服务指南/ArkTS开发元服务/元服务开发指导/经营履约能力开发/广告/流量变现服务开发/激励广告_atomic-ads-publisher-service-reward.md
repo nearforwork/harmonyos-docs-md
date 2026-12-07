@@ -4,13 +4,13 @@
 
 激励广告是一种全屏幕的视频广告，用户可以选择点击观看，以换取相应奖励。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/UkmLBbuQQSm5NPVEEikP5w/zh-cn_image_0000002825338357.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F1E4399EF88367F53A288F6296BA730BE2F054F8760CB28A9735E6606146C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JiYvAVTvR0uIyzQNziV9Nw/zh-cn_image_0000002801310402.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0273D17B0A935CABC8E4FD1196D1DCA2BEF9292D3359F3C7B4EF3DF77F4E7B5)
 
 ## 约束与限制
 
 支持Phone、Tablet、PC/2in1设备。
 
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择"设置> 应用和元服务 > 更多应用"查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择"设置 > 应用和元服务 > 更多应用"查看。
 
 ## 接口说明
 
@@ -273,7 +273,7 @@
 
 服务端验证回调是指鲸鸿动能平台发送给媒体服务器的网址请求，其中带有特定的查询参数，用来通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/iECC2RPKRkmjF4N7gWSxGA/zh-cn_image_0000002797058362.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA0C3983C47CC1327EA64F5B7BD3194FDE35BE58A48FBC1E7AD0085A5D63B42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/VMsOmO1FQpmQRV9EZFRIrQ/zh-cn_image_0000002801150456.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=6565DD945486AAE20152D6CAEE3312462D2B3E1A729404D4173D62CE686E20D2)
 
 ### 奖励用户
 
@@ -291,7 +291,7 @@
 
    您在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上申请激励视频广告位时选择"媒体管理（点击媒体名）> 新增展示位 > 选择激励视频（点击下一步，进入编辑页面）"，设置奖励类型和奖励数量，并点击"高级设置"，设置服务器端验证的URL。如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/GnjRguDYThyb-AhvK11CSA/zh-cn_image_0000002796898422.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1001C3DF90D9CC8A0AB8F3E51032E5A477A7512E021EC60EFDE4F88551EC5A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/NXQG_iBqSUyeJiQS_HbGbQ/zh-cn_image_0000002829710313.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFBE994B044086E170AD7824079E739F8B3B7CD919FF8690C3F8DF2F4F542FF3)
 2. （可选）设置自定义数据customData和userId。
 
    您在[展示广告第2点](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-ads-publisher-service-reward#展示广告)之前可以设置自定义数据customData和userId。示例代码如下所示：
@@ -406,11 +406,11 @@
 
    a. 在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上查看对应的账户信息时选择"账户"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/wstW3viPQ5WOyy7YnG6-ow/zh-cn_image_0000002825418381.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F947A6A83A90B7B9FE1F040745A314345195D04A52761417B70B4E90F9F06016)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6uUxggbfRzufCnCqIL_KNA/zh-cn_image_0000002829750255.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D83120929B9ABDA7011A864ABFEFF1462801CFF14F89EEC8696F0E5FE8E57E)
 
    通过点击上图所示的"获取密钥"按钮弹出如下所示的弹框，获取"开发者ID"和"密钥"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/en4YWKhaTQWWIaxMPNWxGw/zh-cn_image_0000002825338359.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=9577117FA8B5B837072D93E5C59D0E1934FE088A788259C5DDA4C0BE765D78F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/n0MTGJVgRi229RmiCsuzkQ/zh-cn_image_0000002801310404.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9098837880C82B17B40A091B1978F6F826A6B859C82C8258875DDA6387488751)
 
    b. 您根据应用分发区域不同，需要使用对应站点的接口URL去获取公钥列表，不同站点对应的接口URL如下所示：
    * 中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）：[https://ppscrowd-drcn.op.hicloud.com/action-lib-track/publickeys](https://ppscrowd-drcn.op.hicloud.com/action-lib-track/publickeys)

@@ -29,7 +29,7 @@
 
 单击"服务动态授权码"按钮触发获取授权码功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/i_gobnBpReqrCuCzYxg6Ng/zh-cn_image_0000002825418383.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB769E0A68138C99D784F50AC0E25C368A493B577FEB0623AB24A9A6E3781C06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/pLVnVrSYSa-mEtLZvZaa1Q/zh-cn_image_0000002829750257.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=093D4638292F0DB3887024BDBDD710A5A9D9173CA3E5C0F64027A0BA1690D273)
 
 ## 开发步骤
 

@@ -11,7 +11,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 选择目标应用后，左侧导航栏选择"分析 > 运营分析 > 应用内付费"。 "应用内付费"报表默认展示当前应用在所有业务类型（AppGallery和AppTouch）下的"付费金额"和"ARPPU"指标概览、图表及详细数据，并提供表格下载功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/A_lSrzJbQTq_nGZJ8RpDVw/zh-cn_image_0000002748609991.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8ECB8D148C6B54484A0DA8739000DC2CB46EBF74AF2CCF00125799BDF0DF7F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/A_lSrzJbQTq_nGZJ8RpDVw/zh-cn_image_0000002748609991.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD0A5A817BA45F9E4107D1BEEA9E29C11AAA1493133ED56D82D10E845BC4552)
    * 点击"展示依据"，选择"国家/地区"或"业务类型"，下方列表将展示对应维度的详细报表数据。
    * 点击"选择国家及地区"，可选择不同国家或地区查看对应的数据。
    * 点击"业务类型"，可选择您希望查看的业务类型。

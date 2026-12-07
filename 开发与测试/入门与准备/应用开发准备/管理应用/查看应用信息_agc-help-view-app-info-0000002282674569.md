@@ -7,7 +7,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，点击"项目管理"页签，在"开发者"栏查看开发者信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/t2cbicGlQhWWeMOAqyonbw/zh-cn_image_0000002723230668.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B1A551DE31A7F654E4D96DD73662EF88C6CE4F560D83449ED97E2FB3613CF0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/t2cbicGlQhWWeMOAqyonbw/zh-cn_image_0000002723230668.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=75247E807C81A7098A56CF04E8A37DFB716D7CCA82795660829E4AF79DAC278B)
 
    |参数|说明|
    |:-----------|:--------------------------------------------|
@@ -19,7 +19,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，点击"项目管理"页签，切换您需要查看的项目后，即可在"项目"栏查看对应项目的信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ad_Nw4YyS923n6d1_GYCww/zh-cn_image_0000002723070744.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=172B9CDD1643CC6424EC310A158BFDD1C87483139C077AAC800AC33C241735E3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ad_Nw4YyS923n6d1_GYCww/zh-cn_image_0000002723070744.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B65DEC9680FA739F0E8EBEA6879097C17E4523CBDFE6FE1A78946A34FFEA178F "点击放大")
 
    |参数|说明|
    |:------------------|:---------------------------------|
@@ -33,7 +33,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 左上角筛选需要查看的应用，即可在"基础信息 > 基本信息"页签查看对应的应用信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RAETONn3T8-YiSyfEVC6nw/zh-cn_image_0000002723231716.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=675063C79DF8F2192D7ABC7DED0C60C2A851A071F7988BFCB3739AB0922F9FF7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RAETONn3T8-YiSyfEVC6nw/zh-cn_image_0000002723231716.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E508FAB75069530A9AB30D899E6ACBE3BA44D024C0C560B98A81EECC986051F8)
 
    |参数|说明|
    |:-------------------------------|:---------------------------------------|

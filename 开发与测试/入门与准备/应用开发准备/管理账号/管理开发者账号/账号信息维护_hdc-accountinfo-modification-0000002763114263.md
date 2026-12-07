@@ -2,11 +2,11 @@
 
 登录[华为开发者联盟官网](https://developer.huawei.com/consumer/cn/)，鼠标置于右上角头像处，在下拉框内点击按钮跳转到"[个人中心](https://developer.huawei.com/consumer/cn/personalcenter/overview)" 。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/WW4bbdMxRhWGthd5h0r-Zw/zh-cn_image_0000002783437120.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C6CF04B91B15C197E5DB5CFACE06C9AA9E04DCEB9360BBFB65BF260AC62BBAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/WW4bbdMxRhWGthd5h0r-Zw/zh-cn_image_0000002783437120.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE60F5E4B5FC08D4B34B1AD42E9E181A48E18EFEF2D0E0EB0A1F766F8EB47041)
 
 在个人中心---概览页面，点击右侧"账号设置"，进入[账号信息设置页面](https://id1.cloud.huawei.com/AMW/portal/userCenter/index.html?service=http://developer.huawei.com/consumer/cn/#/security)，即可查看和维护账号信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/xDHQgIUoRieJIrIu29y-DQ/zh-cn_image_0000002764135746.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=67CF50AA17E4B41066A6C6FCDC893AF9D32BAAF5092F9687E6A0498EEB5D1531)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/xDHQgIUoRieJIrIu29y-DQ/zh-cn_image_0000002764135746.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=175EB80A3D521B2C4B7E7308B88D5770F4C055686E759D1CEBCFCB87B8ED7029)
 
 ## 账号正常操作
 
@@ -14,7 +14,7 @@
 
 在账号中心的[个人信息](https://id1.cloud.huawei.com/AMW/portal/userCenter/index.html?service=https://developer.huawei.com/consumer/cn/#/personalInfo)版块可以查看并维护账号头像、昵称、账户名、性别等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/JvGx0JbkQxuCGCZlYil-VQ/zh-cn_image_0000002793454593.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C582C3AB6D5785478141B5DA49D3ED8CA41286094C0ED25AAAC3342A6A6AC407)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/JvGx0JbkQxuCGCZlYil-VQ/zh-cn_image_0000002793454593.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=25F6A57E00E426681C5BCCA696B61754867C3E95BFC578131F9C13CCC35B2A7F)
 
 ### 账号信息维护
 
@@ -26,9 +26,9 @@
 
 在安全中心---重置账号密码中，可以维护更改账号密码。如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/4TVlaEeITtCnfHEIAWFzLg/zh-cn_image_0000002793454601.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9E2930F1A5ADCEC0E57ED0570DB893FE893CE78618E1323BD7526CBFF84094)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/4TVlaEeITtCnfHEIAWFzLg/zh-cn_image_0000002793454601.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=701CC62380A75FDF900D43477A48DCCA7746923E190027CE82E88671587BCF15)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/j_pE4pXqTumNmob66K-s1Q/zh-cn_image_0000002764135756.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA391BB2D8D46F5A831CC6D40A059D481A62506CBA10B558EA66C97F8A3D5349)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/j_pE4pXqTumNmob66K-s1Q/zh-cn_image_0000002764135756.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1BDD682CEB3A3123A1DFDEBF013AA98BBFB4F2AEE7CDAEDDF399137ACA9A1A)
 
 ## 账号异常操作
 
@@ -54,7 +54,7 @@
 
 如您忘记账号的历史信息，导致密码更改失败，请进入[密码更改失败人工申诉](https://selfhelp-drcn.platform.dbankcloud.cn/ws/sh/507851137878067584)页面进行申诉。您的申诉被审核通过后，请再次点击忘记密码，即可跳过历史信息验证，通过手机邮箱验证码的方式进行密码更改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/lJovzt4nQTi5D7hVuUFNaA/zh-cn_image_0000002763975840.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD9287EB65105BAFAE215AB966812BA8F640378423EAE37A5F2C3C8F16F65FB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/lJovzt4nQTi5D7hVuUFNaA/zh-cn_image_0000002763975840.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC4D9C58DBFE34BF2B7CBFCB006FAB1E8C753DDF02D4029DDCFD14C5EECB957)
 
 ### 账号申诉更改
 
@@ -89,21 +89,21 @@
 
 1. 检查账号下是否有应用和项目，如果有，请删除。 如果账号下有应用、游戏，请进入"[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/) > 应用管理> 应用信息"进行删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/GAZpV297Snalk6lHHa4TCw/zh-cn_image_0000002817173121.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=09017ED8E0FECF2FF20B0DC6BA3A0AAEDF94DA5C4592C064C82D50EEA936E8FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/GAZpV297Snalk6lHHa4TCw/zh-cn_image_0000002817173121.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=28602468A736E8538F485A5B23F9D4331E7540F4BA4B6F95E9C794FA35E088A7)
 
    如果账号下有项目，请进入"[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/) > 开发者管理> APP ID>项目管理"进行删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/mWphm-N9RtWxL9aFs6rKPg/zh-cn_image_0000002788054186.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=254B54392FBB5892BE5B0073697050EBFE87CC69CA29DC25C08C2D0A4262D3AB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/mWphm-N9RtWxL9aFs6rKPg/zh-cn_image_0000002788054186.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3F27E77FD69B3C99B9A37DFA306F163B8681633AA9A51ADE029F0197303940)
 
 
 2. 如果账号下有主题，请进入"[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/) > 总览 > 生态服务 > 主题中心 > 我的作品"，删除主题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Mpd8R6jLRDa9d6-PRHy7kQ/zh-cn_image_0000002763975844.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AA0C021C48B9F65357A85BE05E7FB1E066AEB8D3CB83087235A866065774CD6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Mpd8R6jLRDa9d6-PRHy7kQ/zh-cn_image_0000002763975844.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=07867F99CA10E84E55C4473E8B68C5B4042196DFB8424D93A78F2E7F84787F8C)
 
 
 3. 如果账号下有项目，请进入"[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/) > 开发者管理 > ID、证书和Profile > 凭证"，删除凭证及项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/W5V2Q803SbGNhefBrZIsdA/zh-cn_image_0000002788214602.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=393ED0E8D7469BAE9B9846E737A63C126464222E0B7A69A46FA034DB142F8CB7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/W5V2Q803SbGNhefBrZIsdA/zh-cn_image_0000002788214602.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=99BAFABF1FB32FF03F88C67620868327C0FF264ED844301921264B9825F9A9CE)
 
 
 4. 请进入"[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/) > 财务结算 > 收益结算 & [账单](https://developer.huawei.com/consumer/cn/hdc-console/#/home/101653523124949886)" 中检查并确认该账号主体下半年内未产生结算单。
@@ -112,11 +112,11 @@
 7. 销户。
    1. 登录[华为开发者联盟官网](https://developer.huawei.com/consumer/cn/)，鼠标置于右上角头像处，在下拉框内点击按钮跳转到"[个人中心](https://developer.huawei.com/consumer/cn/personalcenter/overview)" 。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/g1MIZUMUSx2vWz_In5dDkw/zh-cn_image_0000002817174487.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=195C4F71A7DA59EC8D5F1D9828C9C87EB5902BB70CE09B68E47DF56CDB366494)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/g1MIZUMUSx2vWz_In5dDkw/zh-cn_image_0000002817174487.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=657B4B6C7502D7E55329E2577FCA665129C196FBFA6ABF1ACDCC94B6F912A54D)
    2. 在个人中心---概览页面，点击右侧"账号设置"，进入[账号信息设置页面](https://id1.cloud.huawei.com/AMW/portal/userCenter/index.html?service=http://developer.huawei.com/consumer/cn/#/security)。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/8g8rmtSZRwq4MBecLEy7YQ/zh-cn_image_0000002793374387.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D89926468F98CEDFD043EEB98789AA4DCC8BA4B07FFD0FCF1BF15D974CC0FB5D)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/8g8rmtSZRwq4MBecLEy7YQ/zh-cn_image_0000002793374387.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D832E3A7BDD5B5B5F2A4AD4A5D58F089EEC8AA75EF3FC39F41668DADF0F19B41)
    3. 点击"账号安全 > 安全中心"，点击"销户"按钮，根据系统提示，完成销户操作。 如您在删除应用、游戏、主题、项目、凭证时遇到问题，或操作后仍无法销户，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)反馈，相关工作人员会进行处理。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ZLnIf0NjRRqonoM6JseQZg/zh-cn_image_0000002793454595.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=70CFB08A42BDFE5032DAF0A330414BA41851063C29C4F986E7873AE89629374E)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ZLnIf0NjRRqonoM6JseQZg/zh-cn_image_0000002793454595.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA7B1D90A67FCB596E35B7601880F8813D67BF3C47B2BF314A0DA5880944CD8)
 

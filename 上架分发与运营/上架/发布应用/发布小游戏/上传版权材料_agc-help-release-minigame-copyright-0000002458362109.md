@@ -10,5 +10,5 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"版权信息"区域，根据提示上传提前准备好的版权材料。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/hq8dB2jpQYSfMznfbQccWg/zh-cn_image_0000002718929932.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DB1A2F04F0210CE67EE09C1ECC7415D01F564462F1EA63C235E2EE11D1E38BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/hq8dB2jpQYSfMznfbQccWg/zh-cn_image_0000002718929932.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71FEF46B7B2C647939172E79AC3FD9CD67B14FED1BFBD1C78D221ECD8642500)
 

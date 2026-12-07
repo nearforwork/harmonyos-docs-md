@@ -7,7 +7,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 选择目标应用后，左侧导航栏选择"分析 > 质量分析 > 安装失败"。 "安装失败"报表提供了"安装失败设备数"、"安装失败次数"及安装失败错误代码统计等数据，并提供表格下载功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Kbv3Ot1CQWOz46o4kkNTOA/zh-cn_image_0000002748610401.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F70E62776A7C7381E63F4FD4ABFCA65BB18EE452B7520FCA95EC824298782384)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Kbv3Ot1CQWOz46o4kkNTOA/zh-cn_image_0000002748610401.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4C3E636E1F1F5DCE9C1C17BC40726C5AF35CA516B8D34EFF5985220AC05EDF)
    * 点击"展示依据"，选择"国家/地区"、"机型"、"下载类型"、"应用版本"，下方列表将展示对应维度的详细报表数据。
    * 在"添加过滤器"中，选择一个或多个过滤条件后，点击"确定"即可刷新视图。
      * 点击"国家/地区"，可选择不同国家或地区查看对应的数据。

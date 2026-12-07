@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/i1lR__xMTBC_afM1gJ1vnQ/zh-cn_image_0000002796898418.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B063830970495523E6982AA2E3E159315C6D518C817E65421E9C7A4B4D01A921)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/KOU4m50WRQi0aNXO_JyYSg/zh-cn_image_0000002829710309.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=94338A3826780D568D277819382EBA9CAD832A39AB3CEC6FFB410BCB73A5E042)
 
 1. 用户向开发者的元服务发起图片识码请求。
 

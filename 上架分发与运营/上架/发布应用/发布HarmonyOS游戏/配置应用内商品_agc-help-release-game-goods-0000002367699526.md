@@ -25,5 +25,5 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，左上角筛选待发布的游戏。
 2. 左侧导航栏选择"分发 > 应用上架 > 版本信息"下待发布的版本。
-3. 进入右侧页面的"应用内商品"区域，点击"添加商品"选择"待审核"状态的数字商品。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/DmI7cJV3QtS6Wxl7aBFxEA/zh-cn_image_0000002748529913.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=69453EEB92C68E336E650593F6DCFC46206C8D6AE7A58D68A9D301206C362675)
+3. 进入右侧页面的"应用内商品"区域，点击"添加商品"选择"待审核"状态的数字商品。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/DmI7cJV3QtS6Wxl7aBFxEA/zh-cn_image_0000002748529913.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD795EECAF7BAF1059C7915728119C175B298C309E33109096E06FDE5B9C5ED)
 

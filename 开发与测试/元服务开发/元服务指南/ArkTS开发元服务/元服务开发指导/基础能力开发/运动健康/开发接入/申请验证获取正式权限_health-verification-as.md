@@ -10,12 +10,12 @@
 
 3. 进入"项目设置" > "开放能力管理"页面，点击"运动健康服务"对应的"管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/cEpKiKWuSzCx4Rd5Bbhv8w/zh-cn_image_0000002825418341.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6520B3C77CAB3578507F6FC4A504B42F280A34724A94D7EA582543F5757A110B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/iAFRvgWERfihvmywx99Tqw/zh-cn_image_0000002829710273.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E4DCE9977E06F4E026A8DCF72C21DC07130A98D8B8C667EA91DE6D0E1902858)
 4. 单击"申请验证"按钮，选择验证的权限，提交审核材料由专家组进行评审，审批周期约为15个工作日，请耐心等待。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/y0FF5tpbSLKn5Ch2hKCeqA/zh-cn_image_0000002797058326.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=063E75C74D6CB235C4E0FD337CD3A041E83D527D2D9379AC0F275D522091C048)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/PeD5QNRQR9SdkZ2N5swZxQ/zh-cn_image_0000002801310368.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=5147AAB3C9F25897CCB4DF0B4E38495074A880C92D329817B08FA6AD38F0F9DF)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Np_Haq5ySx29LrGIxhk-NQ/zh-cn_image_0000002796898388.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D98D9E291C8EA32ACA330016B881068168B7932A34CC7DCCAB41037F620596)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PKEi6QNaS7eWs0EBOG-Kmg/zh-cn_image_0000002801150420.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=62AAB50312A2C1FB3D8524DEE293B027341656101F359988258E2B26D105A21F)
 
    审核结果会出现以下两种类型，将以短信和邮件的形式通知您。
    1. "验证通过"，应用可正式接入运动健康服务；

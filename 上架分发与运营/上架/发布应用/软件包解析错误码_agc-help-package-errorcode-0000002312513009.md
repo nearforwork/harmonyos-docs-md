@@ -71,9 +71,9 @@
 
 请检查软件包下每个设备的"isDefault"字段是否符合如下规范。若不符合，请修改合规后重新打包。
 
-* 对于Stage模型元服务，entry包的src/main/resources/base/profile/form_config.json文件中有且仅有一个"isDefault"字段为"true"，其他module的src/main/resources/base/profile/form_config.json文件中"isDefault"字段必须均为"false"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Mdg7Jh9MQAO7dlBCFxDKgQ/zh-cn_image_0000002793455775.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F060B3492FD003D8551DE214397CC538201375248B9940B9799D3928133F44C1)
+* 对于Stage模型元服务，entry包的src/main/resources/base/profile/form_config.json文件中有且仅有一个"isDefault"字段为"true"，其他module的src/main/resources/base/profile/form_config.json文件中"isDefault"字段必须均为"false"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Mdg7Jh9MQAO7dlBCFxDKgQ/zh-cn_image_0000002793455775.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D29646DCABFA7EA7D8797584E1434DF46D886C3DAA99B6C9BBA7E467C80B599)
 
-* 对于FA模型元服务，任意module的src/main/config.json文件中有且仅有一个"isDefault"字段为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/mE4E8wJCSSi7s5m77AnRdg/zh-cn_image_0000002763977096.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E10B96CEE24D964A7C122E58B64F5C594987D3C3D4E44C4A24E13C0F4407E13)
+* 对于FA模型元服务，任意module的src/main/config.json文件中有且仅有一个"isDefault"字段为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/mE4E8wJCSSi7s5m77AnRdg/zh-cn_image_0000002763977096.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C660D82D4336007CA40C507BDC557D4E251410A20F404185DB70930FB2BDCDD)
 
 * 如果以上文件中不存在"isDefault"字段，说明未创建默认卡片。在entry上右键选择"New > Service Widget"，补充创建一张默认卡片，具体操作请参见[创建服务卡片](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-service-widget)。
 
@@ -132,17 +132,17 @@ Stage模型元服务软件包需满足如下要求：
 出现此错误，说明您的应用软件包可能存在以下错误。请按以下方法排查原因，修改后进行重试。
 
 * 软件包中的包名与传包的HarmonyOS 开发者中心应用包名不一致。
-  * Stage模型：查看软件包工程AppScope/app.json5文件中"bundleName"值是否与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/1XQXz__kRU-tyYzPB2gftA/zh-cn_image_0000002764136988.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C953CB5B3F82C648E36AF18960D2DB6D990146BA8B132A92A76993E2ADA44C5)
+  * Stage模型：查看软件包工程AppScope/app.json5文件中"bundleName"值是否与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/1XQXz__kRU-tyYzPB2gftA/zh-cn_image_0000002764136988.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A14CBAD5EB2CC8A35FCB5B737D3E1FC944851AECCEA33E49397198084C1B5BB)
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/n6qATWTbRnuaqAHX8DBuHA/zh-cn_image_0000002793455799.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F53842FC836EA173E737ECCEEFB00715E9F62A6B51D15C33C703DA226FB9D3)
-  * FA模型：查看软件包工程下是否有HAP包的src/main/config.json文件的"bundleName"值与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Ruv2mxmEQ9aRiF3ErOgtRA/zh-cn_image_0000002793455833.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F48FC6DA54C8259F292052F1DAD0696051904C2DF783D98C9E3F573BB7537F6A)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/n6qATWTbRnuaqAHX8DBuHA/zh-cn_image_0000002793455799.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9293D33706496C1D37FEF76A4556268274AA15BCA594D678E8151093757D23)
+  * FA模型：查看软件包工程下是否有HAP包的src/main/config.json文件的"bundleName"值与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Ruv2mxmEQ9aRiF3ErOgtRA/zh-cn_image_0000002793455833.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F1D9614A4A17416DD3143AED73A747474D9A8D1587518677D10C2A2990BFA7)
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/XdIIIbHCSSigXFdeIJvMFQ/zh-cn_image_0000002763977092.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D53F072C222533DC9DF7D9F589701582BFACF22B2BFE30570F488CF2D135BCAC)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/XdIIIbHCSSigXFdeIJvMFQ/zh-cn_image_0000002763977092.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=940D80E7D43305E2CD4B22AC3FF7A536CDC7054A7CE374A48EBF07495AE81368)
 * 软件包中内不同HAP包名不一致。**只有FA模型工程可能存在该问题。**
 
   查看每个HAP包的src/main/config.json文件中"bundleName"值是否一致。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Lq3qyXp_RrmH3PG1oM6fkg/zh-cn_image_0000002793375585.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAADB3F2ACCE2EC0AF5D0C5286B58E45A903CBA26E4C16DB0C44D69EE0EB5372)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Lq3qyXp_RrmH3PG1oM6fkg/zh-cn_image_0000002793375585.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F378E6069048B610229942AFEFF4AC96C6F9FEC8E8E299A6DAD6C64E0AE14440)
 
 ## 错误码：993，表示：Profile文件非法
 
@@ -150,23 +150,23 @@ Stage模型元服务软件包需满足如下要求：
 
 * 原因一：软件包使用的Profile已被删除，即"ID、证书和Profile > Profile"页面没有对应应用的Profile。您需要[重新申请发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)，然后重新打包上传。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1uJ7MPR0Rd6_ac2bqVCQ1A/zh-cn_image_0000002763977040.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=036AD9FB3A68E163E9E135896D9D3DDFB1118CFB523EF36A451169F68C0403BD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1uJ7MPR0Rd6_ac2bqVCQ1A/zh-cn_image_0000002763977040.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E494CEDDFCF8ABA997AE6794752660E30366EE5EF095BB05BBD5868C9F0E678)
 
 * 原因二：软件包中使用的发布Profile文件并非当前待发布应用的，常见的错误是下载、使用了其他应用的Profile文件。 例如：下载了"HarmonyA"应用的Profile文件，却将此Profile文件打入"HarmonyB"应用包中。那么在发布"HarmonyB"应用时，上传软件包就会出现此错误。
 
 * 原因三：软件包使用的Profile已失效。
   1. 在"ID、证书和Profile > Profile"页面找到您的应用Profile，查看Profile状态列是否显示"失效"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/D9hQGT5eRuSstlDgd1LBjw/zh-cn_image_0000002793455819.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEB7F17E92F7F58171BF4FC04A97624CE4A00DFA340985D24BEC34F3FE2C86E9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/D9hQGT5eRuSstlDgd1LBjw/zh-cn_image_0000002793455819.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FCF5742D799DF73A3241EB3A0C7B05C2F3AC0D5C069F28EA166CAE3F3B2178B)
 
   2. 如显示"失效"，请点击"操作"列"查看"按钮，查看Profile归属的证书状态。
      * 如果"归属证书状态"栏显示"已删除"，表示证书文件已被删除，导致Profile同步失效。请删除当前失效Profile，申请[新的发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)和[新的发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)，然后重新打包上传。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Me4m0Hn7SnaZPKcMKHWCGg/zh-cn_image_0000002763977080.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=30ADCE1D77BF1F6C1BB7BC18DFAE38D7AB2FB7281E2BF337D8484E4ACCF6EDDA)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Me4m0Hn7SnaZPKcMKHWCGg/zh-cn_image_0000002763977080.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=64369FD8286B7ED9021FCAA095EF768D365CDD957BEE407525158C60DD037555)
 
      * 如果"归属证书状态"栏显示"失效"，表示证书文件已失效，导致Profile同步失效。请分别删除已失效的证书和Profile，申请[新的发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)和[新的发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)，然后重新打包上传。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iBsQmoTESJKygFWxQqnGDQ/zh-cn_image_0000002793455781.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBFBECEC67A08AE552BF7D8A0BA797CC210AE59C04A4A9AEE30404B80FF8E340)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iBsQmoTESJKygFWxQqnGDQ/zh-cn_image_0000002793455781.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7FF88D1508EC5C1642F93B6D2B92240CD5088E2D562F89755B8CDE39CB1118)
 
 * 原因四：软件包使用的是[自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto)，请使用[发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)进行[手动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app#section945904791115)。
 * 原因五：软件包与当前应用信息不匹配，请确认是否误上传其他应用软件包。
@@ -187,12 +187,12 @@ Stage模型元服务软件包需满足如下要求：
 
 出现此错误，说明您的软件包中的包名与传包的HarmonyOS 开发者中心应用包名不一致。请按以下方法排查原因，修改后进行重试。
 
-* Stage模型：查看软件包工程AppScope/app.json5文件中"bundleName"值是否与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0bPpl7IzRTmPixWGUeGQUg/zh-cn_image_0000002764136936.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BBD1EBD0E8863B26F88F77C3C2EBA7D94670687FBA91D77C973335ADAC56DB4)
+* Stage模型：查看软件包工程AppScope/app.json5文件中"bundleName"值是否与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0bPpl7IzRTmPixWGUeGQUg/zh-cn_image_0000002764136936.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=74BFDAF5D2197224026F0940A0B3CADB9C61F88394C44E6BF2B4001DE54E7174)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/HZ8lYNF8T121aV2JHMeoUw/zh-cn_image_0000002763977074.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A19A112405D4E3503B2478E70CECE1E0DA73769AB8F1B82D1BF62DD86A4B5DE)
-* FA模型：查看软件包工程下是否有HAP包的src/main/config.json文件的"bundleName"值与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/L1vbMffjRJ2AuHAkTYkBYw/zh-cn_image_0000002793455787.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7016BD2BD35CEAE74BA0D73FC614B89E1568A13EDEF9CFFF326CDD66325F983)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/HZ8lYNF8T121aV2JHMeoUw/zh-cn_image_0000002763977074.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8617A61E52D943BE8428884892E44D42FA60F7A4A291132CC2E112D62F21D6)
+* FA模型：查看软件包工程下是否有HAP包的src/main/config.json文件的"bundleName"值与HarmonyOS 开发者中心应用基础信息中的"包名"值不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/L1vbMffjRJ2AuHAkTYkBYw/zh-cn_image_0000002793455787.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=32492746CFC0DBD15E7B218FBE568ED2B07D314C336A1E5051AE573691E6F54F)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/3hI8eJl3QhWAq6t3XZ1zIw/zh-cn_image_0000002793375567.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=69149C4C6182B716E0F5C714C9BF97B42C0BCCEC0C145BA54993CF199EBB9DCA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/3hI8eJl3QhWAq6t3XZ1zIw/zh-cn_image_0000002793375567.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F84FB385831427A77B64AFCC5C19A91D225D02B8E455C6F6E80163AD1AFD6364)
 
 ## 错误码：998，表示：您所上传的软件包不支持所选设备
 
@@ -210,7 +210,7 @@ Stage模型元服务软件包需满足如下要求：
 2. 左侧导航栏选择"ID、证书和Profile > Profile"，进入"Profile"页面。
 3. 找到您应用下已过期的发布Profile，点击"删除"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/cIXvEijwSYigZfWqE_Py0A/zh-cn_image_0000002764136942.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21801D74735BFE1A7A5E0677BDA851605B00E409F11E3E186CD9E60E281DA40)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/cIXvEijwSYigZfWqE_Py0A/zh-cn_image_0000002764136942.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4255419A6DDE078A34E7F2A27B3FF4CEBFB01BE25F96ABFA1F52A7580D91A113)
 4. 申请[新的发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)。
 5. 在DevEco Studio中[配置新的签名信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app#section945904791115)，编译新的应用包。
 6. 在HarmonyOS 开发者中心上传新的软件包。
@@ -219,14 +219,14 @@ Stage模型元服务软件包需满足如下要求：
 
 HarmonyOS应用软件包中的发布证书与发布Profile文件中的发布证书不匹配。请排查确认DevEco Studio打包时上传的发布证书是否与您申请发布Profile所使用的发布证书一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/YT9dtH6STBGV2jKQKSxw4Q/zh-cn_image_0000002793455785.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD5158A19119189DAA65451E6F9AF23B64D2A6978AF2DD9E985C1E9D3B7D8110)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/YT9dtH6STBGV2jKQKSxw4Q/zh-cn_image_0000002793455785.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F892F64F8EF5070F74504D3D287A55F448AE65F40F139206321E4CDFFC7FD76F)
 
 ## 错误码：1002，表示：您上传的HarmonyOS应用软件包使用的证书文件已过期
 
 出现此错误，说明您在HarmonyOS 开发者中心申请的发布证书已过期。您需要在申请新的证书和Profile后，重新编译软件包。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 在左侧导航栏选择"ID、证书和Profile > 证书"，选择已过期的证书，点击"废除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/YkemjF2ITZy-3QleDQn8cg/zh-cn_image_0000002793455805.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAD7BD4F8C4549EFB9336123D8AB72679B3C4819B1022BE24B7C31B44B0FBB18)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/IbCBesnmRx-0EnEFxYVyrA/zh-cn_image_0000002793375599.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=484192E62F62ACC7087B6EC17DF646A0E348E1FBB159C340DD03C89E662E3A5D)
+2. 在左侧导航栏选择"ID、证书和Profile > 证书"，选择已过期的证书，点击"废除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/YkemjF2ITZy-3QleDQn8cg/zh-cn_image_0000002793455805.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=95D3520A81124F1616DFDA595A5B0A584BCB77936731B30745B5F243ACB7CC83)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/IbCBesnmRx-0EnEFxYVyrA/zh-cn_image_0000002793375599.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=630454D736C4611D4AEA5A2C56F4FC6B5F05A0277D0BED7F1CF95C690713D824)
 
 3. 申请[新的发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)和[新的发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)。
 4. 在DevEco Studio中[配置新的签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app#section945904791115)，编译新的应用包。
@@ -237,9 +237,9 @@ HarmonyOS应用软件包中的发布证书与发布Profile文件中的发布证�
 出现此错误，说明软件包使用的证书文件尚未生效。请检查当前时间是否在证书生效期内。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 在左侧导航栏选择"ID、证书和Profile > 证书"，下载您当前使用的证书。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/IksnaQzbQbWK96pXMC-Mgg/zh-cn_image_0000002793455825.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEB3A35D80ED05E6FA0AD7ED313A0EA043005A0E01FEA3E7C92C33FF07D049A0)
+2. 在左侧导航栏选择"ID、证书和Profile > 证书"，下载您当前使用的证书。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/IksnaQzbQbWK96pXMC-Mgg/zh-cn_image_0000002793455825.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=760667F41C16487F65EA1ADEEE16127A62DD5419CE5268ED0BF5773900D18B0E)
 
-3. 打开证书，查看证书有效期。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/hJRcq4ipSoK9V74WXU9S7g/zh-cn_image_0000002793455813.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=536DE6614ED33236F41D9EECBE0D0FC2D8D3C181C047453571B35A1695DC4578)
+3. 打开证书，查看证书有效期。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/hJRcq4ipSoK9V74WXU9S7g/zh-cn_image_0000002793455813.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=926E9B5EC027A3A3AE3294BD1F240294A86BA8930A386C769DEDD0ACFF33EC0B)
 
 ## 错误码：1004，表示：此包名的应用已经创建
 
@@ -251,16 +251,16 @@ HarmonyOS应用软件包中的发布证书与发布Profile文件中的发布证�
 
 * 原因一：软件包使用的证书文件已被删除。 请在"ID、证书和Profile > Profile"页面找到您的应用Profile，点击"操作"列"查看"按钮查看Profile归属的证书状态。如果"归属证书状态"栏显示"已删除"，表示证书文件已被删除，Profile也同步失效。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/rOb622btTnmJK8rDtlcG8g/zh-cn_image_0000002764136996.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0467E59117F6A37F0C08D690ABEA296C39F6F327AB36D0FB6B52644DE23E4F0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/rOb622btTnmJK8rDtlcG8g/zh-cn_image_0000002764136996.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2552A3A792A095632A2053A72864460DBD48E806DDBDEC0A7B6DC1DFE0DFB40E)
 
   请删除当前失效的Profile后，申请[新的发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)和[新的发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)，然后重新打包上传。
 * 原因二：软件包使用的证书文件已被吊销。
   1. 在"ID、证书和Profile > Profile"页面找到您的应用Profile，查看Profile状态列是否显示"已吊销"。如显示"已吊销"，请点击"操作"列"查看"按钮查看并记住Profile关联的证书名称。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/vn5hAR2MTXK9NPnM1ad6uw/zh-cn_image_0000002763977050.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=534E107F7F5FCFADFA5DF156AFE421F440E9C149E85A1ECDF095C8D9C24596C1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/vn5hAR2MTXK9NPnM1ad6uw/zh-cn_image_0000002763977050.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A22C00562FD131BCEC6ED8B3B9272F7591F23057F9DB61471466E66F48F78B1D)
   2. 前往"ID、证书和Profile > 证书"页面，找到Profile关联的证书，查看"证书状态"列。如显示"已吊销"，表示证书文件被吊销导致Profile被同步吊销。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/jGa_qGonQwCpVRE-O26Vhg/zh-cn_image_0000002764136944.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D9DD25A72B5C6C1C1FDE20E2757EBD25EC38E35F1E4293C7532E0347725942)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/jGa_qGonQwCpVRE-O26Vhg/zh-cn_image_0000002764136944.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=84EC403F482284FB8FB946CBFB6102374E5295DCB8CD5BD44ECA6A82B83A6E34)
   3. 分别删除当前已吊销的证书和Profile，申请[新的发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)和[新的发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)，然后重新打包上传。
 
 ## 错误码：1006，表示：HAP包过大
@@ -292,12 +292,12 @@ HarmonyOS应用（混合型）的HarmonyOS包版本号不得低于包中的shell
 
 请您按如下方法进行排查：
 
-* SDK为API9以下的软件包：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/OEQsoHXDQ4GSxHQTA91qnQ/zh-cn_image_0000002764136954.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B8C0857250366D2BFAD3A6F37516A066EC6F59028DEF337F9FFFEB33BF364E)
+* SDK为API9以下的软件包：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/OEQsoHXDQ4GSxHQTA91qnQ/zh-cn_image_0000002764136954.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1205DA9F2227296DA8491159AC474978C1C79D5738AE568BC304E05CC570E8CA)
 
 * SDK为API9及以上的软件包：
-  * FA模型：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/DLLVfWAyTjaMol_C88UgpQ/zh-cn_image_0000002763977052.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=93104FFEE4D184451FD8D1DB4672256A476D9F988E010395D6A3CB0CEAE06351)
+  * FA模型：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/DLLVfWAyTjaMol_C88UgpQ/zh-cn_image_0000002763977052.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD756B068802BA23E3724ABFE96FC49D2C8AB8DCABD141F1D9C637C621BCA62)
 
-  * Stage模型：查看AppScope/app.json5文件中"bundleType"字段值是否为"atomicService"（无"bundleType"字段则默认为"app"类型）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/38Ea8Cj-SC6gyww5YEub5g/zh-cn_image_0000002764136968.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D944E1CEBCE249301A373D203711CAEA8BEB70F493CB0A8C3DE7E858C5A7FC3)
+  * Stage模型：查看AppScope/app.json5文件中"bundleType"字段值是否为"atomicService"（无"bundleType"字段则默认为"app"类型）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/38Ea8Cj-SC6gyww5YEub5g/zh-cn_image_0000002764136968.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CF17FF9D3A88277C25FDF780215D88281AF6E89944B31780BA30FD9E7256D0)
 
 ## 错误码：1011，表示：当前软件包非HarmonyOS应用软件包
 
@@ -305,12 +305,12 @@ HarmonyOS应用（混合型）的HarmonyOS包版本号不得低于包中的shell
 
 请您按如下方法进行排查：
 
-* SDK为API9以下的软件包：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"false"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/eclrWTunS5uD7BwCtxD0xw/zh-cn_image_0000002764136974.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5CAFF302AC97FEEDC50D51828E099934AAD3F91DBC358935F88D359B6C9429)
+* SDK为API9以下的软件包：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"false"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/eclrWTunS5uD7BwCtxD0xw/zh-cn_image_0000002764136974.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=22C6950B01B06FFB6EF9E234FCDFD1AEB130F6398C5F6A2886798740687978AA)
 
 * SDK为API9及以上的软件包：
-  * FA模型：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"false"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uoP76-sjRPKnlFzRQLz8Og/zh-cn_image_0000002763977086.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A9E52E6F93C7E6B19DCA24B00AC62907DB9CDBCFE9869DCA42164389CF7991)
+  * FA模型：查看每个module下的src/main/config.json文件中"installationFree"字段值是否均为"false"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uoP76-sjRPKnlFzRQLz8Og/zh-cn_image_0000002763977086.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9CAFC5FF255112566EF2CA381A6D4B1DE68A0EB819AF85075B0B0ECCE4F2BE7)
 
-  * Stage模型：查看AppScope/app.json5文件中"bundleType"字段值是否为"app"（无"bundleType"字段则默认为"app"类型）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/JieKk7cCRsOjW7rGsn_hhw/zh-cn_image_0000002793375579.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3093CCDB0223113B215E17128696ACC6AE228805BD8FD49C3DA8F5D380F2E56A)
+  * Stage模型：查看AppScope/app.json5文件中"bundleType"字段值是否为"app"（无"bundleType"字段则默认为"app"类型）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/JieKk7cCRsOjW7rGsn_hhw/zh-cn_image_0000002793375579.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D407B0F46AD6F56F834E6231C155C04E568A13FC7D9DCCC17CFCB89CF78FDD49)
 
 ## 错误码：1012，表示：软件包内HAP包类型不一致
 
@@ -320,12 +320,12 @@ HarmonyOS应用（混合型）的HarmonyOS包版本号不得低于包中的shell
 
 请您按如下方法进行排查：
 
-* SDK为API9以下软件包：查看每个module下的src/main/config.json文件中"installationFree"字段值是否一致。HarmonyOS应用都为"false"，元服务都为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/so-3cdO4T6ytF_RH44GZlQ/zh-cn_image_0000002764136982.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=86984314A37A3F24549177892431B10AB8CF2DE33E92BAE1E8A9A215FD7F6D07)
+* SDK为API9以下软件包：查看每个module下的src/main/config.json文件中"installationFree"字段值是否一致。HarmonyOS应用都为"false"，元服务都为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/so-3cdO4T6ytF_RH44GZlQ/zh-cn_image_0000002764136982.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F8A68E85E76E2F3CC712DB01193E666839C165F802EEBF077E197ED1EC44B8)
 
 * SDK为API9及以上的软件包
-  * FA模型：查看每个module下的src/main/config.json文件中"installationFree"字段值是否一致。HarmonyOS应用都为"false"，元服务都为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ntENNWS0SFK4RoFMbgLo_g/zh-cn_image_0000002793375619.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D741D8B0B791B49B1E982CFD17A623713F43646BAAA879818384835BA0C6A450)
+  * FA模型：查看每个module下的src/main/config.json文件中"installationFree"字段值是否一致。HarmonyOS应用都为"false"，元服务都为"true"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ntENNWS0SFK4RoFMbgLo_g/zh-cn_image_0000002793375619.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B63D4AAB0540B4570BB1EC2B97E0CDC8117CD8E360955815D006BEA076F43483)
 
-  * Stage模型：应用工程类型取决于AppScope/app.json5文件中"bundleType"字段值（HarmonyOS应用为"app"，元服务为"atomicService"），因此不存在HAP包类型不一致的问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/nSdt6AX3SumgyXINS_R05Q/zh-cn_image_0000002793375613.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC94D8134A213988931CC73BF782781AEF5F8CD3FBE9F548EA35183DCB9F435)
+  * Stage模型：应用工程类型取决于AppScope/app.json5文件中"bundleType"字段值（HarmonyOS应用为"app"，元服务为"atomicService"），因此不存在HAP包类型不一致的问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/nSdt6AX3SumgyXINS_R05Q/zh-cn_image_0000002793375613.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFEF7C810304A53EAC337F38ACE0281FD367FE263ACDD8F2CAADD30B81DBC5A2)
 
 ## 错误码：1014，表示：HAP包未签名
 
@@ -373,7 +373,7 @@ HarmonyOS应用（混合型）的HarmonyOS包版本号不得低于包中的shell
 
 小游戏要求module.json5文件中"module"字段下metadata的is_hmos_minigame需要为true。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/JFZLk5llQjid6_ayk-hlVQ/zh-cn_image_0000002763977064.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC6D40F56E660D07B1D61E53B6AE26B6CFD8E200DB38A963D16874D60DCAD5FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/JFZLk5llQjid6_ayk-hlVQ/zh-cn_image_0000002763977064.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53730B3F37F545B977DC6CF4D2577F5855631877994D5DE00CFFF512ADF7DEE)
 
 ## 错误码：7011，表示：缺少shell.apk
 

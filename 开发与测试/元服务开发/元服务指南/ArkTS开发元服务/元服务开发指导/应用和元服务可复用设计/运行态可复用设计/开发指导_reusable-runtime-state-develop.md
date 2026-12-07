@@ -16,7 +16,7 @@
 |**宿主应用**|**H5开发**|不推荐场景|不推荐场景|不推荐场景|不推荐场景|
 
 **图1**全屏嵌入式   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/6ay8goSTSXSywrPoktudzw/zh-cn_image_0000002818044185.gif?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D9F44002AD72A3BE73B1F59193E73801C699C165DCA35E9E54B44585D4EC058 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/fU2AKL0BR2q2CiNyilCOzQ/zh-cn_image_0000002818044185.gif?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC670B4030FE263F105CCBD6572D49DAFB90400DF5E0BF6EA07790C73186CD17 "单击放大")
 
 嵌入式运行元服务和跳出式运行元服务的主要区别请参考下表：
 
@@ -101,7 +101,7 @@
 3. 被拉起的嵌入式运行元服务通过调用[terminateSelfWithResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)返回结果给宿主应用。宿主应用通过[FullScreenLaunchComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-fullscreenlaunchcomponent)的onTerminated接收提供方元服务返回的数据。
 4. 调试嵌入式运行元服务。 嵌入式运行元服务能力默认是受限的，需要开发者申请权限，才能使用。如果开发者在申请权限之前开发调试阶段想临时开启权限，可以通过打开开发者选项中的"开发中元服务豁免管控"开关来获取调试嵌入式元服务的权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/UwCS6UvESFOIN2z9CWtoPQ/zh-cn_image_0000002484350094.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=65A73D361445ED516ECEDCD30400D6F7CBCD5D98C6087F1363D3A8D42C510B10 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YDr2NiCDT6GbpmoAhBhdaA/zh-cn_image_0000002484350094.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=968A90A062F3DC87110877E9CF87D85B4B2734500AAAF483B912C4EF9CD8220B "单击放大")
    > 说明
    >
    > 开发者选项中的"开发中元服务豁免管控"开关具体放通规格说明：

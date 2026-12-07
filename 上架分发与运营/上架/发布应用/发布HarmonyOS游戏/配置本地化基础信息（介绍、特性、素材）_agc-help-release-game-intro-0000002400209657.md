@@ -14,9 +14,9 @@
 
    此处仅支持切换语言，不支持新增或删除语言。如果没有为所有语言配置相应的信息，则将使用默认语言配置的内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/dpfxSJRaQK2Ie3ndVdAvkQ/zh-cn_image_0000002748609351.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B3BAF5EEB448843F03009DFEFAD904AB4AA69ABCE933C9256CF7ABCC987A00)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/dpfxSJRaQK2Ie3ndVdAvkQ/zh-cn_image_0000002748609351.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EFDCCC15786402245DBAADF971710CA285D8D0EF68C21E5CF8D11A6C96EB4CD)
 
-4. 填写应用介绍、应用一句话简介、新版本特性。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fBSJG8yrRoOl4Scqth6FyA/zh-cn_image_0000002719089376.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3737E90A5E687E2D225212BBC8987BE2C67A1ACB9ED7504F98F5334E298A6B1F)
+4. 填写应用介绍、应用一句话简介、新版本特性。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fBSJG8yrRoOl4Scqth6FyA/zh-cn_image_0000002719089376.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0139FA2B63A2A90A945A2352E24BC683924CD002303BA73F84269D83B5F35D47)
 
    |参数|必填/选填|说明|
    |:------------|:----|:------------------------------------------------------------------------|
@@ -30,5 +30,5 @@
    > * 运动手表和智能手表共用一套素材，统一在"手表"页签上传。
    > * 智慧屏设备素材请在"大屏"页签上传。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/nwptc_onQX-4HuGt7L-dSg/zh-cn_image_0000002748609365.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF130915EC1FDCED02A3B83CED1A856B1FE9A0C5A55E00128F7BB01BF12895F1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/nwptc_onQX-4HuGt7L-dSg/zh-cn_image_0000002748609365.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB783400ADECFC9C4FD418CF341BE7B11FF7A6CEE8BD7A2B8057D968AD9690DB)
 

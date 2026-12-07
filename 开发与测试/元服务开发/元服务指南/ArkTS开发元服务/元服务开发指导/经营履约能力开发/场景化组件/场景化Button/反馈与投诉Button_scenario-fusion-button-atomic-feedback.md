@@ -21,7 +21,7 @@
 
 单击"反馈与投诉"按钮，拉起反馈与投诉页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/69Gy9_ehQru9QwdVickeKQ/zh-cn_image_0000002797058366.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFC0CAE7FAEC2E28B1E8653CAE861B92632299B024A4C95E63DB408230207AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/sqy5c4D3RAaoMbLKsax9Og/zh-cn_image_0000002801150460.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B05F992CC5760F9A8A16F2D776F7687831F15F1AA6E9B95A1DA1A196ADF67BA)
 
 ## 开发步骤
 

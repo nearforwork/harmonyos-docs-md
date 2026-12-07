@@ -2,7 +2,7 @@
 
 ## 实现介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/zOrRM_3zSA6N_tEacs9wnA/zh-cn_image_0000002796999618.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=054876A6D5E7DF9DF5C416A0D6892E443C858ADB80045B9B3E48E8205A2236CB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/I_e0-JWQSnCyzqPdWShzzg/zh-cn_image_0000002800557244.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=762DB5F97AF466B9A89E9E0BDC3FBEC7A8B5E90BC065E45C5DD76779240863E1 "单击放大")
 
 对于沉浸式页面来说，整个元服务展示界面可以简单分为三个部分。
 

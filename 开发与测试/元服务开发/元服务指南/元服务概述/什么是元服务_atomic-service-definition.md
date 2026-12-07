@@ -30,12 +30,12 @@
 从应用程序入口看，下图展示了元服务与传统应用、服务卡片之间的关系。对于传统应用和元服务，均可选择服务卡片作为入口。
 
 **图1** 元服务与传统应用、服务卡片之间的关系   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QVGm5QKATFy4Ee9z5USkLw/zh-cn_image_0000002714524572.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C18654270DE7285B6B8CA140CABD9DB4E6E7688CE1598FADC6A864BB3D34211 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/mxZJy7INT7a5lSw0ES5aCw/zh-cn_image_0000002714524572.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C5E9855CDDECB42EBBB66388AF8E758A26DB79650E160F3353A73DA39662BB "单击放大")
 
 元服务在开发态和运行态的基本视图如下图所示。
 
 **图2**元服务视图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/MqbHU_ITQvWURm_4x0tWQA/zh-cn_image_0000002743963511.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A32392E53C005D0A1C7D4F4701ECBB36A8B178A6D76DEABAEBFAE6DFBD307A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/l5q5T0a8TFe5nRkxRnS4fQ/zh-cn_image_0000002743963511.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=13025416985A0A37ED8DDF5D8F3A8582C1C6BC14D871C7C76AB18FCCE0F9F9CF "单击放大")
 
 关于元服务开发流程等更多内容，请见下文介绍。
 

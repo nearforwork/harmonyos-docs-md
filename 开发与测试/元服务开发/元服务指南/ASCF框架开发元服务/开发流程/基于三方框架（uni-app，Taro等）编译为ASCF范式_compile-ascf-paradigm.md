@@ -53,7 +53,7 @@ Taro从3.6.38以上以及4.X版本开始支持编译为ASCF元服务。
 
 选择ASCF模板：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Cjm9ozmTSe-8AsiXpB4Njg/zh-cn_image_0000002796999594.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=145DF8E49B1935BFD460D5EB9B856E696499EBF12F33DF03032943BC333735BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/VDouSVh0S02mdayAfbtxVw/zh-cn_image_0000002800557220.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D03B1C3AA5ADDB9328B0EF10BFCE6D757B3AFA9CFF0D6AD138E8EBF2C67473D)
 
 项目初始化完成后，修改Taro项目下config/index.{js,ts}配置文件，将 outputRoot: 'dist/ascf' 修改为 outputRoot: process.env.TARO_ENV === 'ascf' ? 'ascf-project/ascf/ascf_src' : 'dist'。其中outputRoot是已经创建好的一个ASCF工程路径。 详见[全新创建ASCF工程](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/create-ascf-project)。
 
@@ -80,7 +80,7 @@ npm run watch:ascf
 
 ## 其他三方框架适配元服务
 
-ASCF框架采用类似小程序的范式，基于[ASCF框架](https://developer.huawei.com/consumer/cn/doc/atomic-references/file-structure)即可将三方框架适配支持元服务。如果有需要使用三方框架开发元服务的诉求，可以将诉求反馈给我们，华为运营人员将在1-3个工作日内为开发者安排对接人员。
+ASCF框架采用类似小程序的范式，基于[ASCF框架](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/file-structure)即可将三方框架适配支持元服务。如果有需要使用三方框架开发元服务的诉求，可以将诉求反馈给我们，华为运营人员将在1-3个工作日内为开发者安排对接人员。
 
 反馈邮箱地址：atomicservice@huawei.com
 

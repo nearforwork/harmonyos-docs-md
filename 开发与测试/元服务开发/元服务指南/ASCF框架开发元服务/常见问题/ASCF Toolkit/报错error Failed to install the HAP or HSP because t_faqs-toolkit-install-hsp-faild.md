@@ -4,7 +4,7 @@
 
 DevEco Studio或者在VSCode中点击运行元服务启动报错，错误提示如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/7fidpYoBQtOHQMqdGgKNIw/zh-cn_image_0000002797159566.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7BE7CB5B2FB15EFF01AF5C068E6C8985C9524AD8321170AF1F769A5F282C825)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Uvw3296YR_23R2I1cV69nw/zh-cn_image_0000002800717186.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=761B5E6F73F0D051E1AEDD934001E1D4F3839ED1B9BE428797CDDF3D5EEDD977)
 
 **解决措施：**
 
@@ -20,11 +20,11 @@ DevEco Studio或者在VSCode中点击运行元服务启动报错，错误提示�
 
    输出的结果如下图所示，可以看到当前工具链的版本。如果不是最新的，建议更新到当前最新的版本。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IIBWCGzYSz25wlcnbkMaJQ/zh-cn_image_0000002796999626.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E8E781440F427B8088D852776D99373E157087E2BDDF1091C2DB1162B9383D4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/lOKHL0-7Q-yX_Lt3xkCOJg/zh-cn_image_0000002800557252.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D0B100DD68EEF207DD2B55E5531EEDBD6A1937400A1A1A6D68C80559B5B04E9)
 
    更新版本，可以如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/YyJnA_TKTMSf9y7xuY9dNg/zh-cn_image_0000002825599533.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=36458FE073B617D7BA31315A947437785BA0B9817C461285C022FAE1D748E571)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/950NuiGBTniukBGAPErlbQ/zh-cn_image_0000002829237059.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=A378B43BFE19CA1D2E58F7BA585653B036740D3D94671D8658DE9031C9124BFC)
    * 修改版本号。
 
    * 点击sync，之后会自动更新至指定的版本。

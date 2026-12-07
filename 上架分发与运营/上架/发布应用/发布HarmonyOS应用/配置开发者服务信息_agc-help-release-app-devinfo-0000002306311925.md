@@ -14,9 +14,9 @@
      * 客服QQ：请使用正确的QQ。
      * App内问题反馈路径：请填写应用内用户反馈问题的路径，如"华为应用市场 > 我的 > 帮助与客服"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/NGmqNmOIRHGwd8cqom_8RQ/zh-cn_image_0000002719089802.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB16ED5326427DCDFFDDC039983B006963E311F217970DBE97661F34C7C02FCA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/NGmqNmOIRHGwd8cqom_8RQ/zh-cn_image_0000002719089802.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=02C6463AF0B6BD29701617FC65CA4360C2EBCD3B3070DF94BCA8D0DBDF904881)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/gQUV3M-jQuuTqpT9rS4YuQ/zh-cn_image_0000002748609785.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7005B29EB70CBA9EEB509F2C6617C9065AE1E887707C89444BE0ACE9D0668605)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/gQUV3M-jQuuTqpT9rS4YuQ/zh-cn_image_0000002748609785.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC425A89D42326F0B6568222DD91050C7EDC160DEA3958F69B41DBBB1359727F)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/lEFmyVt1SYudbxTeWjgy2w/zh-cn_image_0000002748529709.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=10CB78FCE1C96F2380DEDD1FBF7AB9AD500FB77092E6DE46B968A5BF4CCD2C85)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/lEFmyVt1SYudbxTeWjgy2w/zh-cn_image_0000002748529709.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6910C5FFA73606D68F5A285BF38D3CF385C61B5C09F48E6B3D866721291CE9BC)
 

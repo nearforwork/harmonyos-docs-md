@@ -1,6 +1,6 @@
 # 接入流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/tQp_n_YtSQKB0WdvwSgnhA/zh-cn_image_0000002825338317.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=503FA9C66C0DF917494716879CA2695D237CA060D2A2DAFE965C5AEEBED04B24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Rfpw7EZvRzy68tW2r2u7oA/zh-cn_image_0000002829750211.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF5EDFC98EEFCA07E90D30357BB4FBF6789DC7C7498B2CC6835D82620C43FE3D)
 
 接入运动健康服务主要包含以下环节：
 

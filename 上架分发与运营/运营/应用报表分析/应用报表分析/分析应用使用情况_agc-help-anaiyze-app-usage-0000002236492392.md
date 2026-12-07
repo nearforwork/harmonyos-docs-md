@@ -16,7 +16,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 选择目标应用后，左侧导航栏选择"分析 > 分发分析 > 下载安装"。 "下载安装"报表默认展示当前应用的"有效曝光次数"、"详情页转化率"、"新下载成功次数"、"更新下载成功次数"、"卸载次数 "等重点指标概览数据和环比值、图表及详细报表数据，并提供表格下载功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/aVmc9xP5Txy5w8mhqRmDVA/zh-cn_image_0000002818956325.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C09251B8AE6DE9E1E956F869DD2D3E52246EDC9DB571274A806E3D41BC37959C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/aVmc9xP5Txy5w8mhqRmDVA/zh-cn_image_0000002818956325.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A103267379082B5FE83611A8AC3174B198FDC28A4B1C4171D834EE9290FEDDF5)
    * 点击"展示依据"，选择选择"应用版本"、"机型"、"国家/地区"、"省份"、"城市"，下方列表将展示对应维度的详细报表数据。
    * 在"添加过滤器"中，选择一个或多个过滤条件后，点击"确定"即可刷新视图。
      * 点击"国家/地区"，可选择不同国家或地区查看对应的数据。 说明
@@ -57,7 +57,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 选择目标应用后，左侧导航栏选择"分析 > 分发分析 > 游戏新增与留存"。 "游戏新增与留存"报表支持按账号或设备维度展示统计数据，下文以选择"账号维度统计数据"为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/-wdiViYJSWOkqdRk_JXUGQ/zh-cn_image_0000002818836417.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3A8D669266E12311E9CE15F15C747C48385F53F67040B6AC2B3CF0A7BB1034)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/-wdiViYJSWOkqdRk_JXUGQ/zh-cn_image_0000002818836417.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5342209C8B7963ED57EF49CC4BAF4B256405BC1B14947712E28B0CCFCF82581E)
    * 选择"账号维度统计数据"，报表展示"活跃账号数"、"新注册账号数"等指标概览、图表及详细数据。
 
 
@@ -93,7 +93,7 @@
 
 "核心数据"模块支持按账号或设备维度展示统计数据，下图以"账号维度统计"且"按天"查询为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/uEQDh_pHRMqFwcoelV7SjQ/zh-cn_image_0000002818836407.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=892D4D2CDDD63F2EC174B31B99FB3B997B5D2B72A6B83EF7CDA0F20D64FA7CA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/uEQDh_pHRMqFwcoelV7SjQ/zh-cn_image_0000002818836407.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2419C28C4C906622E979ECE63C2003EBDA6C3C7283D1ADF0E6945C397F26E6A5)
 
 * 选择"账号维度统计"，报表展示"新增用户数"、"活跃用户数"等指标概览、图表及详细数据。
 
@@ -147,7 +147,7 @@
 
 "新增留存"模块支持按账号或设备维度展示统计数据，下图以"设备维度统计"为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/DmRxcNbZQq24L-85q35fRw/zh-cn_image_0000002796734650.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=72816D428C2A8CA8ED6DF6E2E62B2A63B0ABA38E8D5C0EEC241EDF33B943EDDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/DmRxcNbZQq24L-85q35fRw/zh-cn_image_0000002796734650.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=367627CB152E93C721AA49C3616BE0A76E2CC0DC93DAE5585314B91CD0B6CCBF)
 
 * 选择"设备维度统计"，报表上方展示新增设备留存率的数据统计图；报表下方按日维度展示当天新增设备以及第1、2、3、4、5、6、7、14、30天新增留存明细，包括新增设备留存数和新增设备留存率。
 * 选择"账号维度统计"，报表上方展示新增用户留存率的数据统计图；报表下方按日维度展示当天新增用户以及第1、2、3、4、5、6、7、14、30天新增留存明细，包括新增用户留存数和新增用户留存率。
@@ -168,7 +168,7 @@
 
 "活跃留存"模块支持按账号或设备维度展示统计数据，下图以"设备维度统计"为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ZPrTf8tXS7OH60dmc1KDHA/zh-cn_image_0000002796734840.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD98DCBCE067F280478D5946C9A10448438E03E25A8AFC0F88988A10BA14FA7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ZPrTf8tXS7OH60dmc1KDHA/zh-cn_image_0000002796734840.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=019CF2CDE0A7532368AAF5D83EE27FE49687C49832D564692770A4BDF44A1B98)
 
 * 选择"设备维度统计"，报表上方展示活跃设备留存率的数据统计图；报表下方按日维度展示当天活跃设备以及第1、2、3、4、5、6、7、14、30天活跃留存明细，包括活跃设备留存数和活跃设备留存率。
 * 选择"账号维度统计"，报表上方展示活跃用户留存率的数据统计图；报表下方按日维度展示当天活跃用户以及第1、2、3、4、5、6、7、14、30天活跃留存明细，包括活跃用户留存数和活跃用户留存率。
@@ -197,7 +197,7 @@
 >
 > 用户打开应用一次就会上报一次，不涉及打开应用的时长。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Vv7nK8S9RTKCQjqGHe4lLw/zh-cn_image_0000002818836425.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=546E2FA157A1F3B66CCB1A32029C1F304ABC4AA59B5F5F22B266B3F0DC4EBF0E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/MnR-ABhZTeC3j1UdqW1YMg/zh-cn_image_0000002818956335.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E803F220616923016BD6597AB0A89BA9E1FC75355B82ACC515320AA3D8F7903B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Vv7nK8S9RTKCQjqGHe4lLw/zh-cn_image_0000002818836425.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=270EEDF07EA64529F40404AAD28AFCF52C912417065A6983F0212C08AE787508)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/MnR-ABhZTeC3j1UdqW1YMg/zh-cn_image_0000002818956335.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=522887C1167F72C16048BF95F6F9319D1BDE3E482E38802E396840327D2DD750)
 
 * "启动次数明细"表示启动应用的次数所对应的启动人数明细，包括启动应用1/2/3/4/5/6/7/8-12/12+次的用户数和百分比数据、启动应用的总次数、人均启动应用的次数。 说明
   >
@@ -220,7 +220,7 @@
 
 "访问时长"模块展示"访问时长明细"的指标数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/pnLmyddCTn2qYcep4e8bGQ/zh-cn_image_0000002818956327.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD40D3DA1FD39F5B782E2D44C92EC0107ADB766D572AFFC0675C7FB7924B623)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/pnLmyddCTn2qYcep4e8bGQ/zh-cn_image_0000002818956327.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=460617165BB880DE28B76F09ADCD9E1F9A3C794FBF80D348202E0429538C8425)
 
 * "访问时长明细"包括应用访问时长在0-3s/4-10s/11-30s/31-60s/1-3min/3-10min/10-30min/30+min内的设备数和百分比数据、访问总时长、人均访问时长。 说明
   >

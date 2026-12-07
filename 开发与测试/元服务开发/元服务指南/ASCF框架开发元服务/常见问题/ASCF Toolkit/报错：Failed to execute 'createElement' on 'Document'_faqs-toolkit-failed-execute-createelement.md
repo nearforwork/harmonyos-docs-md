@@ -4,7 +4,7 @@
 
 运行报错：Uncaught InvalidCharacterError: Failed to execute 'createElement' on 'Document': The tag name provided ('components/custom/index') is not a valid name.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/8jXuerSeTfmFLgcWT1XXkA/zh-cn_image_0000002825599529.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA83A1158E58C1C390E9B5F2C6F61E8E4CED2BF0FE75E6272020028E932CA2F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/n5WRKB3yRqCSv9FsuntycA/zh-cn_image_0000002829237055.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF4F1050FE86B7435AC71DDF687B91E471E1AEB49FCA32BC99BA46CB5A041A3 "单击放大")
 
 **可能原因：**
 

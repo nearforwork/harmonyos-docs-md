@@ -9,15 +9,15 @@
 
 1. 登录AGC平台，点击"服务通知"菜单入口，进入"自助测试"页，点击"添加通知测试"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/x-gjUFnBTouKwfMTTBtdWA/zh-cn_image_0000002507978524.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6499057A6F7C4D3CF7B5C7A6B45C01EC814CB5117212980738DB58562FA6E8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tCU4MX4lQ4m7HJwlQv7MYQ/zh-cn_image_0000002507978524.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=647EE66B4BF48CDE9B718DAB5373DB5EB5883AF735B528464888F8AE04087826 "单击放大")
 
 2. 进入通知测试详情页，输入正确的模板ID，即可查询对应模板消息配置区。填写完对应的信息，点击"发送通知"按钮，即可将消息下发至对应接收用户设备上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kfvap8kIQK-LFM5fQ0w98Q/zh-cn_image_0000002539818787.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A5AAD6E8E46209342E254CE994E60962426A1C91C97A6BB686A91AD8AE42EB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/a8iqqypBTCavLLu6D_0wVA/zh-cn_image_0000002539818787.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF0768FA445B14B6C32035B0792191D840D2C142A6DE503F88DB348E41F894C "单击放大")
 
 3. 点击"生成报文"按钮，弹出报文内容弹窗，点击"复制"按钮，可全文复制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/clNWYtXuQiuZ__GQ5opOiA/zh-cn_image_0000002539939141.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1DA116C5ACD68AACC6101F1D93B3EA161A14D37E664523E870B98DE93A7FDAB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/t_BxOIGnSm23sI1dr2a-yw/zh-cn_image_0000002539939141.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F992E1DC7AC8BDF6B8D19C62D9645D13719B753229546F7B43706E423996B4 "单击放大")
    1. 基础配置
       * 接收用户openId：接收测试通知消息的用户的openId
       * 模板ID：成功选用模板对应的模板ID
@@ -28,13 +28,13 @@
 
 4. 点击"查看"按钮跳转至对应详情页，查看通知测试详情及测试结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ixzihQGJTUmnCeKo1xoZAg/zh-cn_image_0000002508139484.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=7464DF68EAA1F1011B05A74C72E881E6486FF8384E78B0A63D631B4682FDF280 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/6ty8BOqJTQaDg1iAwhl8VQ/zh-cn_image_0000002508139484.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92DF160B20479D2884380215C91618464E836EDD5FABF639159B5215479F29F "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/SpF5N-8xSWK8popg-N7_cw/zh-cn_image_0000002402706357.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B340F71A604C3294DEE0727EBB6B6D6A50AFFE0689D868709BD6A7D615B06977 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/mGZr7NSFR7qHVFG8MM-gJg/zh-cn_image_0000002402706357.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9DA5D2DCA35D7961EBC7BB885180F5483EFECD5B303C432A404D75604C470B9 "单击放大")
 
 5. 如不需要测试记录，可点击"删除"按钮，删除对应的测试记录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/MDwlGl5zSAGOdN8d1xj0RA/zh-cn_image_0000002539941867.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E370207879210492296FF9A89749FC6575016F4AE7F43EB21742DD55F2F508 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ADrd6ir3RViXO8idXMWUrw/zh-cn_image_0000002539941867.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=522C81AB081100CF09CDB5170D794582C350820C0A753B6526AD61AACEED99E3 "单击放大")
 
 ## 自助分析
 
@@ -46,15 +46,15 @@
 
 输入三天内的有效requestId及正确的openId，点击"查询"按钮即可看到查询结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JpDR9nlCSsq8ofwer5C95g/zh-cn_image_0000002539941981.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=496BAC0538A252BF197E93D17F29FC66AF239D0C342AF0C28736096CA8966E88 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/ouY93vbRR7yF457qzBV85Q/zh-cn_image_0000002539941981.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF527AF3324823B58111289A9EFFD5FEC928DC9AF084F1CFC4D6FD01280F0328 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4JVfYWRPS7Ov4Yok10E3BA/zh-cn_image_0000002402866209.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3748FB8D211E85F50F7136F427FD69486958042EE764B0EE983EF7523E23BDCC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dZKa2QKpS76OUDSSBI9LNw/zh-cn_image_0000002402866209.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=5670F07EDA6B7195F4B49E4AB4103EDFC6790A2D77FE85091158A8B839FAC753 "单击放大")
 
 ### 模板订阅状态轨迹
 
 输入成功选用的模板ID和正确的openId，点击"查询"，即可看到指定模板在对应用户多个设备上的订阅状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/q3BDbHOsQj6OghepmLU5tw/zh-cn_image_0000002539822181.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6B3D9630736958841EC93C08065C6E84121DFE923680A9CA9EA418487EF39CB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/njlmZQ-8QZ6P-AxcPZcppQ/zh-cn_image_0000002539822181.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=520482D033DDFBA5C50CD638B457EB29CB75166C5BEF30228A63B2D26CE3CEC8 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/9Jo-G0_FQdSngiAXdGRydA/zh-cn_image_0000002402866221.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACBD224B80A6AFF12FD631CB37F1718036BA56A840C036EDDC007CBDE353E3B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/3fCaBZOARnGbui0GirK3hg/zh-cn_image_0000002402866221.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=3796685FAB21F792682535E33331246A179B82FCA5CC0E3127C8110479F31D9C)
 

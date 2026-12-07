@@ -40,7 +40,7 @@
 
      来源场景下拉框，可查看数据明细。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wYgi1k-rRPue7wqkzN71qw/zh-cn_image_0000002719090288.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF86975A972F3E56EE91F0B83D866D4DC0014F8CF4A7F67A555692DE654684E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wYgi1k-rRPue7wqkzN71qw/zh-cn_image_0000002719090288.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C5CCD1AE7F709BE5738205C00F547885C8C4DC25CB0040B1ED8EFF4146A621)
 
 ## 页面分析
 
@@ -59,7 +59,7 @@
 
      点击指标下拉框，可选：实时页面打开人数、实时页面打开设备数、实时页面打开次数。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/8JhRp2ZoSoKvQTjsIKNdkA/zh-cn_image_0000002718930370.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=764E1E772C253E116CD719490604402BECB19FD38CFA280FBF6802856D502410)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/8JhRp2ZoSoKvQTjsIKNdkA/zh-cn_image_0000002718930370.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=848C436DC672D54B43A3028F0B4785729C7855B2147F9C165DE1CCBE8046018E)
    * **页面访问数据**
 
      看板顶部从左到右依次为：页面访问次数、页面访问人数、页面访问设备数、退出页面次数、页面退出率、人均访问深度、次均访问深度、页面次均停留时长。
@@ -84,7 +84,7 @@
 
      页面名称文本框内，手动输入，可检索页面访问明细。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/k7oky7WoSi6r92pdozw1hQ/zh-cn_image_0000002748530191.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C564A6E9526E26F970D1AD52A1F66E842FA3C07E34284DB98807B35EE847497)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/k7oky7WoSi6r92pdozw1hQ/zh-cn_image_0000002748530191.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14F60FFC72325E0E337E35B873434435CF1FDC13B35EDB9490F75A76EA0E0EC)
 
 ## 华为支付
 
@@ -105,5 +105,5 @@
 
    点击指标下拉框，可选：交易金额、交易笔数、交易人数，可按日、周、月进行统计。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/in71EDTrQ4GR4sQPPSXBGg/zh-cn_image_0000002748610267.png?HW-CC-KV=V1&HW-CC-Date=20261201T032830Z&HW-CC-Expire=31536000000&HW-CC-Sign=88E291E544A8648588227C8100291980B95D0EEDBACB74E6DB59816315F4F190)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/in71EDTrQ4GR4sQPPSXBGg/zh-cn_image_0000002748610267.png?HW-CC-KV=V1&HW-CC-Date=20261207T034630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC069CE2139FEB276F407875507C2EA95188C9EE2723419509B31BE3A354DC56)
 

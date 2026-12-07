@@ -15,7 +15,7 @@
 
 通过[HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/har-package)实现代码复用。在元服务工程中通过HAR实现需要复用的功能模块，应用工程通过依赖元服务提供的HAR复用元服务的代码，具体方案设计请参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/19V6Y18nQEaixNHzfeQ9og/zh-cn_image_0000002152728180.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=E74E6925722E281016F951EA5E118CEF28BD99776C73CEE7436847DA92AB01FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/waMf3DyaRni4TxzNBUfJnA/zh-cn_image_0000002152728180.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E4F09993266A1ED777ED5C639A0B5822D1F438E50A1B8176BADDF15B7C2F862 "单击放大")
 
 ### 元服务分包
 
@@ -25,12 +25,12 @@
 
   在元服务工程中通过集成态HSP实现可复用的功能模块，应用工程通过依赖集成态HSP复用元服务的代码，具体方案设计请参考下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OTTd1v4pSm-LhBzTvu6zIg/zh-cn_image_0000002188087305.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B052BDB1DC729AA7C30CF33CB157E14F1C6188040D00D79F6BAB02F3676A30 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/muoeLpz1SJOWdquXeXfciQ/zh-cn_image_0000002188087305.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABAA1784C93B927D6A8BCD2BCD062037989A2BE543DC750007A84A4E06840187 "单击放大")
 * **方案2：通过[HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/har-package)实现代码复用。**
 
   在元服务工程中通过HAR实现可复用的功能模块，应用工程通过依赖元服务提供的HAR复用元服务的代码，具体方案设计请参考下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/5pwty_ytRimu3Q1yET4Arw/zh-cn_image_0000002152728176.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A137A6E345EB6E6193B82A642ABCCAF03D644EB809424EA70031D4FCFD5AB5F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/gNfZALi6Qpy5QvmzwnFGsg/zh-cn_image_0000002152728176.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA94DA2661502A23F1F502153BC8160FFA78876B8E4CB80659AD7C16125D0322 "单击放大")
 
 ## 单团队开发场景
 
@@ -47,7 +47,7 @@
 
 通过[HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/har-package)实现代码复用。在工程中通过HAR实现需要复用的功能模块，应用和元服务依赖相同的HAR模块实现代码复用，具体方案设计请参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zYp-znaoTy6DYlins6U5Mw/zh-cn_image_0000002152728172.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=346698C953315D30B7F1E088034D28BCEACF36DC09F53703419CFC1EFF78A957 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/KeXAy5WKQFWaCeFk1qDGYw/zh-cn_image_0000002152728172.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F623DC7A070EC9E874B404E14CD9B8AF1C4120FC495FED8A52DA9D6CF186C2D "单击放大")
 
 ### 元服务分包
 
@@ -57,10 +57,10 @@
 
   在工程中通过HSP实现可复用的功能模块，应用和元服务通过依赖相同的HSP实现代码复用，具体方案设计请参考下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_dt6xy_CSvan66k6bjj3QQ/zh-cn_image_0000002188087297.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=93E77AAFFF227216C20A99700D632F548E3875FEEE4BAF3E94B7D0B9F05AC364 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0OeekdYnRaKT9jzbDfKf7A/zh-cn_image_0000002188087297.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EBEF8241645C3D0A841E03BEB3B066F0299120D4D17363669BC99C801379E99 "单击放大")
 * **方案2：通过[HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/har-package)实现代码复用。**
 
   在工程中通过HAR实现可复用的功能模块，应用和元服务通过依赖相同的HAR实现代码复用，具体方案设计请参考下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ut1e-T_XSD2x7yrZW7HftA/zh-cn_image_0000002188087301.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=69E76F1250C775C6FD59F9783771F2402E2B4A5A1C7BB1F7A5C22EC68D4D49E1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/lbWTPhT6QjaoY4Sw8HLhPw/zh-cn_image_0000002188087301.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=33144CC5A019ABADA9493906D9E7937F22AA0C1D601764FA085FFE13493BC01F "单击放大")
 

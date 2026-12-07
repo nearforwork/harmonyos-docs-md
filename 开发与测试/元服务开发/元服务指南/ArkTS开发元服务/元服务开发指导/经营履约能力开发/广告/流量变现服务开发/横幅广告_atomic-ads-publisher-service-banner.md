@@ -4,13 +4,13 @@
 
 横幅广告又名Banner广告，是在应用程序顶部、中部或底部占据一个位置的矩形图片，广告内容每隔一段时间会自动刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/-FD4-LeIS3mZl5_c9aynqA/zh-cn_image_0000002796898420.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=5314235FDC32FB1B990DEA37D32EF9DA3DAC0D4E73D5E370F3FF8DEE3F6EA38D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/AP9K5gz6TDiYtcIAZskYUg/zh-cn_image_0000002829710311.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=65E9D07B1379DB528113D942394BDD3A66F091834B5243303343D5BFF2609FE6)
 
 ## 约束与限制
 
 支持Phone、Tablet、PC/2in1设备。
 
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择"设置> 应用和元服务 > 更多应用"查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择"设置 > 应用和元服务 > 更多应用"查看。
 
 ## 接口说明
 

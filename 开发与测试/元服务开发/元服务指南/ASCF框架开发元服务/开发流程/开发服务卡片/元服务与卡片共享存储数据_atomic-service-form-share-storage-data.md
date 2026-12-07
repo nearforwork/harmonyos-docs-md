@@ -6,7 +6,7 @@
 
 当卡片需要从元服务获取信息，或元服务需要响应卡片的操作时，可以采用共享存储数据的方式实现。例如，在打车场景中，用户可以在卡片上执行拨打电话的操作，此时卡片侧显示的司机手机号就是从元服务中获取的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/NhrMinQnRCCQ6netFu6mHA/zh-cn_image_0000002825599501.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=83CC0B42DDE90BB3440E0FE234F27A0E32AEB30015058A715E411BE27796A94E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/HIaHIMmdRBG4W7AKfhx0yQ/zh-cn_image_0000002829237027.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3D919081A47C49801FCE4F62428E82D614369F8FB583FD4602265D5A57779D)
 
 ## 开发流程
 
@@ -14,7 +14,7 @@
 
 **元服务与卡片共享存储数据流程示意图**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/vEbFERpUQWe0htcBZKOoSg/zh-cn_image_0000002825519535.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA891D6734E2392EBE44895606846D10B539125A6E85973100CF1CE7F47E395 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/5W-kNhDnT_KlPJAzcIHqLA/zh-cn_image_0000002829117093.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E1757803A963790390E983DB2EFA8ACFF26DF68550EDAE0F59809E9F0D17A5F "单击放大")
 > 注意
 >
 > * 元服务更新的数据，卡片需等待5秒以上才能获取到最新值。

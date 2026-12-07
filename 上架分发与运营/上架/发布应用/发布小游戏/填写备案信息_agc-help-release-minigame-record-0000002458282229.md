@@ -10,7 +10,7 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"备案信息"区域，根据备案信息如实填写。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/1FxfXy0GSoKM4hC2i87aTQ/zh-cn_image_0000002718930260.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAB493EC85479291094C5BF946145E61B090D9F0023097868C70432E9FBFE70C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/1FxfXy0GSoKM4hC2i87aTQ/zh-cn_image_0000002718930260.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D65AD69CE800D12B5214A402A105513FEABCDD0544528DE978187BE2F66383FD)
 
 建议提交版本审核前点击"校验证件号"，HarmonyOS 开发者中心平台将根据填写的证件号进行备案信息核验。若"主办单位证件号"或备案的小游戏包名、小游戏名称、主办单位名称有误，均可能导致验证不通过。
 

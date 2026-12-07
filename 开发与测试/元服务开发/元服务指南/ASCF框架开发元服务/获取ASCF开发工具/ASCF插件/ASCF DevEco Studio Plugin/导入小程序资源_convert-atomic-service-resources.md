@@ -4,14 +4,14 @@
 
 1. 在DevEco Studio顶部菜单栏中选择"**Tools** > **ASCF Devtools** > **ASCF Converter**"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/VE4erkbRSEW0U6jOAKGV7w/zh-cn_image_0000002797159468.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=207BC612F03002056C2D8E6322C4E458E3B109DE2C01A7B95289CA0A6B740253)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/-LWFFlMCSK6jx9rt8gR5Pw/zh-cn_image_0000002800717088.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5F51A159BB4B7581696838B22F3BD356668CFAEBFDB19D1A9120DB9BEA8DE85)
 2. 选择元服务源码目录和输出目录。
 
    > 注意
    >
    > 在转换之前，请确保ascf目录为空，避免覆盖已有的代码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/LWQm5x-jTAKvxj8uRSMvJg/zh-cn_image_0000002796999528.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2BB843705ED65C8D071192D7236EC05E217A0DBFB71896EA76BC66BE79B6D9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/DuyPhlHASJ-vYYGn2Lc3bg/zh-cn_image_0000002800557152.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF9B6DF3F59052963D1F131C15B33A835AA8831E340E4D89AB77E335D0B037CA "单击放大")
 3. 配置高级设置。
 
    可以通过填写对应参数控制转换器行为。当前支持以下参数：

@@ -26,23 +26,23 @@
 
 1. 检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/atomic-guides/account-atomic-client-id)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/3UtB-XyCTwek9ssx8P6XVQ/zh-cn_image_0000002825418375.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=46606B8AC6D219CC714256272FAE305D11F7C60965248E0AF69318998D9A6CE7)
-2. 检查AppGallery Connect上是否正确配置元服务的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gzpJVnkSQYyo4qqXGlHatQ/zh-cn_image_0000002829750247.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECDFBDA025D8A239ED03C3A422D53CC9A86CCFCCD232EEF2A9AE73CABEB29DA4)
+2. 检查HarmonyOS 开发者中心上是否正确配置元服务的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/aakCfUnARD6FObeWaaDpRQ/zh-cn_image_0000002825418363.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2562CF716112F7E6055B9BFCC7823603FF133D36E3C4EF3E4B1EC1F60A187B97)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5HBXF2AeTlScOFQhVPpWIQ/zh-cn_image_0000002829750235.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4190AE0E179BB3F58533BF45BD9A13745ADE9306642139A22746488E1413CEC)
 3. 证书更换后，重新配置更换后的证书指纹。
 
-4. 配置公钥指纹10分钟后，您可通过修改元服务工程 > app.json5中的versionCode触发公钥指纹生效。具体修改方法见下图所示。
+4. 配置公钥指纹10分钟后，您可通过修改元服务工程app.json5中的versionCode触发公钥指纹生效。具体修改方法见下图所示。
 
-5. 调试证书切换为发布证书或发布证书切换为调试证书，需要升级元服务的版本号（修改元服务工程 > app.json5中的versionCode），具体修改方法见下图所示。
+5. 调试证书切换为发布证书或发布证书切换为调试证书，需要升级元服务的版本号（修改元服务工程app.json5中的versionCode），具体修改方法见下图所示。
 
    **图1** 修改前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/prvSmMpxRzmqzzpESrjMQQ/zh-cn_image_0000002825418361.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=46863797111C7F3E37F3187316AB320AC099D45C3F4F34E3253C85AACA7305A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/YyFGqajMQjKYXSWF3_Bekg/zh-cn_image_0000002829710293.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C157F52B0DA148835BA06C4301DAD2C2503E97881257DEEE71AAB4C317435673)
 
    **图2** 修改后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/YWs1kPOpQE2cOXLhgKZhoQ/zh-cn_image_0000002825338339.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D6D93A91A824A4370C36691D0F5E424CA2972F4B7FBCD83DF870AAA51ECFA05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/cpi4xv7aTxGgehBpdgcq-g/zh-cn_image_0000002829750233.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E6F21F370D042133B9E756AFC7E4DC6B7F8DCCD059D158790E21D21C2923617)
 6. 元服务运行的HarmonyOS系统版本为HarmonyOS 6.0.0(20)以下时，请使用手动签名方式配置签名。详情请参考[配置签名和指纹](https://developer.huawei.com/consumer/cn/doc/atomic-guides/account-atomic-sign-fingerprints)章节。
 
 7. 模拟器中请使用调试证书签名包调用接口。
@@ -63,15 +63,15 @@
 
 1. 申请对应权限，请见[申请账号权限](https://developer.huawei.com/consumer/cn/doc/atomic-guides/account-guide-atomic-permissions)章节。
 
-2. 权限申请通过后，您可通过修改元服务工程 > app.json5中的versionCode触发权限生效。
+2. 权限申请通过后，您可通过修改元服务工程app.json5中的versionCode触发权限生效。
 
    **图3** 修改前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/1ywlgxYuQmWlN7BEcq3qgQ/zh-cn_image_0000002825418361.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A4D9C7441EF8F3C9F32474FBC761B6A03A09C16A37A0704187BA4EE8F113E96)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/UrHSjXdLTBiCDGhdh1IvMg/zh-cn_image_0000002829710293.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB082894CD138FC8C8DCFF7CCADFA52563531864EDDDB27E580BA7BA21EC2DD2)
 
    **图4** 修改后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/vktq1EOhQSKWmFFU94NiCA/zh-cn_image_0000002825338339.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FBF4EF1711A115AAE18B268A55E2FF70965A6700AC12523ACCFA5F9D1B3315F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hDtCObbPSJymRukKoCsQlQ/zh-cn_image_0000002829750233.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBEBCD0915E6351BFA9F568D497A035B9F9FF4F7F2179ACCE654EC8CA6B62EEB)
 
 ## 401 应用未申请scopes或permissions权限的可能原因和解决方法
 
@@ -168,7 +168,7 @@ Access Token和Refresh Token的长度与其中编码的信息有关，目前来�
 
 如果元服务处于前台（用户正在浏览内容或播放音视频等场景），可以在监听到状态变化后回到元服务的主页，并将主页内容刷新为当前模式下的适龄内容。如果未及时刷新，可能存在未成年用户浏览到非适龄内容绕过管控，或成年用户仍浏览未成年人模式下的内容，无法关闭未成年人模式的情况。刷新后的未成年人模式主页可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/PtSQwwMrS8avOSA2Ice1Qw/zh-cn_image_0000002797058352.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=97BC3FEEB203FA0026CBE1DDE851C70CBB78AC88B01EE980ADE437E3A6013C43 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/l9tpOEJVR66-1WsK4oZU8A/zh-cn_image_0000002801150446.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=33DA914B133B24E27B8A9218D28FDF7E6A663892BE169ED3E3C935CC41C060EC "单击放大")
 
 ## 不同开发者的元服务之间如何实现用户数据互通
 

@@ -2,7 +2,7 @@
 
 下面通过单团队、元服务分包和应用支持按需加载开发场景详细介绍一下开发态代码复用的开发流程：
 
-1. 创建应用工程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/HOUWeU1bQzK_DL3j8eEPwQ/zh-cn_image_0000002152570144.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD0BBB4898877002838BC9D0FD159D282D1D238C557CFB9B783FA7188C4D270 "点击放大")
+1. 创建应用工程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/OXVI_Z0XSqW60i_if24CpQ/zh-cn_image_0000002152570144.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D84738098E1DD295A4FC6495C27694255F97B4CC1B87617EAB63FF61DE9CB8F "单击放大")
 
 
 2. 在工程根目录的build-profile.json5文件中新增一个元服务的product。
@@ -22,7 +22,7 @@
    > 需要将元服务product的bundleName替换成开发者自己在HarmonyOS 开发者中心申请的元服务的bundleName。
 
 
-3. 创建元服务product的签名文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/WQZqqGswSwawBYqS-ZE_mw/zh-cn_image_0000002152570148.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BF53A14CABDA1D240E63ECE4DF6BF3D98839B3B8B366456DCF71E6ADF8964CC "点击放大")
+3. 创建元服务product的签名文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7tq5iel5RSWKY0cxIa2LGw/zh-cn_image_0000002152570148.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C03FB6120B6C8E34051348CC44D90A65E401DEA0C8A950DD312961F689B34DA2 "单击放大")
 
 
 4. 配置元服务product的签名文件。
@@ -40,7 +40,7 @@
    ```
 
 
-5. 在工程的AppScope目录右键新建元服务product的资源目录resourceAtomicServiceHsp，以及新增元服务product的label和icon对应的资源文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/q39sQoCFTlieBkZc1CHDgQ/zh-cn_image_0000002152570152.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE267C9951EB4F0308F0E543C313C2335C6C67973CA8831FF9864D1C3DC5D15 "点击放大")
+5. 在工程的AppScope目录右键新建元服务product的资源目录resourceAtomicServiceHsp，以及新增元服务product的label和icon对应的资源文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/IyHCVMycTyOuWXDZrvwDYw/zh-cn_image_0000002152570152.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EB818BA8C86F07E7D4295722E8082862345761673077B1DC4A66559C0D848AF "单击放大")
 
 
 6. 在工程根目录的build-profile.json5文件中配置元服务product产物的资源目录、label、icon和version。
@@ -66,7 +66,7 @@
    ```
 
 
-7. 切换当前工程选择的product为元服务的product ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/z4_mteDkRC23BJ3SNFOFsA/zh-cn_image_0000002188008989.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=E267FC5363CAB50EE08A7A4BE68DCB4DB45FC08B4B68CAAB470F6BAF28EDDBC5 "点击放大")
+7. 切换当前工程选择的product为元服务的product ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/wGMfQLmdQOSUMpnpIoNTWg/zh-cn_image_0000002188008989.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=E80FB20DD602397DFF512D6D43F5F7EACB0C4A3CFC6B41E25D9F60AAD9025160 "单击放大")
 
 
 8. 创建元服务的相关模块。 atomicServiceHsp模块：entry类型模块，作为元服务的入口，模块包含UIAbility。
@@ -75,7 +75,7 @@
 
    subPkgHsp模块：shared类型模块，承载元服务分包页面（元服务二级页面），并可以作为共享模块被应用复用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ZTs0AmIsSsKaC-JW7c71Rg/zh-cn_image_0000002188008993.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=79768807839880202D9A401846E62D51D85552F29F13B21DBCFFC404A667789F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/HkfZ0uWFSCKQeR7XOJ7w7Q/zh-cn_image_0000002188008993.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D41ED1307CFDF27C0475BCF7707F8FACF6239BF3769658E7A73A3649172EA22 "单击放大")
 
 
 9. 实现元服务的所有页面。 在atomicServiceHsp模块中实现空页面：
@@ -218,7 +218,7 @@
    ```
 
 
-10. 配置元服务分包依赖关系和预加载关系，并实现跨模块页面路由。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/gxWKvWijQh-HI03lUjjJEw/zh-cn_image_0000002188008985.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=425B6CC21DF300B7624C5B1AABEED90381778BE948A82E80CCFEE1F94EB4EB8E "点击放大")
+10. 配置元服务分包依赖关系和预加载关系，并实现跨模块页面路由。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/m3LeGf9aQgusx0gh0mjNVg/zh-cn_image_0000002188008985.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E56C00C3604B9B86CFC6D320BB1DF147831EE701E26D1FBE63D5778A38920B "单击放大")
 
     > 说明
     > * atomicServiceHsp模块是首页空页面，首页的加载依赖hsp模块，所以需要在atomicServiceHsp模块的oh-package.json5页面中配置dependencies依赖关系，在分发阶段atomicServiceHsp模块构建的hap包和依赖的hsp模块构建的hsp包会同时下载安装。

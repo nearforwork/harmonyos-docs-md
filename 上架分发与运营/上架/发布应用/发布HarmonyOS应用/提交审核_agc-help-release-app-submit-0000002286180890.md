@@ -11,15 +11,15 @@
    * 如需修改，点击"确认"前往应用信息页面[修改支持设备](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-devicetype-0000002271592112)。
    * 如不需要修改，点击"忽略"即可，不会影响应用的审核。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/u3KHPQd_Q3GGj22aPiGC1A/zh-cn_image_0000002718929142.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=33CD67A42179C85D7259114C8175D4F634E632BF68EE321B4FBF3832F46E0440)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/u3KHPQd_Q3GGj22aPiGC1A/zh-cn_image_0000002718929142.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC58B9B17CD199528B735B093ADBE243816AE73D357B3836880EC0445709373E)
 
 6. 提交成功后，可前往"应用上架 > 版本信息"下待发布的版本界面查看审核状态。
-   * 未通过审核：在"版本信息"栏查看审核结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/NaofuStXQmeHKCGEM4xVoA/zh-cn_image_0000002719089066.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB9780651D6E9E4165D9B4188F32A28AEB202EB67163E29E5F77ED475A8E5562)
+   * 未通过审核：在"版本信息"栏查看审核结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/NaofuStXQmeHKCGEM4xVoA/zh-cn_image_0000002719089066.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=412F1B434FF15C43BF7D1B7BA0FC0487BFF4B2FA47DF99E961AEC3F96C9AF6D5)
 
      若审核报告中的问题点涉及日志，可点击右上角"日志下载"，下载日志来帮助定位问题。
 
      若仍有疑问，可点击右上角"联系我们"，选择与华为客服在线互动，或通过邮箱反馈疑问。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Uh_VkMshQ8K_6VtUpKI4XA/zh-cn_image_0000002735938488.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACA1C0E7ECC33E4A5DBF785234005A321E22D9EEC7E08B29B11FD58DC16AD627)
-   * 通过审核，但仍存在需要优化或修复的问题：在"审核意见"栏查看审核结果。点击"审核报告"，可查看详细内容并根据报告内容修复问题。为不影响版本后续正常发布，请在下个版本修复问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/b4ZnllU1Q2KJ0V73s4idvw/zh-cn_image_0000002718929148.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A0306752DF40D65FB4CBA497E73971F57268281F85F0F8B4DBAE27C1D77AE7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Uh_VkMshQ8K_6VtUpKI4XA/zh-cn_image_0000002735938488.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD00F5E73050470530DB2323FF2082D353FD063E60E6C150B7B8B99B62C25F28)
+   * 通过审核，但仍存在需要优化或修复的问题：在"审核意见"栏查看审核结果。点击"审核报告"，可查看详细内容并根据报告内容修复问题。为不影响版本后续正常发布，请在下个版本修复问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/b4ZnllU1Q2KJ0V73s4idvw/zh-cn_image_0000002718929148.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=90095A11BEB04ABBC26E94A5C91262BB3C0C1074F3EC7C920675B0EB4DCD2FA2)
 

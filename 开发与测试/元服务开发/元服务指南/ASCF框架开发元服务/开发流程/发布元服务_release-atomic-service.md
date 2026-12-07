@@ -27,7 +27,7 @@
 >
 > 调试和发布证书不能混用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/PyysMKZZRdil9320nQE1cQ/zh-cn_image_0000002825599519.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=1808B0D7102BB07CD8CD3420270C0A32CB1EF3231BF71C29E38344D2E5F761D7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Wr4cjBg2Rt2tdP3x4ogXyw/zh-cn_image_0000002829237045.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=5593BCD0923301A6C5990DD071D1534E6011D4C5CD3E162F4908E897749FA0FA "单击放大")
 
 ## 如何修改元服务默认标题、图标、启动图等信息
 
@@ -50,10 +50,10 @@
 
 1. 点击工具链设置按钮，设置"Build Mode"为"release"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jxpuOGIRTIat39ZgPQLNIQ/zh-cn_image_0000002825519553.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=C121E26A25B9D96980512051D0D7AFD0747E6D5552BA5F3D7C3E8B5E38C239DB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ajrI0pFxQUKgb1oU7HhZzA/zh-cn_image_0000002829117111.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D7FD0F549F00E8652164179DD2037E254DFD74F389F300C26B3BA31FC1EA81 "单击放大")
 2. 选择Build>Build Hap(s)/APP(s)>Build APP(s)，构建发布包。构建后结果位于build目录下，参考[发布应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app)指导完成发布。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/KvAa3VqyTcmsh4V3wlQmYA/zh-cn_image_0000002797159554.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3A4CEF81CA26AB5C851FB47157F560C029A578CD8D5DC9E844627AD4FA783F9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/bq6LsK8ZRi-8KjnWCTEMSg/zh-cn_image_0000002800717174.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=783DB17F3F9B5A921E206437D3818CA86DCA10C9AD16092AD9F5963C75597B6B "单击放大")
 
 ### 使用ASCF工具链命令行编译构建发布包
 
@@ -75,10 +75,10 @@ ascf build assembleApp
    >
    > 包可能被压缩，请以最终打包的包大小，或是上传时的包大小校验结果为准。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bJagbgg2SBuWI6igA9X6IA/zh-cn_image_0000002796999614.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=001D15709D7217220AEC148949710016F49A86DCD0F766792B1C52D824AAD2DF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/SUtTfERZRxyEhFZXx-ztyQ/zh-cn_image_0000002800557240.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CBC0D6E2BBF2410B923B64466DD4BF56F3AEEB9BB0EDE1F09D84B38EFF79464 "单击放大")
 3. 点击地址打开浏览器查看报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/nAvNqg-DSYeNBIt77EvAsg/zh-cn_image_0000002825599521.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=15847F79EBA962735F3ACC89011B339F232373C1C0D66C52CC1941A30D66E41E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Y_wZt97TRu-p9FQnXyRVeQ/zh-cn_image_0000002829237047.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=8586493568C2142B22076BE802976B424F0433C1442EB153BD1E22CCC5C1186A "单击放大")
 
 ### 包大小优化建议
 

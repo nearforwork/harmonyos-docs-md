@@ -11,8 +11,8 @@
 效果图如下，真实样式请以实际效果为准：
 
 |锁屏|通知中心|横幅|负一屏|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/p9b847cfTayHUtQ18Hjq9w/zh-cn_image_0000002507491451.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=910E59B0E77343E7FBA3C82C775EE40C7AD77CD1490FC0D6C77E2343276ACD4A "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/EaF0CEobSCeWuRqhKifMKw/zh-cn_image_0000002475291940.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=13625AA09BAD121383C424223127CD8A535B955388E3A01A659C99CA8ACC550D "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/NP3SwrOvTVeJkCOnSdWqNA/zh-cn_image_0000002538192906.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA355663F961167C4FAE8E88A065E014D4A7145159EB4F335D08EDF5BA3740DE "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_n2KWxAXRnqvc7n6mXNb8w/zh-cn_image_0000002562219875.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE2D39818E11A5C6313CB5516AD74A0407B09A1A13FF035ACB786DDC82CCB476 "点击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/h8SmJBwwTEKhHylr7zVhEw/zh-cn_image_0000002507491451.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=54B72838B94B5F6E4FA29F72A973DD09B0E3632E8BB3B77702E925902AE9287A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/oAi37pmOT-ainVc5tP6jnw/zh-cn_image_0000002475291940.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=D73F3BDB56B460861BC1EC9A39FFE1138314DF18AD43C00B030A79A9C33D69BD "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/4G85DQycQPiBifl9X2BINA/zh-cn_image_0000002538192906.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD72E90636A08BA655CAD0A4F3F9A277E42C987BD114B3F0B9F80EA9961AB88F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/c4XXXe8fQKuqHEqfHqXfRA/zh-cn_image_0000002562219875.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D99FA644A9355C541754E5A1BA9842D10D7C1D679A2A13BE75B733DB34F4420 "单击放大")|
 
 ## 服务通知订阅消息分类
 
@@ -26,7 +26,7 @@
 
 用户订阅界面示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Qxg8lDxUSbajD9ALXd1sEg/zh-cn_image_0000002507372629.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA6D60CDEBCAC82ED18E7840D96196CAB890B6B25AEA901360AB4DD6DD5C9D0F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/9dKh5EqlQdKYiROq1CrkhA/zh-cn_image_0000002507372629.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=857B7011DBB1CCBAF9E735604DA46A85A1EF545259EE6BC777103D0936899DF0 "单击放大")
 
 ### 长期订阅消息
 
@@ -40,7 +40,7 @@
 
 用户订阅界面示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/5R3P9ZQ-TRm7tkwIIPcE4A/zh-cn_image_0000002507492703.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62ECCDDFFBFEDCE545CE9AB5092C3D69E1A23E6C33D12A24E8A61295D8BC796 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/KXueBo9mSA-SAOLXS3kWyg/zh-cn_image_0000002507492703.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=66F08B095ABDAF31EDC8F3BB7D60BFA2CEA49E51834B15B7F9A96FD73E8E10D6 "单击放大")
 
 ## 开通服务通知
 
@@ -51,30 +51,30 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/home/)网站，选择"应用管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/MrvZv491RFqNGNrXGUU6dg/zh-cn_image_0000002772638595.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=463AB84B0BFCC058F1886D0F83699E0496C1D7CEF3C0E42AF6BDA5CA7AB12606 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/X9XttVZFTfmZsIFw8NLR0w/zh-cn_image_0000002772638595.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=067B71DFE6BD52EA18EC169EC293BDDD4FAE3114A3EAACB19F930229AF71E203 "单击放大")
 
 2. 选择需要推送订阅消息的元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/cP1CSE5iQAWG0OQFLaUk8Q/zh-cn_image_0000002742959416.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6462B283A8FFCA5FB0DEA3B4EDE599710C60E522589925749415934FDC8F402B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Dj4HCXRFRJ2upqjohzNU0g/zh-cn_image_0000002742959416.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F7D6D77C3E433F2981F7604D0D2D5D018503A3C3155AA408F4044BA3015C9C "单击放大")
 
 3. 点击元服务后，选择左侧导航栏的"服务分发增长 -> 服务通知"，进入服务通知页面点击开通，即可开通服务通知。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/0IPIOXjnSP6fMHRjI45ZZw/zh-cn_image_0000002772798583.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=9932F3F69F01700324B3FC8EB2BCCCEE1EE83C7671BF5C8B537309CAAB2DDFA8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/YWhOFmL_Ttmil45MGwJkaw/zh-cn_image_0000002772798583.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE1E5B010960A80FD0038618AD16880861E3C806396C4F2D9C4273EAAA94EFA2 "单击放大")
 
 ## 选用订阅模板
 
 1. 开通服务通知后，在"我的模板"页签下点击"选用"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/oTie7XbzS_i4AZfWIhRioQ/zh-cn_image_0000002508135644.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=80CB630ED81B66E7A0F00E949853FC038D8796974AE9A056609E902405C8C94F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/B2RLhf6OTd-3dg95k0Ih6w/zh-cn_image_0000002508135644.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=EACBFE7045614F4605AEBDE1D4B4940C06C450D2104077FDCE0928DEC2BB07F6 "单击放大")
 
 2. 跳转至公共模板库后，模板库基于已通过的分类标签展示当前元服务可选用的模板，按实际需要选用消息模板，支持一次性订阅消息模板、长期订阅消息模板，点击模板右侧的"选用"后进入模板详情页。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/W0g1hsdSRIauPbj_atcsVQ/zh-cn_image_0000002508136010.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B970D99EE040DF2DDB5DCA1B79F3D69ED5E6FBEA0099E203294408B7D23DEB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/L7cAeHlAR02JBkfDaqIAFA/zh-cn_image_0000002508136010.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=248E712E237A79DB6B24B37690DFB65427F5C2999A909E97D651AE0F4C36FD4C "单击放大")
    > 说明
    >
    > 若模板库中无匹配的业务场景模板，开发者可登录AGC平台，进入"模板库"页签，翻动至模板列表尾页底部，点击"没找到合适模板？"提交新模板申请。
 
-3. 模板详情包括模板的基本信息与消息详情，其中消息详情项可按实际需要配置参数，配置后的消息卡片样式将实时展示在页面右侧，配置完成后点击"提交"。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/kRZwKV1WTn-2W4ZX5S3w6g/zh-cn_image_0000002816045403.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=9677B48C67619648C952CFEB0A695EF4A3FF5E9B539CCFE313913B870286F2D7 "点击放大")
+3. 模板详情包括模板的基本信息与消息详情，其中消息详情项可按实际需要配置参数，配置后的消息卡片样式将实时展示在页面右侧，配置完成后点击"提交"。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/wewU-Ey6SrmY08Pev11xWQ/zh-cn_image_0000002816045403.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=2692DBF408BB0D8625D5AEA39A6B766824D0336B84FE196CE660C1024862A4FE "单击放大")
 
    * 基本信息：包括模板标题、模板描述等基本信息。
      * 模板ID：订阅消息对应的模板ID。
@@ -95,15 +95,15 @@
 
 4. 提交申请后回到服务通知页面，点击"我的申请"可查看审批进度。通常领用模板的审核时间为3-7个工作日，待当前状态为"已审批"时，此模板即为可用状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/UQE8CznDTKiCfpMeLzZ2LQ/zh-cn_image_0000002508137020.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F2057731D5D71D634AD0F4A08E9744A16E3F9EAA14F8F97657CF36AB5CE416 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1YXTZAvuTO6ewMCLeULe1w/zh-cn_image_0000002508137020.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=A071FB3FF8DA52A36FFC6A93BD58FD8B96EC81A937AD89447B4637B7D2683424 "单击放大")
 
 5. 审批完成后，在"我的模板"页签中查看模板ID及模板详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/BE_WhCuyQFyx4d7VgKBPKA/zh-cn_image_0000002508137444.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=61D44D2AF9667C9DD81EC4CF08AB95F0805B62B4654CB7B37E5269C1EA60AA0F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/qPivJavHSberQ-F-4D6BIA/zh-cn_image_0000002508137444.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8146473594C55F5B438CD3EEE425BF196DA5CCAF984C20913D28F58068C5B5C "单击放大")
 
    "消息详情"下的"模板参数"与"模板副标题"中的花括号{{}}中（例如{{time_1}}）的值即为模板消息下发时动态设置的参数，发送元服务订阅消息时请携带对应参数，详情见[推送基于账号的订阅消息](https://developer.huawei.com/consumer/cn/doc/atomic-guides/push-as-send-sub-noti)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/I5Ssw_SPRNmaJgkGrksd1Q/zh-cn_image_0000002815739213.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95E41BFFDD3161AF1ED98365F2ECDF01BC9E69764E848BFD763C7F480CBF149 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/VmgMgu79Sku8sTCC-xwZCg/zh-cn_image_0000002815739213.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC8D12533B796267EB1E6994BE93CFC7000E3FBD320784C9A4BC9865B746F4A "单击放大")
 
 ## 删除模板与恢复模板
 
@@ -111,19 +111,19 @@
 
    进入服务通知页面，在"我的模板"页签下点击删除按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/8bgzWpl2ROuJz9A0MUiLEg/zh-cn_image_0000002508137852.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA2E2AE1EFD324AA0A336031E32285E169A0D635AA71C46677E9EEA187C22BAE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/cfAfDRyVSGCDIQNv0xqTyg/zh-cn_image_0000002508137852.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=437358EBB11E7FB8A30CE8FD38928F2717D6749211C9CEB18922DD16FF7F14CD "单击放大")
 
    确认删除影响后点击确定按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ik8h2BeNSSeZjEgoPCnjKw/zh-cn_image_0000002402866181.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F996FCA69D5623558B0BF7D2A2C6D237DA5589A8E29448FBB4248C95E37FB673)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/E247BgoiSpanUUSk2bRtxg/zh-cn_image_0000002402866181.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A56945A987AB9D785B4C430FCA7AF8176673AC3D55BE5CFA935A935B56E8AAA)
 
 2. 在"我的模板"页签点击已删除，可查看已删除模板。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/mi39fUd5Q8CltKpJGjBO5Q/zh-cn_image_0000002507978154.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9FFB850D74503136600CF95E8B1D0DBD659113402A7516F4F8FD2E75EC091F3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/IlMdwEOuT1m2FyWrAwZOmg/zh-cn_image_0000002507978154.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BCC9538CEE824320A461ED517C791A60A8247BFF191D12CAB064AFBC1315B9E "单击放大")
 
 3. 若误删除，或想恢复已删除模板，请在已删除页面点击恢复按钮，重新领用模板。确认恢复后可继续使用此模板。恢复后将直接还原领用模板时选择的参数配置，无需重新进行配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/0_yRktutSMSz1ARzz5WT2Q/zh-cn_image_0000002539938143.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=82211B75EAC37A23C7F570D3E10CE70676316B7E329B3A922604C41E06FAB58B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/o-cg1qZXS-GJqnaKpb0Obg/zh-cn_image_0000002539938143.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E9A5C19B8579ECECC63E8D85302AEB64A97C91FB199E521F8709779A0E0688 "单击放大")
 
 ## 常见问题
 

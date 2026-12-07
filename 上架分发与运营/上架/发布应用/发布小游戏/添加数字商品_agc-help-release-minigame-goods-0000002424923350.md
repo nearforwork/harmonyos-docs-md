@@ -18,5 +18,5 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"应用内商品"区域，点击"添加商品"选择待审核的商品类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5SDKVCG9SqWoV1mLloD36w/zh-cn_image_0000002748609175.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=748D8CE31EECEA6FC6889F69D833D70EFDFCB29D07D861CE327E6D75ABEC7C02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5SDKVCG9SqWoV1mLloD36w/zh-cn_image_0000002748609175.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DD4975BF3FBF109C3EBEFC1A0D4EAA178E8BA1C6779DD9EADB1D9D1A5777E34)
 

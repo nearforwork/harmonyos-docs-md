@@ -8,10 +8,10 @@
    >
    > 在自动签名的过程中，会校验APP ID和包名的合法性。如出现报错，请及时修改。访客模式无法使用自动签名功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/yBJnlmShQUW4JmsaeRwhSQ/zh-cn_image_0000002714524592.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE0BB60C88C0E813101C761F3E83DEBB8695BD1ACDA1AF4AAA62D6174A4AA5F "点击放大")
-3. 在编辑窗口右上角的工具栏，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/PH0LgTLxSHW0pjI6rK588A/zh-cn_image_0000002743963531.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED06AAA07AD199BED6712384447DA0DC63C76E3ECBEDECBB0C848478C39E7DFC)按钮运行。效果如下图所示：
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/W9HxzK6AT0SCxV0wd6wL5Q/zh-cn_image_0000002714524592.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E9062C309E84F113144AFD150325313EDBFE8AF948B27F84E1CCE30AABE2A27 "单击放大")
+3. 在编辑窗口右上角的工具栏，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/g-6sKFEmQMqsdfIstJ12Zw/zh-cn_image_0000002743963531.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED786F0D108BBD737DE30B39C68962DC133C0ACDAA5AFE973A6ECDC7CA8F1B1)按钮运行。效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/FBtj06yMSY6mSQe8eF3NnA/zh-cn_image_0000002714364632.png?HW-CC-KV=V1&HW-CC-Date=20261127T071530Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F8020EEBCE759AA11C7EE7E1F0918CF6F1461369C3EAC39E7660AA5FCD0AA8A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/6IGOl1d0TRKyCbYBkiuG-Q/zh-cn_image_0000002714364632.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7986640C4BE15EB4FC4E980C85D4FA4EA724B3AD88AC29CE93350EBE6D87BC0 "单击放大")
 4. 将元服务的卡片添加到桌面，以便访问元服务。
    * 在桌面上双指捏合，进入桌面的编辑模式。
    * 点击底部的"服务卡片"。

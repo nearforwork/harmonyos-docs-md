@@ -12,7 +12,7 @@ Push Kit通过提供系统级长连接，即使元服务进程不在也能实时
 
 推送消息指的是元服务**通过Push Kit发送的**，在华为终端设备上显示的通知消息。显示场景主要包括通知中心、锁屏、横幅、桌面图标角标与通知图标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/n66UamleRwCZdq_DY02Osg/zh-cn_image_0000002524410371.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C6B29456EA852411BD2A61D05D07922A52C764B5431FA91E222782C2B597525 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/RcYRd4PpT9aAZQCbWsoPlw/zh-cn_image_0000002524410371.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8215BF5DA93F18084A9EA0C3E204331D2EAFBDE118923F49B0AD7673FC2209 "单击放大")
 
 有关各场景的详细说明请参见[通知提示场景](https://developer.huawei.com/consumer/cn/doc/design-guides/system-features-notification-0000001793074217#section162699204401)。
 > 说明

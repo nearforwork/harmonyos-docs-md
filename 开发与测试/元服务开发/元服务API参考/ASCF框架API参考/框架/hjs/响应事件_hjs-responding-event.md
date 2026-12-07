@@ -2,7 +2,11 @@
 
 在页面上频繁交互时，为了减少逻辑层和视图层的通信次数，使用hjs函数用来直接响应页面事件。响应事件代码可以编写在hxml文件中的<hjs>标签内，也可以单独写在.hjs文件内。
 
+在页面上频繁交互时，为了减少逻辑层和视图层的通信次数，使用hjs函数用来直接响应页面事件。响应事件代码可以编写在hxml文件中的<hjs>标签内，也可以单独写在.hjs文件内。
+
 ## getComputedStyle
+
+getComputedStyle(Array<string> attrs): Object
 
 getComputedStyle(Array<string> attrs): Object
 

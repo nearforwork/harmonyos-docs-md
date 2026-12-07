@@ -7,5 +7,5 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 左上角筛选要发布的元服务。
 3. 左侧导航选择"元服务上架 > 版本信息"下待发布的版本。
-4. 进入"隐私声明"区域，选择您生成的隐私政策和用户协议。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/plbi86K-RuKXM7tzz-7AGw/zh-cn_image_0000002718929520.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=80E32B8CFAC9E68EE2EA18BBC431ED3B1C3878EF5F16EDC31B81CB2D25CA0566)
+4. 进入"隐私声明"区域，选择您生成的隐私政策和用户协议。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/plbi86K-RuKXM7tzz-7AGw/zh-cn_image_0000002718929520.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F7FCB733A18DED974EE58B876D75C74038AC747D6CDA70877EF13112D98A131)
 

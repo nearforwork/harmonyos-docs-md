@@ -1551,7 +1551,7 @@ has.getPhoneNumber({
 
 体验示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/x1Ce5KipRCWW11W0KaLEBQ/zh-cn_image_0000002825599539.png?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33A85171FA1406BC2EC1D5F8D1F0E98B255505DEC3451771DEDC506B1271E08 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/qLuIHiL9R9KXn9PXDafKTQ/zh-cn_image_0000002829237065.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F290EEE0F5FFD93CDA440B247A677BC6829ADD7A3D4F903AE3919DE5C125C496 "点击放大")
 
 ### has.getAvatarInfo
 
@@ -1599,7 +1599,7 @@ has.getAvatarInfo({
 
 体验示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/O4xHImfBRm6yja_oGJeuWw/zh-cn_image_0000002825519573.png?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E45CD56E59E730ACD7BCA5F0181242E843EE69B788B5D862D7ED9D72414C51 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/SKtklQQyR86KnZftzDUAYg/zh-cn_image_0000002829117131.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=50E47C86EBC7B78293BE6F5C9E898E2C60F7957DC9D426F1E6AFAAA52E18F4A2 "点击放大")
 
 ### has.getInvoiceTitle
 
@@ -1649,7 +1649,7 @@ has.getInvoiceTitle({
 
 体验示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/86Srx3OCRRqgGEJfi-_1hw/zh-cn_image_0000002797159574.png?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7DB3D9670046017446B97C6582D3E2514C73ECF4B85A2779DFBA4698AD5758F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/VFyAevzmQUivvbkZgHfe6w/zh-cn_image_0000002800717194.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=70D6648DE7B779958EC45E2DA13C6F76CDDB79FB81E791761C8C297D55265EA4 "点击放大")
 
 ### has.getDeliveryAddress
 
@@ -1701,7 +1701,7 @@ has.getDeliveryAddress({
 
 体验示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/c2NRs2OZRmqWBnPsNaOQ0g/zh-cn_image_0000002796999634.png?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B25B66447B06621E8EC162FC06601E63116DB48B3CEEB270D85151321AB312D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ujM60QTtSwm5PXygDDZiWQ/zh-cn_image_0000002800557260.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD66FED64610033260D8E4FC9BBB4C8E1D74E7B5503F805417B883C2BC39503 "点击放大")
 
 ### has.getServiceSubscription
 
@@ -1747,7 +1747,7 @@ has.getServiceSubscription({
 
 体验示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_LrJMu2wQtC1FDgA23aLrw/zh-cn_image_0000002825599541.png?HW-CC-KV=V1&HW-CC-Date=20261127T065630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1250A99987E98BBA0DA32CCB122594A391BED68165D60D5ADA315483ACD80C55 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/7d17bpxSRCSR2WXQWdAf7g/zh-cn_image_0000002829237067.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECA09D88DF5F99A3B7A38644D7A897E76A51068504FA136CD758F3E539620710 "点击放大")
 
 ### PurchaseData
 

@@ -20,8 +20,8 @@ BundleResourceLoader --> request -> fetch bundle resource from ascfDevServer fai
 
 1. 点击DevEco Studio底部的Log。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/v8bvQrpjQhmfRd-MxEgsow/zh-cn_image_0000002797159570.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=564F2C59896A59044B7EE30465E79349DFA9C2B19C7CFABC5D80306DE15C2E26 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/HMMzqFsCS6WEfZA2yTq4JQ/zh-cn_image_0000002800717190.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C268F167E2A84EE3D1256495C8B54272FCB6C79B2E8A5C77D576920A81FDB9 "单击放大")
 2. 在搜索栏搜索"fetch bundle resource from ascfDevServer failed, name"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/DzzfAmpdSwi165VHhtdGwQ/zh-cn_image_0000002796999630.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBFF565DCAF662B83FAD31637F29CE5512322B9DFBAB6BD0D7BE3045AB2F7921 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/SyU6-llKRkac7n4lVlX5PA/zh-cn_image_0000002800557256.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=3319AB4A61AEE1620FB617DED2B795C29219B7018E9A35ACEA6567568EDFC8CC "单击放大")
 

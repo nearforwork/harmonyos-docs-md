@@ -23,7 +23,7 @@
 >
 > 从HarmonyOS 6.0.0(20)开始，阻断式更新的接口支持在元服务中使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/dvs4zvB9SZeYg7_h6NplHA/zh-cn_image_0000002714524570.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D4024DC55F4CFA136299B3ACA9679F09BFD95DAB2A40D351F290826C971E6AA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/WbRWszUJRAuY8jUUTA3wPA/zh-cn_image_0000002714524570.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=1640C9E2BACD48660FC5A2A4F70EC61D4F4F897CFA0DA5E1EC5F4141DDD7975F "单击放大")
 
 1. 开发者通过[updateManager.on('updateChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-updatemanager#updatemanageronupdatechange)接口检查元服务是否有可用更新。
 2. 如果元服务有可用更新，应用市场将会回调通知给开发者，并尝试下载最新的元服务包体。
@@ -38,7 +38,7 @@
 > * 弹窗内容标题需要为"更新提示"。
 > * 只有用户在更新弹窗中选择确认更新，才可以进行更新操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-gFMx8SSSOuwtROBum3MCw/zh-cn_image_0000002744123481.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=001A172E6815A8B7AD7D75FA0A0C3B93B7E755053383313CE9C975486A3435FE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/CKf64TGmTRu2JcBsbM7mPA/zh-cn_image_0000002744123481.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA821FBA6134B497E1AA13294879D446F64F68A97061D0E26CA283009BF9A2E1 "单击放大")
 
 ```typescript
 import { updateManager } from '@kit.AppGalleryKit';

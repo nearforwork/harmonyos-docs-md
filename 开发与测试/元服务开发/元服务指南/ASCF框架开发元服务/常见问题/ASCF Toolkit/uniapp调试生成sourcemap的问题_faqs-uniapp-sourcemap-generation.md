@@ -15,7 +15,7 @@ CLI编译，可以增加环境变量，参考：
 
 编译产物如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/VfcV9gq6QkSm1Yg1HmOovA/zh-cn_image_0000002825519565.png?HW-CC-KV=V1&HW-CC-Date=20261127T071531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E6C6E5C571BC05304B36C07431EC16C634DB7B9435BAC4DD31283806096B9D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/e3Am6GxqRZi3-uJR2gnUCw/zh-cn_image_0000002829117123.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB1BD77F7F085D8CA4057A3BB3BDC01207BC839DEC3046ABC567551A64FA7EB4 "单击放大")
 
 HBuildX编译运行，建议更新最新的IDE版本。
 

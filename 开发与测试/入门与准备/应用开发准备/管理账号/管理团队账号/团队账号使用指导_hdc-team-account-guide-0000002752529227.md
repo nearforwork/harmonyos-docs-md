@@ -12,7 +12,7 @@
    >
    > 一个团队中，团队成员的上限为200个。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/k4sN0t2URa-in4TbDp7djw/zh-cn_image_0000002775167723.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=412A8DB67423B3311EB75F84371525B7DDBA0CE5705EA2B69785C4048D0FB5C9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/k4sN0t2URa-in4TbDp7djw/zh-cn_image_0000002775167723.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9D0A57F4382F7C921CC62FE8814D4A2F8A79E06D817A8B40E5B440E8D3D602)
 2. 填写成员信息：按照页面提示选择账号类型，填写成员的账号及邮箱地址，设置成员账号有效期。确保邮件地址真实有效，成员才能收到邀请邮件并激活。被邀请的团队成员需在由邀请人发出的最新一封的邀请邮件中所提示的时效内激活账号，若超过最新一封邀请邮件内的激活期限则需要再次邀请。 填写需要邀请的团队成员信息包含：
 
    * 在团队内显示的成员名称；
@@ -25,7 +25,7 @@
    >
    > 此处账号持有者为成员账号配置的"昵称"与"联系邮箱"在团队成员成功加入本团队后，团队成员可自行修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/-ddRj2WVStqMxjKpPn_Fxg/zh-cn_image_0000002735448760.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=408EB03FD65EFC0A047B8EF5079B9AC60998EBB079379D7091F2E886B631F81C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/-ddRj2WVStqMxjKpPn_Fxg/zh-cn_image_0000002735448760.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC84B5CB6BD277E4BA9CBBE40F7994462CF15F24104EB173040D56398BB5C26)
 3. 设置成员基础权限：选择被邀请成员在本团队内的角色，角色下方则包含其角色在该业务内的相应权限。若设置为"系统管理"中的"超级管理员"角色则其将自动拥有除法务相关角色以外的所有角色。具体角色与权限请[点击查看](https://developer.huawei.com/consumer/cn/doc/app/agc-help-manageaccount-0000002306610129)。同时，此处可以为团队成员设置相应的应用访问权限，部分角色拥有所有应用权限且无法修改，其余角色均可在下拉框中选择该账号查看应用的维度。 说明
    >
    > 不可修改"应用"范围的权限和角色有：
@@ -34,12 +34,12 @@
    > * 生态市场
    > * 鲸鸿动能流量变现服务：管理员
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ZGb9goQKR6qvCHL647tIsA/zh-cn_image_0000002735288882.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=568A42E4A07922F9E35BD7B4B1A9CB1A5A060278EA53AF30D01750170AD049FE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ZGb9goQKR6qvCHL647tIsA/zh-cn_image_0000002735288882.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B7EA9274BA3B4B5295BD0399E4A2D530095C0D02107A6C110207D9E6819DF0)
 4. 设置成员其他资源权限：系统管理的"超级管理员"和"管理员"角色，默认拥有所有证书与Profile权限，且不可取消勾选。"APP管理员"或"开发"角色，默认拥有除"访问云管理证书"权限之外的4类权限，可根据需要调整系统预置的权限。"运营"、"客服"、"财务"和"法务"角色不具备所有证书与Profile权限。 说明
    > * 选择"系统管理"下权限，才会触发"其他资源"相关权限的选择。
    > * 只有为成员分配了证书与Profile权限，成员账号才能访问"ID、证书和Profile > 证书"和"ID、证书和Profile > 证书 > Profile"菜单，以申请证书和Profile。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/m8RvMAKJSwe8VZ6VFzBQ3w/zh-cn_image_0000002758485413.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE3B84E5AEF27FFB5947A59CC7DB92DBF32CA114F81F47E77F5D01C64761F6B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/m8RvMAKJSwe8VZ6VFzBQ3w/zh-cn_image_0000002758485413.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFAEC437FC77989435135CA346BCA044DEA2F58292AD01E1A2C8954AAF2B3379)
 
    不同角色对证书与Profile支持的操作见下表：
 
@@ -62,14 +62,14 @@
    > * 只有勾选"系统管理"下权限时，才会触发"项目"的选择；
    > * 选择项目时，会默认填充该项目下的应用，选择应用时，也会关联其所在项目，您可以选择手动增删项目或应用，以管控成员账号的权限；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EUT0vcVEQJyEvoXKk4mUKw/zh-cn_image_0000002728965744.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3BAECB6E9DBE220E3E0C28BD2A3566483AFF462F68F2B6663290F55BA909B29)
-6. 账号信息确认：确认成员账号设置无误后，点击"确认提交"，显示"添加成功"，邀请邮件会发送至被邀请成员的联系邮箱。若账号持有者或管理员因邀请过期或其他原因需要重新邀请团队成员，可点击"重新邀请"。邀请有效期以最新一封邀请邮件中所显示的有效期为准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/6Cr7w8-1Q12fh9KqS2-J8A/zh-cn_image_0000002761886005.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BB3B05542EC28C201FBB43C511D82F35F9293704615E953B310E897BD85109)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EUT0vcVEQJyEvoXKk4mUKw/zh-cn_image_0000002728965744.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF27AF3FCDC766B6F79D6E37C4D666D7FF46D02657201127C38948B221DA0EC)
+6. 账号信息确认：确认成员账号设置无误后，点击"确认提交"，显示"添加成功"，邀请邮件会发送至被邀请成员的联系邮箱。若账号持有者或管理员因邀请过期或其他原因需要重新邀请团队成员，可点击"重新邀请"。邀请有效期以最新一封邀请邮件中所显示的有效期为准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/6Cr7w8-1Q12fh9KqS2-J8A/zh-cn_image_0000002761886005.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CC5D292871A48240A58FCFD9446921EDAEB1C17B1047B000655F7F8047B9F4)
 
 ### 编辑团队成员信息
 
 当团队中成员的工作内容有调整后，账号持有者及其他有权限的成员账号可以对团队成员的权限进行修改，修改成员账号的操作如下：
 
-1. 在团队账号成员列表中选择需要变更权限的成员，点击"编辑"即可重新设置成员权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/EfwChFLkTL2N7ZJMzmD4Cw/zh-cn_image_0000002728805878.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF0FBCB2718E5E144D507C90A2D3792D42FCCCBCD47765B00E2B5CCFA43F6E9)
+1. 在团队账号成员列表中选择需要变更权限的成员，点击"编辑"即可重新设置成员权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/EfwChFLkTL2N7ZJMzmD4Cw/zh-cn_image_0000002728805878.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=06759743E28939009148D511D5C47CA7B10BA3188D4984C6CD621D9C7C228BBB)
 
 2. 修改团队成员账号信息，此处可修改信息与邀请步骤中填写团队成员的信息一致，[点击此处](#section1674403322314)查看详情。
 3. 配置权限：账号持有者可在此选择所邀请的团队成员在本团队内的相关权限，具体可查看[角色与权限](https://developer.huawei.com/consumer/cn/doc/app/hdc-team-account-rolepermission-0000002752609129)。
@@ -81,7 +81,7 @@
 
 在团队账号成员列表中选择目标账号，点击"删除"。在弹出的提示框中，点击"确认"即可成功删除该成员。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/H9LTroVLSdGPzUutMtI9HA/zh-cn_image_0000002758365523.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=516EFE75275C70A4668C96548F0C1D82DE9C4191461F1E0B751F00652CD48AE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/H9LTroVLSdGPzUutMtI9HA/zh-cn_image_0000002758365523.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBB0D894D0ED33690A0E5991F4D301D027B8B48889FB747A38F3FF8B75A2DB0)
 
 成员删除后，不会影响该成员原先在团队中为团队已完成生效的相应操作，例如应用上架、邀请其他团队成员等。
 
@@ -96,11 +96,11 @@
 * 账号持有者添加成功后，成员会收到一封含有激活链接的邀请邮件。打开邀请邮件，被邀请成员需在邮件内显示的期限内点击"点击激活您的华为账号xxxxx"，即可跳转到开发者联盟激活页面。
 * 未注册的华为账号也可接受邀请，成员需要在邀请邮件所显示的期限内，先注册华为账号再接受邀请，验证成功后即可加入该团队。
 
-1. 如下图所示，被邀请的团队账号成员可以点击链接，接受邀请。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/WT4If8cyTjKaEAJ7PbqfMA/zh-cn_image_0000002728965816.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=700D191164D15139AA1F3B01ECF1990F40792B9F52C5ED6EC2C484860533FCF7)
+1. 如下图所示，被邀请的团队账号成员可以点击链接，接受邀请。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/WT4If8cyTjKaEAJ7PbqfMA/zh-cn_image_0000002728965816.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9934EEEDFDD195D9A0B8774FEA6556004DBF674F2EEDB3B773443EB83E2FC883)
 
 2. 团队账号成员在邮件内接受邀请后，首先需阅读并同意[《关于华为开发者联盟与隐私的声明》](https://developer.huawei.com/consumer/cn/devservice/term)，并接受邀请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/1T9314F5Ty6plcGReq_wOw/zh-cn_image_0000002728805972.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDBE9288023820B6D43F8A539E4CE4C16CE1300A4C7E0C27FC3ED5B77D0770F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/1T9314F5Ty6plcGReq_wOw/zh-cn_image_0000002728805972.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE7424A27286FBDFEDB435B906FA6A9273CE5A97B601D5AFCDEE986CC15C7D85 "点击放大")
 3. 加入团队后，登录状态下进入HarmonyOS 开发者中心，被成功邀请并加入团队的成员账号即可看到被授予的角色下的相关能力/权限。
 
 ### 切换团队
@@ -111,7 +111,7 @@
 2. 点击右上角的账号。在下拉框中，点击当前的团队名称，下拉框中"✔"标志的是目前登录账号所属的团队账号，使用鼠标点击其他账号名称即可切换到其他账号。
 3. 同时，若您已完成华为开发者实名认证，您也可以点击您认证的名称，进入至您本人的账号管理中心。蓝色带星号小旗帜标记了本人账号认证的主体名称。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/WuC2nmRcR86Ish4IYs2x5Q/zh-cn_image_0000002759713565.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBC8660C38417C0613DD7A1A48DADCF4EF81CBB926719C1ED8079B4FF55A641A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/WuC2nmRcR86Ish4IYs2x5Q/zh-cn_image_0000002759713565.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C88F3BC75B08ABE9F3DA890266674B473E8E72F7A9173D4ECD891A660030B52C)
 
 ### 查看账号信息
 
@@ -126,7 +126,7 @@
 
    此处团队成员信息为邀请人在邀请该团队成员时填写的相关信息，同时账号持有者或其他有修改权限的成员有权在邀请成功后对团队成员的"昵称"与"联系邮箱"进行修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/N6EREx7LSGOClgSilwb8-g/zh-cn_image_0000002758485491.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=90C52ECC9E6E24842C70B122BCEB313D3C7CAAFC909AD97E48A61E3344B51576)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/N6EREx7LSGOClgSilwb8-g/zh-cn_image_0000002758485491.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63E765DB7761446F550E4BA53FFB6D18C648AD3068C4F1AC0429E48388F4BDF)
 2. 查看团队账号持有者信息：选择自己需查看信息的团队，点击左侧"用户与访问 - 开发者信息"，在此可以查看该团队的账号持有者信息。
 3. 查看其他团队成员信息：团队成员若需查看所加入的团队内其他成员信息，可点击头像-团队成员列表，选择所需查看的团队名称，点击左侧"用户与访问 - 团队账号"即可查看其成员账号信息、角色及应用查看维度。
 
@@ -134,7 +134,7 @@
 
 1. 主动退出团队。 点击右上角头像，选择自己需退出的团队，点击左侧"开发者中心 -- 开发者信息"，将页面移动至底部，此处设有"离开团队"按钮，点击此按钮并点击弹窗中的"确认"即可退出该团队。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IJ-A-R7EQM6zVhBNH5Ekag/zh-cn_image_0000002759713735.png?HW-CC-KV=V1&HW-CC-Date=20261204T022230Z&HW-CC-Expire=31536000000&HW-CC-Sign=68220ABE1B963DDF4D713F2D26357977BBA937179744AE145C5215D1A14513C5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IJ-A-R7EQM6zVhBNH5Ekag/zh-cn_image_0000002759713735.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9149D86F9918C37A998953CF9F3429CC2AF62F9E91601DCE9178B3352379AD1)
 2. 账号到期退出团队。
    * 账号持有者可设定团队成员在其团队内的有效时间，若团队成员账号在到期前账号持有者未续期，则该成员账号会在到期后该账号无法登入该团队，相关角色及权限即失效。
    * 系统会在团队成员账号到期前一个月及一周发送提醒信息至团队成员提供的联系邮箱中，若需继续使用该团队账号的相关功能，请及时与账号持有者/管理员联系，及时对您的团队成员账号期限进行修改。

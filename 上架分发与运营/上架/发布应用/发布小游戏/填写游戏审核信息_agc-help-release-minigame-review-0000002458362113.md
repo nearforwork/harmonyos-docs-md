@@ -3,7 +3,7 @@
 若小游戏的部分功能限制玩家通过身份验证后才能使用，例如，登录权限、在线购买，请为上架审核员提供测试账号，以便审核人员使用测试账号测试受限功能。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。
-2. 左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"应用审核信息"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HhEuH4-2S2yjQ2BqvxVDrg/zh-cn_image_0000002748529587.png?HW-CC-KV=V1&HW-CC-Date=20261126T093230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBCF7D550ECA6755DB159DB81C676D2FBEF990EBEB11DE57CF641BE88238519D)
+2. 左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"应用审核信息"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HhEuH4-2S2yjQ2BqvxVDrg/zh-cn_image_0000002748529587.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=15AEE9A58C433494B3E3A6A59486F3EC878DA5888D4C0DE8C6D88A9DBB02BDC7)
 
    |配置项|说明|
    |:-------|:----------------------------------------------------------------|
